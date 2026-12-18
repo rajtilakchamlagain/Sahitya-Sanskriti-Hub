@@ -20,6 +20,12 @@ export const stories = [
         <h3>Literary Reflection</h3>
         <p>In this moving social story, Dr. Tilak Sarmah critiques hyper-competitive academic parenting with gentle empathy rather than harshness. Through the contrast between Manju's balanced nurturing and Mrs. Kanta's anxious rigidity, the narrative champions holistic childhood development—reminding readers that joy, curiosity, and social play are the very soil in which genuine learning flourishes.</p>
         `,
+        hindiContent: `
+            <h2>बन्द कमरे में फूल खिलने से पहले ही मुरझा जाते हैं</h2>
+        <p>मेरी सहेली मंजू का तेजपुर में तबादला हुआ था। नया शहर, नए लोग और पांचवीं कक्षा में पढ़ता उसका बेटा अविरत। पास ही के घर में पढ़ने वाली राधा से परिचय कराने के लिए मंजू अविरत को लेकर उसकी माँ श्रीमती कांता के घर पहुँची।</p>
+        <p>शाम के साढ़े तीन बजे जब मंजू ने पूछा कि क्या राधा बाहर खेलने गई है, तो श्रीमती कांता ने गर्व से उत्तर दिया कि वे राधा को कभी बाहर खेलने नहीं भेजतीं—उनके अनुसार खेलने से समय बर्बाद होता है और पढ़ाई से ध्यान भटकता है। जब राधा को बुलाया गया तो उसका थका, उदास चेहरा देखकर मंजू समझ गई कि पढ़ाई के अत्यधिक दबाव ने उस नन्ही बच्ची का बचपन छीन लिया है।</p>
+        <p>कुछ समय बाद परीक्षा में अविरत के अंक राधा से दो अंक अधिक आए, तो श्रीमती कांता परेशान होकर मंजू से इसका कारण पूछने लगीं। तब मंजू ने उन्हें प्यार से समझाया कि खेलकूद बच्चों के मन को तरोताजा करते हैं, शरीर को स्वस्थ बनाते हैं और एकाग्रता बढ़ाते हैं। तेनजिंग नोर्गे, सुनील छेत्री से लेकर एडिसन और न्यूटन तक सभी ने खुले वातावरण में खेलते-सीखते हुए महान उपलब्धियाँ पाईं। मंजू की बात का गहरा असर हुआ—कुछ ही दिनों में राधा बाहर खेलने लगी, खुश रहने लगी और परीक्षा में भी उसने शानदार प्रदर्शन किया।</p>
+        `,
         content: `
             <p>मेरी साथी मन्जुको तेजपुरमा सरुवा भएको थियो र त्यो ठाउँ अनि त्यहाँका मानिसहरू, उनका लागि नयाँ थिए, त्यहीँको विद्यालयमा उनको छोरो पाँचौं कक्षामा भर्खरै भर्ना भएको थियो, संयोगवश आँफु बसेकै क्षेत्रमा त्यहाँ एउटी केटी पाँचौं कक्षामा पढ्दी रहिछन्। छेउछाउमा अरु केटाकेटी त्यस स्कुलमा पढ्ने कोही पनि थिएनन् । छोरालाई एक्लोपन महसुस नहोस भनेर एक दिन चिनजानको उदेश्यले छोरालाई लिएर उनीहरू त्यो बालकको घरतिर लागे। नयाँ ठाउँ छोरालाई एक्लोपन र उदासीनता नजाओस् भनेर परिचय गर्न घरको करिब पुगे। घरको अघिल्तिर उभिएर यताउती हेर्न लागे अनि घरको घण्टी बजाएँ ।</p>
 
@@ -88,6 +94,12 @@ export const stories = [
         <p>Recalling the 18th-century English writer <strong>Samuel Johnson</strong>—who once slipped his last gold coin into the open palm of a sleeping London beggar so the man might wake to unexpected joy—the essay concludes with the timeless wisdom of the <em>Skanda Purana</em>: <strong>helping others is the highest dharma.</strong></p>
         <h3>Literary Reflection</h3>
         <p>Through Dr. Tilak Sarmah's sensitive rendering, Homen Borgohain's prose retains every ounce of moral urgency and tenderness. Rather than reducing Anindita to an object of pity, the essay honors her dignity, intellectual hunger, and resilience while gently awakening the reader's conscience toward everyday acts of kindness.</p>
+        `,
+        hindiContent: `
+            <h2>अनिन्दिता के लिए थोड़ा सा स्नेह</h2>
+        <p><em>"यदि कोई समग्र मानवता के लिए स्वयं को समर्पित न भी कर सके, तो भी किसी एक दुःखी व्यक्ति का कल्याण करना आत्मा के स्वास्थ्य के लिए श्रेष्ठ है।" — डैग हैमरशोल्ड</em></p>
+        <p>प्रसिद्ध असमिया साहित्यकार <strong>होमेन बरगोहाईं</strong> की इस मर्मस्पर्शी रचना का नेपाली अनुवाद डॉ. तिलक शर्मा ने किया है। इसमें 17 जुलाई 2010 के 'आमार असम' समाचारपत्र में प्रकाशित 28 वर्षीय अनिन्दिता की मार्मिक जीवनकथा प्रस्तुत है, जो लिवर सिरोसिस जैसी गंभीर बीमारी से जूझ रही है और उसका 23 वर्षीय भाई जन्मजात पीलिया के कारण चलने-बोलने में असमर्थ है।</p>
+        <p>शारीरिक रूप से अत्यंत दुर्बल होने के बावजूद अनिन्दिता का जीवन के प्रति प्रेम अद्भुत है—अखबार, पुस्तकें और संगीत सुनने की छोटी-सी इच्छा ही उसके जीवन का सहारा है। लेखक पाठकों से दया नहीं बल्कि मानवीय कर्तव्य के रूप में सौ रुपये जैसे छोटे सहयोग की अपील करते हैं, ताकि अनिन्दिता अपनी पसंद की किताबें और एक म्यूज़िक सिस्टम ले सके। सैमुअल जॉनसन द्वारा सोते हुए भिखारी की मुट्ठी में स्वर्ण मुद्रा रखने के प्रसंग तथा स्कन्द पुराण के संदेश—<em>परोपकार ही श्रेष्ठ धर्म है</em>—के साथ यह लेख हृदय को झकझोर देता है।</p>
         `,
         content: `
             <p>'समग्र मानव जातिको लागि आफुलाई उत्सर्गीत गर्न नसके पनि - एकजना व्यक्तिलाई कल्याण गर्नु पनि आत्माको स्वास्थ्यका लागि धेरै राम्रो ' - जाग् हेमारश्वल्ड।</p>
@@ -168,6 +180,12 @@ export const stories = [
         <p>Moments later, a sudden cloudburst drove the lovers into the zoo's only shelter—and Chakraborty, caught in the downpour with nowhere else to hide, reluctantly stepped into the same pavilion. Initially frustrated by the interruption to their private moment, the young man glared in silent anger. Yet Sudha calmly comforted him with her eyes, reminding him that an entire lifetime lay ahead.</p>
         <p>As rain curtained the pavilion into a solitary island, Sudha stepped onto a wooden bench, let the wind billow her sari, and began singing one heartfelt melody after another into the storm—transforming raw, frustrated longing into luminous art until the clouds parted and golden sunlight returned.</p>
         <p>Looking back twenty-five years later, Chakraborty realizes a profound paradox: had he not accidentally stood in that shelter as an unwitting witness, that afternoon might have dissolved into fleeting physical passion. Because restraint intervened, longing blossomed into song and poetry—revealing life's deepest mystery: <strong>that the true source of enduring joy often lies in the aching, creative beauty of unfulfilled desire.</strong></p>
+        `,
+        hindiContent: `
+            <h2>आनन्द का स्रोत (Source of Joy)</h2>
+        <p><em>होमेन बरगोहाईं की प्रसिद्ध असमिया कहानी का डॉ. तिलक शर्मा द्वारा किया गया संवेदनशील अनुवाद।</em></p>
+        <p>65 वर्षीय प्रमोद चक्रवर्ती अनिद्रा की रातों में गेटे और यूरीपाइड्स के नाटक 'मीडिया' पढ़कर एकाकीपन को ज्ञान में बदलते हैं। एक दिन उनकी बेटी कल्पना अपने चार बच्चों के साथ उन्हें ज़बरदस्ती चिड़ियाघर घुमाने ले जाती है। चिड़ियाघर में पशु-पक्षियों के बजाय चक्रवर्ती एक पुराने वृक्ष की छाया में ठहर जाते हैं—जहाँ 25 वर्ष पहले उन्होंने एक युवा प्रेमी युगल को प्रकृति और सूर्यास्त के अलौकिक सौन्दर्य में डूबे देखा था।</p>
+        <p>कहानी के मध्यान्तर में अचानक मूसलाधार वर्षा आती है और वही युगल—युवक और सुधा—तथा अनजाने में चक्रवर्ती एक ही विश्राम-गृह में शरण लेते हैं। अपनी उपस्थिति से युगल के मिलन में बाधा पड़ने की ग्लानि चक्रवर्ती को होती है, किन्तु सुधा क्रोधित होने के बजाय बारिश के संगीत में बेंच पर चढ़कर मधुर गीत गाती है—जो वासना को कविता और प्रार्थना में रूपांतरित कर देता है। पच्चीस वर्ष बाद चक्रवर्ती इस गहन जीवन-रहस्य को समझते हैं कि <strong>चिर अतृप्ति और संयम की पीड़ा ही कई बार जीवन के श्रेष्ठतम आनन्द और कला का स्रोत बनती है।</strong></p>
         `,
         content: `
             <p>कहिले काँही प्रमोद चक्रवर्ती सारा रात निदाउँदैनन्; आज उनको भाग्य राम्रो, प्राय 3 बजे सम्म सुते । अनिद्रामा भोग्ने अन्य धेरै बुढ़ा मान्छेहरू जस्तै (गएको जुन महिनामा उनी 65 वर्ष पुगे) ओछ्यानमा छटपटाउँदै अथवा आफ्नो जड़त्वलाई अभिशाप दिँदै आफ्नो समय व्यतीत गरेका छैनन् । गेटे उनका प्रिय लेखक र आदर्शका व्यक्ति थिए । निद्रा नलागेका रातहरूमा ओछ्यानमा न- छटपटाई गेटेका पुस्तक पढ़्थे अथवा पछिल्ला दिनमा गरिने कामहरूको योजना बनाउँथे । उनी पुस्तकबाट वा कसैका जीवनबाट पाएका शिक्षा सकेसम्म आफ्नो जीवनमा उतार्ने प्रयास गर्थे । 'गेटे'को आदर्श अनुसरण गरेर हिजो आज निद्रा नलागेको बेलामा उनी पुस्तक पढ़्छन्, अथवा केही लेख्ने कोसिस गर्छन् ।</p>

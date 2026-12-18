@@ -137,7 +137,7 @@ const StoryDetail = () => {
                             {[
                                 { id: 'english', label: 'English Edition' },
                                 { id: 'nepali', label: 'मूल नेपाली कथा (Nepali)' },
-                                { id: 'both', label: 'Bilingual (Both)' }
+                                { id: 'hindi', label: 'हिन्दी संस्करण (Hindi)' }
                             ].map(tab => (
                                 <button
                                     key={tab.id}
@@ -160,7 +160,7 @@ const StoryDetail = () => {
                             ))}
                         </div>
 
-                        {(readingMode === 'english' || readingMode === 'both') && (
+                        {readingMode === 'english' && (
                             <section aria-label="English Translation and Commentary" style={{ marginBottom: '36px' }}>
                                 <article style={{
                                     fontFamily: 'var(--font-body)',
@@ -171,9 +171,19 @@ const StoryDetail = () => {
                             </section>
                         )}
 
-                        {(readingMode === 'nepali' || readingMode === 'both') && (
+                        {readingMode === 'hindi' && (
+                            <section aria-label="Hindi Edition" style={{ marginBottom: '36px' }}>
+                                <article style={{
+                                    fontFamily: 'var(--font-heading)',
+                                    fontSize: '18px',
+                                    lineHeight: '1.85',
+                                    color: 'var(--text-charcoal)'
+                                }} dangerouslySetInnerHTML={{ __html: story.hindiContent || story.englishContent }} />
+                            </section>
+                        )}
+
+                        {readingMode === 'nepali' && (
                             <section aria-label="Original Nepali Story" style={{
-                                marginTop: readingMode === 'both' ? '36px' : '0',
                                 padding: '28px',
                                 backgroundColor: 'rgba(180, 83, 9, 0.03)',
                                 border: '1px solid rgba(180, 83, 9, 0.16)',

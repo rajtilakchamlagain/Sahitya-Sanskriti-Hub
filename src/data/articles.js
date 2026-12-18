@@ -13,6 +13,12 @@ export const articles = [
         <p>From his breakthrough Assamese album <em>Anamika</em> (1992) to national fame with <em>Ya Ali</em> from <em>Gangster</em> (2006), Zubeen Garg recorded over 38,000 songs across more than 40 languages—including Assamese, Hindi, Bengali, Nepali, Bodo, and South Indian languages. Beyond his extraordinary musical versatility, he stood for humanitarian service: opening his own home as a COVID care center, aiding Assam flood victims, championing environmental conservation, and speaking fearlessly against animal cruelty.</p>
         <p>This tribute by Dr. Tilak Sarmah reflects on his lifelong artistic discipline, his philosophy of choosing richness of heart over material wealth, and the unprecedented sea of grief and love witnessed during his final journey—a testament that true genius never dies.</p>
         `,
+        hindiContent: `
+            <h2>जुबीन गर्ग को भावपूर्ण श्रद्धांजलि: असम के अमर स्वर की स्मृति</h2>
+        <p>असम और भारतीय संगीत जगत ने अपने सबसे उज्ज्वल और संवेदनशील सितारे जुबीन गर्ग (1972–2025) को खो दिया है। 18 नवंबर 1972 को मेघालय के तुरा में जन्मे जुबीन के पिता मोहिनी मोहन बरठाकुर (साहित्यिक नाम कपिल बरठाकुर) एक मजिस्ट्रेट व कवि थे, और माता स्वर्गीय इली बरठाकुर नृत्य, गायन एवं अभिनय की साधिका थीं।</p>
+        <p>1992 में असमिया एल्बम <em>'अनामिका'</em> से प्रसिद्ध हुए जुबीन ने 2006 में बॉलीवुड गीत <em>'या अली'</em> से विश्वभर में पहचान बनाई। उन्होंने असमिया, हिन्दी, बंगाली, नेपाली, बोडो सहित 40 से अधिक भाषाओं में 38,000 से अधिक गीत गाए। 55वें राष्ट्रीय फिल्म पुरस्कार, फिल्मफेयर, आईफा, ज़ी सिने और प्राग सिने पुरस्कारों से सम्मानित जुबीन ने बाढ़ राहत, कोविड केयर और पशु-संरक्षण में भी अनुकरणीय सेवा दी।</p>
+        <p>19 सितंबर 2025 को सिंगापुर में हुए हादसे में 52 वर्ष की आयु में उनका असामयिक निधन हो गया। डॉ. तिलक शर्मा द्वारा रचित यह श्रद्धांजलि लेख उनकी संगीत यात्रा, मानवतावादी दृष्टि और अमर विरासत को नमन करता है।</p>
+        `,
         content: `<p>भारतीय संगीत जगतका जुबिन यस्ता तारा हुन, जसले आफ्नो उज्यालोले केवल एक भूभागलाई मात्र नभई सम्पूर्ण सांगीतिक संसारलाई आलोकित पारेका छन्।</p><p><em>"जिनियस सधैँ जिनियस — जिनियस कहिल्यै मरेर जाँदैन।" — जुबिन गर्ग</em></p>`,
         author: "Dr. Tilak Sarmah",
         date: "September 19, 2025",
@@ -41,6 +47,14 @@ export const articles = [
         <p>Social worker Bhanu Devi spoke eloquently on the five pillars of social transformation (<em>Panch Parivartan</em>): Swadeshi self-reliance, social harmony, environmental conservation, family awakening (<em>Kutumba Prabodhan</em>), and civic duty. A vibrant traditional Maruni dance troupe—comprising Bharati Devi, Naina Devi, Dipanjali Devi, and Manjita Devi—showcased the living richness of Gorkha-Hindu folk culture.</p>
         <h3>Conclusion</h3>
         <p>Speakers emphasized the urgent need to host such gatherings regularly to pass cultural values to younger generations. Organizers thanked Khadga Karyavah Dambaru Chhetri along with Rajiv Das, Bhaskar Bora, Raju Barman, and the Gamiripal village committee. Following the closing Kalyan Mantra by Chakrapani Sharma, Rupa Sharma, Champa Devi, and Bimala Devi delivered the vote of thanks, concluding a peaceful, disciplined, and spiritually uplifting convention.</p>
+        `,
+        hindiContent: `
+            <h2>जामुगुड़ीहाट के गमिरीपाल में भव्य सनातनी हिन्दू सम्मेलन सम्पन्न</h2>
+        <p>असम के शोणितपुर जिले के जामुगुड़ीहाट स्थित गमिरीपाल में पूर्व बरभगिया हिन्दू समिति के तत्वावधान में दिनभर का भव्य सनातनी हिन्दू सम्मेलन सफलतापूर्वक आयोजित हुआ। प्रातःकाल प्रभात फेरी निकाली गई, पंडित मेघनाथ मिश्र द्वारा धर्मध्वजा रोहण, <strong>डॉ. तिलक शर्मा</strong> द्वारा दीप प्रज्वलन तथा धर्मप्राणा बालाकुमारी देवी द्वारा माल्यार्पण किया गया।</p>
+        <h3>सांस्कृतिक एवं वैचारिक सत्र</h3>
+        <p>जातीय विद्यालय कुसुमतोला के विद्यार्थियों ने संस्कृत मंत्रोच्चार और देशभक्ति गीत-नृत्य प्रस्तुत किए, जबकि खेनशुवा गाँव की महिलाओं ने पारम्परिक दिहा नाम की प्रस्तुति दी। गमिरीपाल नाट्य मंदिर में आयोजित सभा में सेवानिवृत्त शिक्षक दल बहादुर छेत्री ने संचालन किया। असम सरकार के शिल्पी पेंशनर लोक कलाकार चक्रपाणि शर्मा, तेजपुर विभाग कार्यवाह सत्यव्रत बरुवा, अरुण शर्मा, बानेश्वर बरा और पंडित ढुण्डिराज उपाध्याय की गरिमामयी उपस्थिति रही।</p>
+        <h3>मुख्य संदेश एवं पंच परिवर्तन</h3>
+        <p>मुख्य वक्ता असम प्रान्त प्रचारक नृपेन बर्मन ने राष्ट्र और धर्म की रक्षा में सनातन संस्कारों के महत्व पर प्रकाश डाला। असम ब्राह्मण समाज के अध्यक्ष एकनायक देव अधिकारी ने कहा कि व्यक्ति जन्म से नहीं बल्कि कर्म से महान होता है। समाजसेवी भानु देवी ने पंच परिवर्तन—स्वदेशी आत्मनिर्भरता, सामाजिक समरसता, पर्यावरण संरक्षण, कुटुम्ब प्रबोधन और नागरिक कर्तव्य—पर विस्तार से चर्चा की। मारुनी नृत्य दल की प्रस्तुति के साथ कार्यक्रम शांति और भक्तिमय वातावरण में सम्पन्न हुआ।</p>
         `,
         content: `
             <p>शोणितपुर जिल्लाको जामुगुरिहाट गमिरिपालमा पूव बरभोगीया हिन्दू समितिको आयोजनामा दिनभरीको कार्यक्रम लिएर सनातनी हिन्दू सम्मेलन सम्पन्न भयो। यस अवसरमा प्रभात फेरी निकालिनुका साथै धर्म ध्वजा रोहण गर्नु भयो पण्डित मेघनाथ मिश्रजीले, दीप प्रज्वलन गर्नु भयो ड०तिलक शर्मा र माल्यार्पण गर्नु भयो धर्मप्राणा महिला बालाकुमारी देवीले। यस कार्यसूचीलाई अघि बढाउन जातीय विद्यालय कुसुमतोलाका विद्यार्थी वर्गले संस्कृतमा दिप प्रज्लन मन्त्रले मन्त्रमुग्ध पारेको थियो। यसपछि अर्को कार्यसूचीमा खेनशुवा गाउँका असमीया पारम्परिक साज-सज्जा सज्जित महिला वर्गले दिहा नाम परिवेशन गरेका थिए।</p>
@@ -92,6 +106,16 @@ export const articles = [
         <p>To illustrate how crisis reveals deeper truth, the author shares a vivid personal memory from sixth or seventh grade before the Bhomoraguri Bridge was built. During the Ramnavami fair near the Kamakhya temple at Silghat, he and fellow villagers boarded a crowded three-tier river ferry across the mighty Brahmaputra from Panpur Ghat. On the return journey, fierce western winds whipped up towering waves that surged over the deck. Terrified passengers cried out to the divine for protection—a stark moment where worldly illusions fell away and human dependence on a higher truth became unmistakable.</p>
         <h3>Selfless Sacrifice and Living Traditions</h3>
         <p>History remembers those who transcended narrow self-interest—from Sage Dadhichi to freedom fighters like Khudiram Bose, Bhagat Singh, Maniram Dewan, Kanaklata, and Ram Singh Thakuri, as well as scientists who devoted lifetimes to discovery without applause. Just as traditional herbal remedies like Tulsi, Chiraito, Neem, and Bojho remain valuable when tested thoughtfully, our cultural heritage endures best when examined with clarity, humility, and scientific spirit—guiding future generations toward truth and humane living.</p>
+        `,
+        hindiContent: `
+            <h2>समसामयिक चर्चा: वस्तुनिष्ठ चिन्तन, कर्मयोग और सामाजिक सद्भाव</h2>
+        <p>वर्तमान युग वैज्ञानिक युग है, जहाँ प्रत्येक विचार और परम्परा को तर्क तथा वस्तुनिष्ठ दृष्टि से परखना आवश्यक है। इस चिन्तनपरक निबन्ध में डॉ. तिलक शर्मा ने भारतीय सनातन दर्शन, गीता के कर्मयोग और समाज की समसामयिक चुनौतियों का गहन विश्लेषण किया है।</p>
+        <h3>सामाजिक दायित्व और आदर्शात्मक मूल्य</h3>
+        <p>लेखक समाज में बढ़ते स्वार्थ, अहंकार और सांस्कृतिक मूल्यों के क्षरण पर चिन्ता व्यक्त करते हुए छविलाल उपाध्याय, दलवीर सिंह लोहार और बैजन्ती देवी जैसे त्यागियों के आदर्शों का स्मरण करते हैं। श्रीमद्भगवद्गीता के प्रसिद्ध श्लोक <em>"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन"</em> का उल्लेख करते हुए वे निष्काम कर्म को ही सच्चे जीवन का आधार बताते हैं।</p>
+        <h3>कर्मयोग, ज्ञानयोग और भक्तियोग का समन्वय</h3>
+        <p>दशहरा, दीपावली, आतिथ्य सत्कार, पारिवारिक स्नेह और प्रकृति पूजा केवल औपचारिकताएँ नहीं हैं; वस्तुनिष्ठ और सकारात्मक दृष्टि से इन्हें अपनाने पर समाज में समरसता बढ़ती है। किसान, शिक्षक, वैज्ञानिक, विद्यार्थी और श्रमिक सभी अपने सत्कर्म से ईश्वर की आराधना कर सकते हैं। सामूहिक भक्ति कीर्तन जाति-वर्ण के भेद मिटाकर विश्वकल्याण की भावना जगाता है।</p>
+        <h3>ब्रह्मपुत्र का अविस्मरणीय संस्मरण और निष्कर्ष</h3>
+        <p>लेखक छठी-सातवीं कक्षा के उस रोमांचक अनुभव को साझा करते हैं जब भोमोरागुड़ी पुल बनने से पहले शिलीघाट के रामनवमी मेले से लौटते समय ब्रह्मपुत्र नदी के तूफानी थपेड़ों में उनका पानी का जहाज फँस गया था—ऐसे संकट के क्षण में मनुष्य को परम सत्य का आभास होता है। महर्षि दधीचि से लेकर खुदीराम बोस, भगत सिंह, मणिराम देवान, कनकलता और रामसिंह ठकुरी के त्याग का उदाहरण देते हुए निबन्ध हमें अंधविश्वास से मुक्त होकर वैज्ञानिक एवं मानवीय मूल्यों को अपनाने की प्रेरणा देता है।</p>
         `,
         content: `
             <p>यो युग वैज्ञानिक युग हो। वर्तमान हर कुराहरु प्रयोगशालाको साँचोमा हालेर तौलिने गरिन्छ। वैज्ञानिक ढाँचा अथवा विज्ञान सम्मत तरिकाले विचार विमर्श नगरेसम्म त्यस विषयको सठिक निर्णय लिन सकिन्न। कुनै पनि विषयलाई हेर्ने दृष्टिकोण वस्तुनिष्ठ वा युक्तिसंगत हुनुपर्छ, त्यो अहिलेको सभ्यताको माँग हो। वर्तमान प्रगतिको शिखरमा पुग्न लागेको यो  दुनियाँमा हाम्रा परम्परित सामाजिक व्यवस्थाको नाप तौल गर्ने युक्ति सङ्गत आधार के हो ?  यो एउटा ठूलो प्रश्न हो। हाम्रो सामाजिक परम्परा र संस्कृतिलाई पालन गर्ने पद्धति र शैली वस्तुनिष्ठ हुनु जरुरी छ,र व्यवस्थित तरिकाले तिनीहरूको विश्लेषण गरिनु प्रयोजन भएको छ। नत्र हाम्रो व्यवस्थाले हामीलाई अर्कै बाटो धकेल्ने सम्म हुने देखिन्छ।</p>
@@ -169,6 +193,14 @@ export const articles = [
         <p>The event opened with lamp-lighting and floral tributes by retired teacher Balakumari Devi, social worker Tek Bahadur Paudel Chhetri, and village elders. Balakumari Devi presided over the proceedings, with welcoming remarks from organizing secretary Nava Devi and president Dipa Devi. Chief guest <strong>Padma Hazarika</strong>, MLA of Sootea/Naoduar, praised Gorkha culture as an integral part of greater Assamese society, sang the beloved Nepali folk song <em>"Rato Rani Phule Jhai"</em>, and announced a development grant for Kathpora school.</p>
         <p>Picture-perfect folk performances followed from Ekadashi Mahila Sangha, Pandepal Teej Dance, Chitalmari, Majbasti, Thultika, and Kathpora youth—coordinated by Khemraj Dhakal—concluding with a warm community <em>Dar</em> feast shared among daughters and sisters of the village.</p>
         `,
+        hindiContent: `
+            <h2>काठपोरा में भव्य रूप से तीज सांस्कृतिक सम्मेलन सम्पन्न</h2>
+        <p>जामुगुड़ीहाट क्षेत्र के दक्षिण में काजीरंगा सीमावर्ती चीतलमारी अंचल के काठपोरा गाँव में गोर्खा लोकसंस्कृति से ओतप्रोत भव्य तीज सम्मेलन आयोजित हुआ। काठपोरा प्राथमिक विद्यालय प्रांगण में आयोजित इस समारोह में चीतलमारी, माझबस्ती, ठुलटिका और 2 नं. खलियामारी की श्रद्धालु महिलाओं ने उत्साहपूर्वक भाग लिया।</p>
+        <h3>तीज का पौराणिक एवं सांस्कृतिक महत्व</h3>
+        <p>निर्दिष्ट वक्ता के रूप में त्यागवीर हेमबरुवा महाविद्यालय के नेपाली विभागाध्यक्ष <strong>डॉ. तिलक शर्मा</strong> ने तीज व्रत के धार्मिक, ऐतिहासिक और मनोवैज्ञानिक पक्ष पर प्रकाश डाला तथा मधुर संगिनी गीत प्रस्तुत किया। भाद्रपद शुक्ल तृतीया को माता पार्वती के तप की स्मृति में मनाया जाने वाला यह पर्व स्त्रियों के आत्मिक संबल, पारिवारिक सौभाग्य और संगिनी लोकगीतों के माध्यम से सुख-दुःख साझा करने की अनुपम परम्परा है।</p>
+        <h3>समारोह की झलकियाँ</h3>
+        <p>मुख्य अतिथि सूतिया/नौदुवार के विधायक पद्म हजारिका ने गोर्खा संस्कृति को वृहत्तर असमिया समाज का अभिन्न अंग बताते हुए विद्यालय के विकास हेतु अनुदान की घोषणा की तथा लोकप्रिय लोकगीत प्रस्तुत किया। विभिन्न महिला संगठनों के तीज नृत्य, सांस्कृतिक प्रस्तुतियों और सामूहिक दर भोज के साथ सम्मेलन हर्षोल्लासपूर्वक सम्पन्न हुआ।</p>
+        `,
         content: `
             <p>गमिरिपाल -- हालैमा  जामुगुडीहाट क्षेत्रको दक्षिणमा काजिरंगा षष्ठ संयोजन सीमावर्ती चितलमारी भेकको काठपोरा गाउँमा गोर्खाहरुको लोक संस्कृति रमाइलो तीज सम्मेलन अनुष्ठान सम्पन्न भएको छ। यस तीज सम्मेलन अनुष्ठानमा चित्तलमारी, माजवस्ती, ठुलटिका, दुई नम्बर खलियामारी आदि क्षेत्रका भक्तालु महिलाहरूद्वारा भव्य रूपमा तीज समारोहका विभिन्न कार्यसूचीहरू काठपोरा प्राथमिक विद्यालय प्राङ्गणमा सम्पन्न गरेका छन्।</p>
             <p>सृष्टि र संहार गर्ने महाशक्ति शिवजीलाई पतिका रुपमा पाउनको लागि हिमालयकी छोरी सतीले १०७ जन्म सम्म अनेक तपस्या गरेर 107 जन्म पछि 108 जन्ममा भदौको तृतीया तिथिमा निराहार निर्जला भई तपस्या गरेर शिवजीलाई प्रकट गराएकी थिन। यसरी भक्तिमा शक्ति कति छ भन्ने कुरा सतीले शिवजीलाई स्वामीका रुपमा पाएर जीवन यात्रालाई बलियो पारेकी थिइन्। त्यही पौराणिक आख्यानलाई गोर्खाली नारीहरुले जन्म जन्मदेखि पालन गरि आएका छन। भदौको तृतीय शुक्ल तिथिमा निर्जला व्रत लिएर चतुर्थीमा गणेशको पूजा गरेर पञ्चमी तिथिमा तुलसी, आपको जराको माटो, अपमार्ग, अमला, आदि आदिले स्नान गरेर मानसिक विकार पखाल्नुका साथै शरीरको रोग निवारणार्थ फूल नैवेद्य आदिले पूजा अर्चना गर्दै आफ्ना पतिको दीर्घायु र घर परिवार र समाजमा सौभाग्य र शान्तिको कामना गर्छन्, साथै अघिका दिनमा नारीहरुको जीवन दुख कष्टले भरिएको थियो , तीनै दुःखका दिनहरु बर्खाको खेतीपाती सकेर माईत जाने अनि संगिनीका रूपमा आफ्ना कर्ममय जीवनका दुःखकष्ट, पीर व्यथाहरु सबै चेलीबेटी मिलेर लय भाका हालेर संगिनीको रुपमा गाएर आफ्नो दुःख भूलाउछन। जीवनका विविध पक्षले जोडिएको यो सामाजिक धार्मिक परम्परा वर्तमान पनि गोर्खाली नारीले पालन गरि आएका छन।</p>
@@ -198,6 +230,11 @@ export const articles = [
         <h3>Family Life and Legacy</h3>
         <p>In 1961, she married Punya Parajuli of the same village and raised three sons and a daughter, instilling in them a lifelong dedication to learning and service. Remembered for her gentle speech, warm hospitality, love of reading, and deep religious devotion, she received heartfelt tributes from numerous local organizations and community elders who offered condolences to her bereaved family.</p>
         `,
+        hindiContent: `
+            <h2>आदर्श शिक्षिका भुवनेश्वरी देवी (1944–2022) को श्रद्धांजलि</h2>
+        <p>गमिरीपाल निवासी आदर्श शिक्षिका भुवनेश्वरी देवी का 13 फरवरी 2022 रविवार को 79 वर्ष की आयु में निधन हो गया। सन् 1944 में जन्मी भुवनेश्वरी देवी ने गमिरीपाल प्राथमिक विद्यालय तथा बडपोखरी के पूर्व बरभगिया एम.वी. स्कूल से शिक्षा प्राप्त की।</p>
+        <p>सन् 1958 में खलिहामारी प्राथमिक विद्यालय से शिक्षण सेवा आरम्भ कर उन्होंने लगभग 44 वर्षों तक शिक्षा के क्षेत्र में निष्ठापूर्वक योगदान दिया। 1961 में पुण्य पराजुली के साथ विवाह के उपरान्त उन्होंने अपने परिवार को भी शिक्षा और संस्कार से सुसज्जित किया। मृदुभाषी, अध्ययनशील और धर्मपरायण शिक्षिका के निधन पर अंचल के विभिन्न संगठनों ने गहरी संवेदना व्यक्त की।</p>
+        `,
         content: `
             <p>गमिरिपाल निवासी आदर्शवादी गुरुआमा भूवनेश्वरी देवीको गत 13 फरवरी 2022 आईतवारका दिन परलोक भएको समाचारले क्षेत्रमा शोकले छाएको छ। सन् 1944 मा गमिरिपालमा जन्म ग्रहण गर्ने भूवनेश्वरी देवीले प्रारम्भिक शिक्षा गमिरिपालको प्राथमिक विद्यालयमा गर्नु हुन्छ। प्राथमिक विद्यालय सम्पूर्ण भएपछि बडपोखरिको पूव वरभगीया एम भी स्कुलबाट क्लास सात कक्षा सम्म अध्ययन गर्नु हुन्छ।</p>
             <p>यसरी शिक्षा चल्दा चल्दै सन 1958 मा पिता हरिभक्त अधिकारीको सक्रियतामा खलिहामारी प्राथमिक विद्यालयमा शिक्षिकाको जागीरे जीवन शुरु गर्नु हुन्छ। त्यहाँ 4 बर्ष सम्म जागीर गरेपश्चात गमिरिपाल प्राथमिक विद्यालयमा सरुवा हुनुहुन्छ। उनको वैवाहिक जीवन सन् 1961 मा गाउँकै निवासी पूण्य पराजुलीसँग विवाह सम्पन्न भएको थियो। उनका तीन भाई छोरा र एक छोरी गरी जम्मा चारै छोरा छोरीको विवाह सम्पन्न गर्नुका साथै एक छोरा बी एस सी शिक्षक अर्का भेटेनरी विभागमा मैईट (ए,आई) टेक्नीसियन दायित्वमा सेवा अघि बढाई रहेका छन्।</p>
@@ -225,6 +262,14 @@ export const articles = [
         <p>Although free from rigid classical meters, <em>Putali Rani</em> possesses a natural musical cadence ideal for singing aloud. Repetitive refrains such as <em>"phirphir phirphir"</em> and <em>"nachi-nachi"</em> create rich alliteration (<em>Anupras Alankar</em>) and rhythmic delight, while attributing playful affection to the butterfly employs graceful personification (<em>Manavikaran Alankar</em>) infused with innocent joy.</p>
         <h3>Ecological Relevance in the Digital Age</h3>
         <p>In an era where children spend increasing hours glued to smartphones and screens—and when pollution, habitat loss, and chemical pesticides threaten pollinators like butterflies—<em>Putali Rani</em> remains deeply relevant. By awakening affection for living creatures and biodiversity, Katuwal's verse gently inspires environmental stewardship, creative curiosity, and appreciation for harmony in diversity.</p>
+        `,
+        hindiContent: `
+            <h2>कवि हरिभक्त कटुवाल और उनका बालगीत 'पुतली रानी'</h2>
+        <p>भारतीय नेपाली साहित्य के यशस्वी कवि, गीतकार और बालसाहित्यकार <strong>हरिभक्त कटुवाल</strong> (2 जुलाई 1935 – 10 सितम्बर 1980) का जन्म असम के डिगबोई के खोवाङ में हुआ था। <em>'सम्झना'</em> (1960), <em>'भित्री मान्छे बोल्न खोज्छ'</em> (1962), <em>'सुधा'</em> (1964) और <em>'स्पष्टीकरण'</em> उनकी अमर कृतियाँ हैं।</p>
+        <h3>'पुतली रानी' में प्रकृति सौन्दर्य और काव्य-शिल्प</h3>
+        <p>डॉ. दैवकी देवी तिम्सिना द्वारा सम्पादित 'हरिभक्त कटुवाल रचनावली' में संकलित बालगीत <em>'पुतली रानी'</em> में कवि ने तितली की चंचलता, रंग-बिरंगे पंखों और फूलों के प्रति उसके प्रेम को अत्यन्त मधुर बालसुलभ भाषा में चित्रित किया है। 'फिरफिर फिरफिर' और 'नाची-नाची' जैसे शब्दों की पुनरावृत्ति से अनुप्रास अलंकार तथा तितली के मानवीकरण से गीत में अद्भुत संगीतात्मकता उत्पन्न हुई है।</p>
+        <h3>वर्तमान डिजिटल युग में प्रासंगिकता</h3>
+        <p>आज जब बच्चे मोबाइल और डिजिटल स्क्रीन में सिमटते जा रहे हैं तथा प्रदूषण के कारण तितलियों जैसे जीव संकट में हैं, तब <em>'पुतली रानी'</em> जैसी रचनाएँ नई पीढ़ी को प्रकृति प्रेम, जैव-विविधता संरक्षण और स्वच्छन्द आनन्द से जोड़ने का महत्वपूर्ण कार्य करती हैं।</p>
         `,
         content: `
             <p><strong>कवि हरिभक्त कटुवाल र उनको 'पुतली रानी' बालगीत -</strong></p>
@@ -286,6 +331,14 @@ export const articles = [
         <h3>Challenges and the Road Ahead</h3>
         <p>Key hurdles remain, notably the high production cost of green hydrogen derived from renewable energy, the capital investment needed for refueling stations and storage infrastructure, and stringent safety protocols for handling flammable gas. Yet with sustained innovation and policy support under the National Green Hydrogen Mission, the Jind–Sonipat pilot promises to usher South Asia into a cleaner, quieter era of rail travel.</p>
         `,
+        hindiContent: `
+            <h2>भारत की पहली हाइड्रोजन रेल: स्वच्छ, हरित और टिकाऊ भविष्य की ऐतिहासिक यात्रा</h2>
+        <p>भारतीय रेल के इतिहास में एक नया अध्याय जोड़ते हुए भारत हरियाणा के जींद से सोनीपत के बीच लगभग 90 किलोमीटर मार्ग पर अपनी पहली हाइड्रोजन ईंधन चालित रेल चलाने की तैयारी कर चुका है। 10 कोच वाली यह रेल अधिकतम 120 किमी/घंटा की गति से चलकर यात्रा समय को लगभग आधा कर देगी।</p>
+        <h3>हाइड्रोजन फ्यूल सेल तकनीक और महत्व</h3>
+        <p>हाइड्रोजन रेल मूलतः एक विद्युत चालित रेल है जिसे ऊपर जाने वाले बिजली के तारों (ओवरहेड वायर) की आवश्यकता नहीं होती। ट्रेन में लगे हाइड्रोजन फ्यूल सेल, टैंक में संग्रहित हाइड्रोजन और हवा की ऑक्सीजन की रासायनिक अभिक्रिया से बिजली उत्पन्न करते हैं। इससे धुएँ या कार्बन के स्थान पर केवल जलवाष्प (भाप) निकलती है, जो इसे शून्य-उत्सर्जन (Zero Emission) तकनीक बनाती है।</p>
+        <h3>मेक इन इंडिया, लाभ और चुनौतियाँ</h3>
+        <p>RDSO द्वारा डिज़ाइन और ICF द्वारा निर्मित यह ट्रेन भारत को जर्मनी व जापान जैसे अग्रणी देशों की पंक्ति में खड़ा करती है। यह पहाड़ी और कम विद्युतीकृत मार्गों के लिए डीजल का श्रेष्ठ विकल्प है और भारत के 2070 नेट-ज़ीरो लक्ष्य तथा राष्ट्रीय हरित हाइड्रोजन मिशन को बल देती है। यद्यपि हरित हाइड्रोजन की उत्पादन लागत, रिफ्यूलिंग ढाँचा और सुरक्षा मानक मुख्य चुनौतियाँ हैं, फिर भी यह पहल दक्षिण एशिया में स्वच्छ परिवहन का नया युग आरम्भ करेगी।</p>
+        `,
         content: `
             <p>भारतले रेल यातायातको इतिहासमा नयाँ अध्याय सुरु गर्दै १७ जुलाई 2026मा आफ्नो पहिलो हाइड्रोजन इन्धनबाट सञ्चालित रेल सञ्चालनमा ल्याउने तयारी गरेको छ। हरियाणाको जिन्द सहर देखि–सोनीपत बीचको करिब ९० किलोमिटर रेलमार्गमा सञ्चालन हुने यो सेवा भारतको हरित विकास, आधुनिक प्रविधि र दिगो यातायाततर्फको महत्त्वपूर्ण कदम मानिएको छ। १० डिब्बा (कोच) भएको यस रेलले उक्त मार्गको यात्रा समय करिब आधा घटाउने छ।</p>
             <p>यस रेलको अधिकतम गति प्रतिघण्टा १२० किलोमिटर रहेको छ। यसमा इन्धनका रूपमा हाइड्रोजन प्रयोग गरिने भएकाले सञ्चालनका क्रममा कार्बन उत्सर्जन हुँदैन। हाइड्रोजन र अक्सिजनको रासायनिक प्रतिक्रियाबाट ऊर्जा उत्पादन हुने हुँदा यसबाट जलवाष्प (बाफ) मात्र उत्सर्जित हुन्छ।</p>
@@ -325,6 +378,11 @@ export const articles = [
         <h3>Pioneering Educationist and Literary Bridge</h3>
         <p>After studying at Behali High School and Handique Girls' College, Guwahati, she earned her Master's degree in Political Science in 1964—becoming the first woman from Assam's Gorkha community to obtain a postgraduate degree—and taught for 34 years at Sibsagar College before retiring as Head of Department in 1999. Her original Nepali novel <em>Janmabhumi Mero Swadesh</em> won the prestigious <strong>Sahitya Akademi Award (2016)</strong>, while her translation of <em>The Diary of Anne Frank</em> into Assamese and Nepali brought world literature to regional readers.</p>
         <p>Honored with the <strong>Padma Shri (2025)</strong> and Assam's <strong>Sati Sadhani Award (2026)</strong>, Geeta Didi passed away on July 13, 2026 (Bhanu Jayanti), leaving behind an inspiring legacy of scholarship, humility, and cultural unity.</p>
+        `,
+        hindiContent: `
+            <h2>पद्मश्री गीता उपाध्याय (1939–2026) की पुण्य स्मृति में</h2>
+        <p>असम और भारतीय नेपाली समाज में 'दीदी' के नाम से प्रसिद्ध शिक्षाविद्, लेखिका और अनुवादक <strong>पद्मश्री गीता उपाध्याय</strong> का जन्म 14 फरवरी 1939 को विश्वनाथ जिले के गंगामौथान में हुआ था। वे स्वतंत्रता सेनानी छबिलाल उपाध्याय की पौत्री तथा साहित्यकार टंकनाथ उपाध्याय की सुपुत्री थीं।</p>
+        <p>1964 में राजनीति विज्ञान में स्नातकोत्तर उपाधि प्राप्त कर वे असम के गोर्खा समुदाय से एम.ए. करने वाली प्रथम महिला बनीं और शिवसागर कॉलेज में 34 वर्षों तक अध्यापन किया। उनके ऐतिहासिक उपन्यास <em>'जन्मभूमि मेरो स्वदेश'</em> को 2016 में साहित्य अकादेमी पुरस्कार मिला, तथा एनी फ्रैंक की डायरी के असमिया व नेपाली अनुवाद ने विश्व साहित्य को स्थानीय पाठकों तक पहुँचाया। भारत सरकार द्वारा <strong>पद्मश्री (2025)</strong> तथा असम सरकार द्वारा <strong>सती साधनी पुरस्कार (2026)</strong> से सम्मानित गीता दीदी का 13 जुलाई 2026 (भानु जयन्ती) को देहावसान हुआ।</p>
         `,
         author: "Sahitya Hub",
         date: "July 24, 2026",
@@ -391,6 +449,32 @@ export const articles = [
 
         <h3>Conclusion</h3>
         <p>Traditional Gorkhali weapons and household tools are far more than instruments of war or labor—they are living archives of ancestral sweat, craftsmanship, valor, and cultural dignity. Documenting, studying, and sustaining these traditions ensures that the proud heritage of Gorkhali civilization endures for future generations.</p>
+        `,
+        hindiContent: `
+            <h2>गोर्खाली हातहतियार (पारम्परिक अस्त्र-शस्त्र) और उनका सांस्कृतिक एवं ऐतिहासिक प्रयोग</h2>
+        <div style="background-color: rgba(139, 0, 0, 0.04); border-left: 4px solid var(--primary-maroon); padding: 16px 20px; border-radius: 0 8px 8px 0; margin-bottom: 24px;">
+            <p style="margin: 0 0 6px 0; font-weight: 700; color: var(--primary-maroon);">संगोष्ठी शोध पत्र</p>
+            <p style="margin: 0;"><strong>प्रस्तोता:</strong> डॉ. तिलक शर्मा, त्यागवीर हेमबरुवा महाविद्यालय, जामुगुड़ीहाट (कुसुमतोला, शोणितपुर, असम)</p>
+        </div>
+
+        <h3>सारांश</h3>
+        <p>इस संगोष्ठी पत्र में गोर्खाली समाज में परम्परा से प्रयुक्त अस्त्र-शस्त्रों और घरेलू उपकरणों के ऐतिहासिक, सांस्कृतिक, सामाजिक और प्रतीकात्मक महत्व का अध्ययन किया गया है। भौतिक संस्कृति किसी भी समुदाय की पहचान, जीवनशैली और शिल्पकला का दर्पण होती है। लोहा, काठ, बाँस और पत्थर से निर्मित ये उपकरण घरेलू, कृषि, धार्मिक तथा रक्षात्मक जीवन से अभिन्न रूप से जुड़े हैं। पत्र में विशेष रूप से <strong>खुकुरी</strong> की संरचना, नालापानी युद्ध (1814) तथा प्रथम और द्वितीय विश्वयुद्ध में उसके योगदान के साथ-साथ कत्ती, खुँडा, भाला, धनुष-बाण, ढाल, कटार, हँसिया, खुर्पा और चुलेंसी आदि का विवरण प्रस्तुत है।</p>
+
+        <h3>1. पृष्ठभूमि और सांस्कृतिक प्रतीक</h3>
+        <p>विद्वान डॉ. नरेन्द्र चापागाईं, रामधारी सिंह दिनकर, दुर्गा घिमिरे और युद्धवीर राणा के अनुसार किसी जाति की पहचान उसकी संस्कृति और पारम्परिक शिल्प में निहित होती है। लोकसंस्कृति के साधक सत्यमोहन जोशी ने इन्हें गोर्खाली वीरता का जीवित प्रतीक माना है। फील्ड मार्शल सैम मानेकशॉ का प्रसिद्ध कथन—<em>"यदि कोई कहता है कि वह मृत्यु से नहीं डरता, तो या तो वह झूठ बोल रहा है या वह गोर्खा है"</em>—खुकुरी और गोर्खाली साहस की विश्वव्यापी प्रतिष्ठा को दर्शाता है।</p>
+
+        <h3>2. युद्ध और विश्व इतिहास में खुकुरी की भूमिका</h3>
+        <ul>
+            <li><strong>नालापानी (खलंगा) युद्ध (1814):</strong> बलभद्र थापा के नेतृत्व में 600 गोर्खा सैनिकों ने तीन बार ब्रिटिश सेना को परास्त किया।</li>
+            <li><strong>प्रथम विश्वयुद्ध (1914–1918):</strong> लगभग एक लाख गोर्खा सैनिकों ने फ्रांस, फ्लैंडर्स, ग्यालिपोली, मेसोपोटामिया और फिलिस्तीन के मोर्चों पर कीचड़ भरे खंदकों में खुकुरी से युद्ध लड़ा। कुलवीर थापा (1915) और करणबहादुर राना (1918) ने विक्टोरिया क्रॉस प्राप्त किया।</li>
+            <li><strong>द्वितीय विश्वयुद्ध (1939–1945):</strong> ढाई लाख से अधिक गोर्खा सैनिक बर्मा (इम्फाल-कोहिमा), उत्तर-पूर्व भारत, उत्तर अफ्रीका, इटली (मॉन्टे कैसिनो) और सिंगापुर में लड़े, जिनमें लालबहादुर थापा, गजे घले, तुलबहादुर पुन और गंजु लामा सहित अनेक वीरों को विक्टोरिया क्रॉस मिला।</li>
+        </ul>
+
+        <h3>3. खुकुरी तथा अन्य प्रमुख पारम्परिक उपकरण</h3>
+        <p>खुकुरी के तीन मुख्य भाग होते हैं—ब्लेड, मूठ और दाप (खोल), जिसके भीतर छोटा चाकू <em>कर्द</em> और धार तेज करने वाला <em>चकमक</em> रहता है। लामपाते, सिरुपाते और भोजपुरे इसके प्रसिद्ध प्रकार हैं। इसके अतिरिक्त तीन फुट लंबी <strong>कत्ती</strong>, मंदिरों में पूजित <strong>खुँडा (तलवार)</strong>, <strong>भाला</strong>, <strong>धनुष-बाण</strong>, <strong>ढाल</strong>, <strong>बन्चरो (कुल्हाड़ी)</strong>, <strong>कटार</strong>, कृषि कार्य के <strong>हँसिया</strong> व <strong>खुर्पा</strong>, रसोई की <strong>चुलेंसी</strong>, और लुहार की भट्टी के <strong>सनासो, बाहुली, चिमटा, झीर, ओदान</strong> व <strong>बासुला</strong> लोकजीवन के अभिन्न अंग हैं।</p>
+
+        <h3>4. संरक्षण और सरकारी योजनाएँ</h3>
+        <p>आधुनिक तकनीक के प्रभाव से पारम्परिक लोहार शिल्प संकट में है। काजीरंगा ऑर्किड गोर्खा सांस्कृतिक संग्रहालय (विनोद खनाल के योगदान से), शैक्षणिक पाठ्यक्रम और सांस्कृतिक प्रदर्शनियों के साथ-साथ भारत सरकार की <strong>पीएम विश्वकर्मा योजना</strong> (₹15,000 टूलकिट अनुदान, ₹500 दैनिक भत्ते के साथ प्रशिक्षण, ₹3 लाख तक बिना गारंटी ऋण), <strong>मेक इन इंडिया</strong>, <strong>मुद्रा योजना</strong>, <strong>GeM पोर्टल</strong> और <strong>हुनर हाट</strong> कारीगरों को नया संबल प्रदान कर रहे हैं।</p>
         `,
         content: `
             <div style="background-color: rgba(139, 0, 0, 0.04); border-left: 4px solid var(--primary-maroon); padding: 16px 20px; border-radius: 0 8px 8px 0; margin-bottom: 24px;">

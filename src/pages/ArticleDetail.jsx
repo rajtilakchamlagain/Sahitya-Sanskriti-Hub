@@ -153,7 +153,7 @@ const ArticleDetail = () => {
                             {[
                                 { id: 'english', label: 'English Edition' },
                                 { id: 'nepali', label: 'मूल नेपाली पाठ (Nepali)' },
-                                { id: 'both', label: 'Bilingual (Both)' }
+                                { id: 'hindi', label: 'हिन्दी संस्करण (Hindi)' }
                             ].map(tab => (
                                 <button
                                     key={tab.id}
@@ -176,7 +176,7 @@ const ArticleDetail = () => {
                             ))}
                         </div>
 
-                        {(readingMode === 'english' || readingMode === 'both') && (
+                        {readingMode === 'english' && (
                             <section aria-label="English Edition" style={{ marginBottom: '36px' }}>
                                 <div
                                     className="article-content"
@@ -185,9 +185,17 @@ const ArticleDetail = () => {
                             </section>
                         )}
 
-                        {(readingMode === 'nepali' || readingMode === 'both') && (
+                        {readingMode === 'hindi' && (
+                            <section aria-label="Hindi Edition" style={{ marginBottom: '36px' }}>
+                                <div
+                                    className="article-content nepali-content"
+                                    dangerouslySetInnerHTML={{ __html: article.hindiContent || article.englishContent }}
+                                />
+                            </section>
+                        )}
+
+                        {readingMode === 'nepali' && (
                             <section aria-label="Original Nepali Text" style={{
-                                marginTop: readingMode === 'both' ? '36px' : '0',
                                 padding: '28px',
                                 backgroundColor: 'rgba(180, 83, 9, 0.03)',
                                 border: '1px solid rgba(180, 83, 9, 0.16)',

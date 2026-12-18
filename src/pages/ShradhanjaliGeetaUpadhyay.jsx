@@ -217,7 +217,7 @@ const ShradhanjaliGeetaUpadhyay = () => {
                     {[
                         { id: 'english', label: 'English Edition' },
                         { id: 'nepali', label: 'मूल नेपाली श्रद्धाञ्जली (Nepali)' },
-                        { id: 'both', label: 'Bilingual (Both)' }
+                        { id: 'hindi', label: 'हिन्दी संस्करण (Hindi)' }
                     ].map(tab => (
                         <button
                             key={tab.id}
@@ -241,7 +241,7 @@ const ShradhanjaliGeetaUpadhyay = () => {
                 </div>
 
                 {/* Comprehensive English Memorial Biography */}
-                {(readingMode === 'english' || readingMode === 'both') && (
+                {readingMode === 'english' && (
                 <section aria-label="English Memorial Biography" style={{ marginBottom: '48px', padding: '32px', background: '#FAF9F6', borderRadius: '16px', border: '1px solid rgba(140, 120, 83, 0.22)' }}>
                     <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '10px' }}>
                         English Memorial Biography • By Dr. Tilak Sarmah
@@ -272,7 +272,20 @@ const ShradhanjaliGeetaUpadhyay = () => {
                 </section>
                 )}
 
-                {(readingMode === 'nepali' || readingMode === 'both') && (
+                {readingMode === 'hindi' && (
+                <section aria-label="Hindi Memorial Biography" style={{ marginBottom: '48px', padding: '32px', background: '#FAF9F6', borderRadius: '16px', border: '1px solid rgba(140, 120, 83, 0.22)' }}>
+                    <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '10px' }}>
+                        हिन्दी स्मृति जीवनी • लेखक: डॉ. तिलक शर्मा
+                    </div>
+                    <h2 className="sub-heading" style={{ marginTop: 0 }}>पद्मश्री गीता उपाध्याय ('दीदी') की पुण्य स्मृति में</h2>
+                    <p className="memorial-paragraph">भारतीय नेपाली साहित्य और असम की सांस्कृतिक धारा में 'दीदी' के नाम से स्नेहपूर्ण स्थान रखने वाली <strong>गीता उपाध्याय</strong> का जन्म 14 फरवरी 1939 को विश्वनाथ जिले के गंगामौथान में हुआ था। वे स्वतंत्रता सेनानी छबिलाल उपाध्याय की पौत्री तथा साहित्यकार टंकनाथ उपाध्याय व भागीरथी देवी की सुपुत्री थीं।</p>
+                    <p className="memorial-paragraph">1959 में हेण्डिक गर्ल्स कॉलेज से स्नातक और 1964 में राजनीति विज्ञान में एम.ए. कर वे असम के गोर्खा समुदाय से स्नातकोत्तर उपाधि पाने वाली प्रथम महिला बनीं। सन् 1965 से 1999 तक 34 वर्षों तक उन्होंने शिवसागर कॉलेज में राजनीति विज्ञान पढ़ाया और विभागाध्यक्ष पद से सेवानिवृत्त हुईं।</p>
+                    <h3 className="sub-heading">साहित्यिक अवदान एवं राष्ट्रीय सम्मान</h3>
+                    <p className="memorial-paragraph">उनका ऐतिहासिक उपन्यास <em>'जन्मभूमि मेरो स्वदेश'</em> (2013) गुवाहाटी विश्वविद्यालय के पाठ्यक्रम में शामिल है और इसे 2016 में <strong>साहित्य अकादेमी पुरस्कार</strong> प्राप्त हुआ। विश्वप्रसिद्ध कृति <em>'द डायरी ऑफ एनी फ्रैंक'</em> का असमिया एवं नेपाली में अनुवाद कर उन्होंने क्षेत्रीय पाठकों को विश्व साहित्य से जोड़ा। उन्हें <strong>साहित्य अकादेमी अनुवाद पुरस्कार (2012)</strong>, <strong>पद्मश्री (2025)</strong> और <strong>सती साधनी पुरस्कार (2026)</strong> से सम्मानित किया गया। 13 जुलाई 2026 (भानु जयन्ती) को उनके महाप्रयाण से साहित्य जगत अपूरणीय क्षति से शोकसंतप्त है।</p>
+                </section>
+                )}
+
+                {readingMode === 'nepali' && (
                 <div>
                 <h3 className="sub-heading" style={{ marginTop: 0 }}>मूल नेपाली श्रद्धाञ्जली • Original Nepali Memorial</h3>
                 <p className="memorial-paragraph">

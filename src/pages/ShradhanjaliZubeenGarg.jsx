@@ -229,7 +229,7 @@ const ShradhanjaliZubeenGarg = () => {
                     {[
                         { id: 'english', label: 'English Edition' },
                         { id: 'nepali', label: 'मूल नेपाली श्रद्धाञ्जली (Nepali)' },
-                        { id: 'both', label: 'Bilingual (Both)' }
+                        { id: 'hindi', label: 'हिन्दी संस्करण (Hindi)' }
                     ].map(tab => (
                         <button
                             key={tab.id}
@@ -253,7 +253,7 @@ const ShradhanjaliZubeenGarg = () => {
                 </div>
 
                 {/* Primary English Tribute Section */}
-                {(readingMode === 'english' || readingMode === 'both') && (
+                {readingMode === 'english' && (
                 <section aria-label="English Memorial Tribute" style={{ marginBottom: '40px', padding: '32px', background: '#fff', borderRadius: '16px', border: '1px solid rgba(140,120,83,0.18)', boxShadow: '0 8px 30px rgba(0,0,0,0.04)' }}>
                     <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '12px' }}>
                         English Memorial Essay • By Dr. Tilak Sarmah
@@ -289,7 +289,22 @@ const ShradhanjaliZubeenGarg = () => {
                 </section>
                 )}
 
-                {(readingMode === 'nepali' || readingMode === 'both') && (
+                {readingMode === 'hindi' && (
+                <section aria-label="Hindi Memorial Tribute" style={{ marginBottom: '40px', padding: '32px', background: '#fff', borderRadius: '16px', border: '1px solid rgba(140,120,83,0.18)', boxShadow: '0 8px 30px rgba(0,0,0,0.04)' }}>
+                    <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '12px' }}>
+                        हिन्दी श्रद्धांजलि आलेख • लेखक: डॉ. तिलक शर्मा
+                    </div>
+                    <h2 className="section-heading" style={{ marginTop: 0 }}>जुबीन गर्ग की स्मृति में: असम का अमर स्वर</h2>
+                    <p>जुबीन गर्ग अपने अमर गीतों के माध्यम से सदैव जीवित रहेंगे। असम की पावन धरती पर जन्मे जुबीन भारतीय संगीत जगत के ऐसे प्रकाश-स्तंभ थे जिनकी चमक ने पूरे विश्व को आलोकित किया।</p>
+                    <h3 className="section-heading">प्रारम्भिक जीवन और साहित्यिक परिवेश</h3>
+                    <p>18 नवंबर 1972 को मेघालय के तुरा में मोहिनी मोहन बरठाकुर (मजिस्ट्रेट एवं प्रतिष्ठित कवि 'कपिल बरठाकुर') और स्वर्गीय इली बरठाकुर (नृत्यांगना, गायिका व अभिनेत्री) के घर जन्मे जुबीन ने बचपन से ही पुस्तकें पढ़ने और वाद्ययंत्र बजाने का संस्कार पाया।</p>
+                    <h3 className="section-heading">संगीत यात्रा और बहुभाषी योगदान</h3>
+                    <p>1992 के प्रथम एल्बम <em>'अनामिका'</em> से असमिया संगीत में क्रांति लाने के बाद 2006 में <em>'या अली'</em> गीत से उन्होंने विश्व स्तर पर प्रसिद्धि पाई। उन्होंने असमिया, हिन्दी, बंगाली, नेपाली, बोडो सहित 40 से अधिक भाषाओं में 38,000 से अधिक गीत गाए। 55वें राष्ट्रीय फिल्म पुरस्कार, फिल्मफेयर, आईफा, ज़ी सिने व प्राग सिने सम्मानों से विभूषित जुबीन ने कोरोना काल में अपना घर कोविड केयर सेंटर बनाया तथा बाढ़ पीड़ितों व जीव-जन्तुओं की रक्षा में जीवन समर्पित किया।</p>
+                    <p>19 सितंबर 2025 को सिंगापुर में 52 वर्ष की आयु में उनके असामयिक निधन पर पूरे असम और भारत ने अश्रुपूर्ण विदाई दी। उनका स्वर और मानवीय करुणा सदैव अमर रहेंगे।</p>
+                </section>
+                )}
+
+                {readingMode === 'nepali' && (
                 <div>
                 <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '8px' }}>
                     मूल नेपाली श्रद्धाञ्जली • Original Nepali Tribute
