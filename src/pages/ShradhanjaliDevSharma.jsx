@@ -1,14 +1,16 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { BookOpen, MapPin, Calendar, Heart, Award, ArrowDown, Sparkles, GraduationCap, Briefcase, Users, Anchor } from 'lucide-react';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const ShradhanjaliDevSharma = () => {
     const sectionRefs = useRef([]);
     const contentRef = useRef(null);
+    const [readingMode, setReadingMode] = useState('english');
 
     useEffect(() => {
         const observerOptions = { threshold: 0.1, rootMargin: '0px' };
@@ -80,35 +82,39 @@ const ShradhanjaliDevSharma = () => {
                 </aside>
                 
                 <section className="reveal content-flow" ref={el => sectionRefs.current[2] = el}>
+                    <EditionLanguageBar mode={readingMode} onChange={setReadingMode} theme="dark" />
                     <h1>Dev Sharma Chapagai <span style={{ display: 'block', fontSize: 'clamp(22px, 3vw, 32px)', opacity: 0.85, marginTop: '8px' }}>देव शर्मा चापागाईं</span></h1>
                     <p className="bio-subtitle">Ideal Educator • Community Servant • Guiding Light (1941–2022)</p>
                     
                     <div className="story-section">
-                        <h2><Heart size={22} /> Birth &amp; Early Roots (जन्म र आरम्भ)</h2>
+                        <h2><Heart size={22} /> {readingMode === 'nepali' ? 'जन्म र आरम्भ' : readingMode === 'hindi' ? 'जन्म एवं पारिवारिक परिचय' : 'Birth & Early Roots'}</h2>
                         <div className="story-text">
-                            <p>The Jamugurihat and Gamiripal community deeply mourned the passing of respected educator and social worker <strong>Dev Sharma Chapagai</strong> on Thursday, January 27, 2022, at the age of 82. Born on February 28, 1941, as the fifth among seven sons of Balabhadra Sharma Chapagai and Madhumaya Devi, he embodied humility, discipline, and selfless service throughout his life.</p>
-                            <p>गत अंग्रेजी २७ जनवरी बृहस्पतिबारका दिन गमिरिपाल निवासी कृति शिक्षक, समाज सेवक देव शर्मा चापागाईंको ८२ वर्षको उमेरमा परलोक भएको समाचारले क्षेत्रमा शोक छाएको छ। बलभद्र शर्मा चापागाई र मधुमाया देवीका सन्तान, सात भाइ छोरा मध्ये ५ नम्बर छोरा देव चापागाईंको जन्म २८ फरवरी सन् १९४१ मा भएको हो।</p>
+                            {readingMode === 'english' && <p>The Jamugurihat and Gamiripal community deeply mourned the passing of respected educator and social worker <strong>Dev Sharma Chapagai</strong> on Thursday, January 27, 2022, at the age of 82. Born on February 28, 1941, as the fifth among seven sons of Balabhadra Sharma Chapagai and Madhumaya Devi, he embodied humility, discipline, and selfless service throughout his life.</p>}
+                            {readingMode === 'hindi' && <p>27 जनवरी 2022 को गमिरीपाल निवासी आदर्श शिक्षक एवं समाजसेवी <strong>देव शर्मा चापागाईं</strong> का 82 वर्ष की आयु में निधन हो गया। बलभद्र शर्मा चापागाईं और मधुमाया देवी के सात पुत्रों में पाँचवें देव शर्मा चापागाईं का जन्म 28 फरवरी 1941 को हुआ था।</p>}
+                            {readingMode === 'nepali' && <p>गत अंग्रेजी २७ जनवरी बृहस्पतिबारका दिन गमिरिपाल निवासी कृति शिक्षक, समाज सेवक देव शर्मा चापागाईंको ८२ वर्षको उमेरमा परलोक भएको समाचारले क्षेत्रमा शोक छाएको छ। बलभद्र शर्मा चापागाई र मधुमाया देवीका सन्तान, सात भाइ छोरा मध्ये ५ नम्बर छोरा देव चापागाईंको जन्म २८ फरवरी सन् १९४१ मा भएको हो।</p>}
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><GraduationCap size={22} /> Educational Journey (शैक्षिक यात्रा)</h2>
+                        <h2><GraduationCap size={22} /> {readingMode === 'nepali' ? 'शैक्षिक यात्रा' : readingMode === 'hindi' ? 'शैक्षणिक यात्रा' : 'Educational Journey'}</h2>
                         <div className="story-text">
-                            <p>After completing his primary schooling in his home village, he passed the Matriculation examination from Jamuguri Higher Secondary School. While pursuing Pre-University (PU) studies at Tyagbir Hem Baruah College, he also successfully passed the <em>Kovid</em> Hindi examination—demonstrating early linguistic versatility and scholarly dedication.</p>
-                            <p>उनले प्राथमिक शिक्षा गाउँकै स्कूलबाट पुरा गरेपछि जामुगुडी उच्चतर माध्यमिक विद्यालयबाट मेट्रिक परीक्षा उत्तीर्ण गरेका थिए। त्यसपछि त्यागवीर हेमबरुवा महाविद्यालयमा पि यु (PU) सम्म अध्ययन गर्दागर्दै उनले कोविद परीक्षा समेत सफलतापूर्वक पुरा गरे, जुन उनको बहुमुखी प्रतिभाको प्रमाण थियो।</p>
+                            {readingMode === 'english' && <p>After completing his primary schooling in his home village, he passed the Matriculation examination from Jamuguri Higher Secondary School. While pursuing Pre-University (PU) studies at Tyagbir Hem Baruah College, he also successfully passed the <em>Kovid</em> Hindi examination—demonstrating early linguistic versatility and scholarly dedication.</p>}
+                            {readingMode === 'hindi' && <p>गाँव के विद्यालय से प्राथमिक शिक्षा पूर्ण कर उन्होंने जामुगुड़ी उच्चतर माध्यमिक विद्यालय से मैट्रिक परीक्षा उत्तीर्ण की। त्यागवीर हेमबरुवा महाविद्यालय में अध्ययन के साथ ही उन्होंने <em>कोविद</em> हिन्दी परीक्षा भी सफलतापूर्वक उत्तीर्ण की।</p>}
+                            {readingMode === 'nepali' && <p>उनले प्राथमिक शिक्षा गाउँकै स्कूलबाट पुरा गरेपछि जामुगुडी उच्चतर माध्यमिक विद्यालयबाट मेट्रिक परीक्षा उत्तीर्ण गरेका थिए। त्यसपछि त्यागवीर हेमबरुवा महाविद्यालयमा पि यु (PU) सम्म अध्ययन गर्दागर्दै उनले कोविद परीक्षा समेत सफलतापूर्वक पुरा गरे, जुन उनको बहुमुखी प्रतिभाको प्रमाण थियो।</p>}
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><Briefcase size={22} /> Forty Years of Teaching Service (४० वर्षको शिक्षण सेवा)</h2>
+                        <h2><Briefcase size={22} /> {readingMode === 'nepali' ? '४० वर्षको शिक्षण सेवा' : readingMode === 'hindi' ? '40 वर्षों की शिक्षण सेवा' : 'Forty Years of Teaching Service'}</h2>
                         <div className="story-text">
-                            <p>Upon completing his <em>Kovid</em> qualification, Dev Sharma began teaching without salary at Sootea Academy High School—earning universal admiration for his idealism. Later, he received a permanent appointment as a Hindi teacher at Badpokharipar M.V. School, where he illuminated young minds for nearly forty years before retiring in 2002.</p>
-                            <p>चापागाईंले कोविद परीक्षा पुरा गरेपछि सतियाको एकादेमी हाई स्कुलमा अवैतनिक रूपमा शिक्षकको सेवा सुरु गरे। पछि आफ्नै स्थानीय क्षेत्र बडपोखरीपार एम भी स्कुलमा हिन्दी शिक्षकको रुपमा स्थायी नियुक्ति पाए। नोकरी कालको करिब ४० वर्ष लामो समय शिक्षाकै उज्यालो छर्नमा खर्चिएर उनले सन् २००२ मा अवकाश ग्रहण गरेका थिए।</p>
+                            {readingMode === 'english' && <p>Upon completing his <em>Kovid</em> qualification, Dev Sharma began teaching without salary at Sootea Academy High School—earning universal admiration for his idealism. Later, he received a permanent appointment as a Hindi teacher at Badpokharipar M.V. School, where he illuminated young minds for nearly forty years before retiring in 2002.</p>}
+                            {readingMode === 'hindi' && <p>कोविद उपाधि के बाद उन्होंने सूतिया के एकेडमी हाई स्कूल में निःशुल्क (अवैतनिक) शिक्षण सेवा आरम्भ की। तत्पश्चात बडपोखरीपार एम.वी. स्कूल में स्थायी हिन्दी शिक्षक के रूप में लगभग 40 वर्षों तक शिक्षा का प्रकाश फैलाकर सन् 2002 में सेवानिवृत्त हुए।</p>}
+                            {readingMode === 'nepali' && <p>चापागाईंले कोविद परीक्षा पुरा गरेपछि सतियाको एकादेमी हाई स्कुलमा अवैतनिक रूपमा शिक्षकको सेवा सुरु गरे। पछि आफ्नै स्थानीय क्षेत्र बडपोखरीपार एम भी स्कुलमा हिन्दी शिक्षकको रुपमा स्थायी नियुक्ति पाए। नोकरी कालको करिब ४० वर्ष लामो समय शिक्षाकै उज्यालो छर्नमा खर्चिएर उनले सन् २००२ मा अवकाश ग्रहण गरेका थिए।</p>}
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><Users size={22} /> Community Leadership &amp; Service (सामाजिक योगदान)</h2>
+                        <h2><Users size={22} /> {readingMode === 'nepali' ? 'सामाजिक योगदान' : readingMode === 'hindi' ? 'सामाजिक योगदान' : 'Community Leadership & Service'}</h2>
                         <div className="legacy-grid">
                             <div className="legacy-card">
                                 <h3>Village Development Committee</h3>
@@ -134,10 +140,11 @@ const ShradhanjaliDevSharma = () => {
                     </div>
 
                     <div className="story-section">
-                        <h2><Anchor size={22} /> Family &amp; Enduring Legacy (परिवार र विरासत)</h2>
+                        <h2><Anchor size={22} /> {readingMode === 'nepali' ? 'परिवार र विरासत' : readingMode === 'hindi' ? 'परिवार एवं विरासत' : 'Family & Enduring Legacy'}</h2>
                         <div className="story-text">
-                            <p>Gentle, approachable, and principled, Dev Sharma Chapagai leaves behind a loving family of three sons, two daughters, daughters-in-law, sons-in-law, and grandchildren—bequeathing to them and his hundreds of former students an enduring legacy of moral character and learning.</p>
-                            <p>एक सहज, सरल र आदर्श स्वभावका चापागाईंले आफ्ना तीन छोरा-बुहारी (एक अविवाहित), दुई छोरी-जुवाईं र नाति-नातिनाहरूको एक सुखी परिवारलाई संस्कार र ज्ञानको सम्पत्ति छाडेर जानुभएको छ।</p>
+                            {readingMode === 'english' && <p>Gentle, approachable, and principled, Dev Sharma Chapagai leaves behind a loving family of three sons, two daughters, daughters-in-law, sons-in-law, and grandchildren—bequeathing to them and his hundreds of former students an enduring legacy of moral character and learning.</p>}
+                            {readingMode === 'hindi' && <p>सरल, सहज एवं आदर्श स्वभाव के देव शर्मा चापागाईं अपने तीन पुत्र, दो पुत्रियाँ और नाती-नातिनों के सुखी परिवार सहित सैकड़ों विद्यार्थियों के लिए ज्ञान व संस्कार की अमूल्य विरासत छोड़ गए हैं।</p>}
+                            {readingMode === 'nepali' && <p>एक सहज, सरल र आदर्श स्वभावका चापागाईंले आफ्ना तीन छोरा-बुहारी (एक अविवाहित), दुई छोरी-जुवाईं र नाति-नातिनाहरूको एक सुखी परिवारलाई संस्कार र ज्ञानको सम्पत्ति छाडेर जानुभएको छ।</p>}
                         </div>
                     </div>
                 </section>

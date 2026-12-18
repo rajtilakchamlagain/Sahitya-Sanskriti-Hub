@@ -4,6 +4,7 @@ import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const ShradhanjaliGeetaUpadhyay = () => {
     const contentRef = useRef(null);
@@ -212,33 +213,8 @@ const ShradhanjaliGeetaUpadhyay = () => {
             </div>
 
             <main className="content-wrapper" ref={contentRef}>
-                {/* Language Edition Switcher */}
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '24px', padding: '6px', backgroundColor: 'rgba(140,120,83,0.08)', borderRadius: '12px', border: '1px solid rgba(140,120,83,0.2)', width: 'fit-content' }}>
-                    {[
-                        { id: 'english', label: 'English Edition' },
-                        { id: 'nepali', label: 'मूल नेपाली श्रद्धाञ्जली (Nepali)' },
-                        { id: 'hindi', label: 'हिन्दी संस्करण (Hindi)' }
-                    ].map(tab => (
-                        <button
-                            key={tab.id}
-                            type="button"
-                            onClick={() => setReadingMode(tab.id)}
-                            style={{
-                                padding: '8px 16px',
-                                borderRadius: '8px',
-                                border: 'none',
-                                cursor: 'pointer',
-                                fontSize: '13px',
-                                fontWeight: 600,
-                                backgroundColor: readingMode === tab.id ? '#8C7853' : 'transparent',
-                                color: readingMode === tab.id ? '#fff' : '#333',
-                                transition: 'all 0.2s ease'
-                            }}
-                        >
-                            {tab.label}
-                        </button>
-                    ))}
-                </div>
+                {/* High-visibility 3-Language Switcher */}
+                <EditionLanguageBar mode={readingMode} onChange={setReadingMode} theme="light" />
 
                 {/* Comprehensive English Memorial Biography */}
                 {readingMode === 'english' && (

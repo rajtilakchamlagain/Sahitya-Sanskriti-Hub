@@ -11,6 +11,7 @@ import RetentionLoop from '../components/RetentionLoop';
 import ReadingProgressBar from '../components/ReadingProgressBar'; // New Component
 import BackButton from '../components/BackButton';
 import EnglishSummaryCard from '../components/EnglishSummaryCard';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const StoryDetail = () => {
     const { id } = useParams();
@@ -122,43 +123,8 @@ const StoryDetail = () => {
 
                 {story.englishContent ? (
                     <>
-                        {/* Language Edition Switcher */}
-                        <div style={{
-                            display: 'flex',
-                            flexWrap: 'wrap',
-                            gap: '8px',
-                            marginBottom: '24px',
-                            padding: '6px',
-                            backgroundColor: 'rgba(139, 0, 0, 0.04)',
-                            borderRadius: '12px',
-                            border: '1px solid rgba(139, 0, 0, 0.1)',
-                            width: 'fit-content'
-                        }}>
-                            {[
-                                { id: 'english', label: 'English Edition' },
-                                { id: 'nepali', label: 'मूल नेपाली कथा (Nepali)' },
-                                { id: 'hindi', label: 'हिन्दी संस्करण (Hindi)' }
-                            ].map(tab => (
-                                <button
-                                    key={tab.id}
-                                    type="button"
-                                    onClick={() => setReadingMode(tab.id)}
-                                    style={{
-                                        padding: '8px 16px',
-                                        borderRadius: '8px',
-                                        border: 'none',
-                                        cursor: 'pointer',
-                                        fontSize: '13px',
-                                        fontWeight: 600,
-                                        backgroundColor: readingMode === tab.id ? 'var(--primary-maroon)' : 'transparent',
-                                        color: readingMode === tab.id ? '#fff' : 'var(--text-charcoal)',
-                                        transition: 'all 0.2s ease'
-                                    }}
-                                >
-                                    {tab.label}
-                                </button>
-                            ))}
-                        </div>
+                        {/* High-visibility 3-Language Switcher */}
+                        <EditionLanguageBar mode={readingMode} onChange={setReadingMode} theme="light" />
 
                         {readingMode === 'english' && (
                             <section aria-label="English Translation and Commentary" style={{ marginBottom: '36px' }}>

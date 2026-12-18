@@ -44,6 +44,12 @@ export const poems = [
         <p><strong>Poetic Imagery &amp; Craft:</strong> Notice the quiet contrast between the vibrant dreams of youth ("carving dreams along life's mysterious journey") and the silent stillness of the sky at life's close. The recurring motif of dust and rising sparks echoes classical Vedantic wisdom: the body returns to the five elements while unfinished aspirations linger only as a written chronicle of human experience.</p>
         <p><strong>Cultural &amp; Spiritual Resonance:</strong> Far from morbid despair, the closing stanza invites readers to live thoughtfully, value the brief gift of breath, and cultivate inner detachment (<em>vairagya</em>) amidst daily struggles.</p>
         `,
+        hindiTranslation: `
+            <p>एक दिन मिट जाएँगी मन की आशाएँ,<br />मिट जाएँगे वेदना के भार,<br />विलीन हो जाएगा यह शरीर धूल समान धरती में।</p><p>जड़ बनता जा रहा शरीर, तुलसी-गंगाजल पिलाकर,<br />निस्तब्ध आकाश तले मालाओं से सजाते हैं।<br />चिता की लपटों संग शून्य गगन में चिंगारियाँ धुआँ बन फैलती हैं।<br />जीवन भर कितने सपने गढ़े—कुछ पूरे हुए, कुछ अधूरे रह गए।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'एक दिन'</strong> डॉ. तिलक शर्मा की दार्शनिक कविता है जो जीवन की नश्वरता और आत्मिक वैराग्य का बोध कराती है। यह स्मरण कराती है कि भौतिक शरीर पंचतत्व में विलीन हो जाता है, अतः जीवन को सार्थक कर्मों और करुणा से भरना चाहिए।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=800&auto=format&fit=crop",
         about: {
@@ -77,6 +83,12 @@ export const poems = [
         englishCommentary: `
             <p><strong>Prerana Ho (It Is Inspiration)</strong> is an aphoristic, escalating lyric exploring the inner anatomy of art and creative truth. Using a traditional South Asian rhetorical ladder—negating each outward label to reveal a deeper reality beneath—Dr. Tilak Sarmah moves from mechanical reproduction (<em>photo</em>) to artistic vision (<em>portrait</em>), inner spark (<em>inspiration</em>), disciplined craft (<em>creation</em>), and finally <em>Atma Manthan</em> (deep spiritual self-churning).</p>
         <p><strong>Literary Significance:</strong> Echoing the mythological <em>Samudra Manthan</em> (churning of the ocean), the poem reminds writers and readers alike that genuine literature never stops at surface appearances. True art is born only when observation descends into honest introspection and moral clarity.</p>
+        `,
+        hindiTranslation: `
+            <p>यह फोटो नहीं, यह तस्वीर है;<br />यह तस्वीर नहीं, यह प्रेरणा है;<br />यह प्रेरणा नहीं, यह सृजन है;<br />यह सृजन नहीं, यह चिन्तन है;<br />यह चिन्तन नहीं—यह आत्म-मंथन है।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'प्रेरणा हो'</strong> कला और साहित्य के गहन मर्म को उजागर करती है। बाह्य रूप से आरम्भ होकर कविता भीतर के 'आत्म-मंथन' तक पहुँचती है, जो सच्चे साहित्य का उद्गम स्थल है।</p>
         `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?q=80&w=800&auto=format&fit=crop",
@@ -171,6 +183,12 @@ export const poems = [
             <p><strong>Brahmaputrako Tapu (The Island of the Brahmaputra)</strong> is an extraordinary cultural and historical ballad celebrating the Assamese-Nepali pastoral community living along the river islands (<em>tapu / chapori</em>) of the mighty Brahmaputra. Mentioning specific family lineages—Timsina, Koirala, Adhikari, Kafle, Chamlagai, and Yogi—and real settlements such as Muse Island, Roumari, and Gamiripal, the poem preserves living social memory in verse.</p>
         <p><strong>From Cattle-Sheds to Classrooms:</strong> The poem's most moving transition occurs in the fifth stanza, tracing how pioneers who first learned the Nepali alphabet inside bamboo cattle-sheds (<em>goth</em>) walked miles to local schools so their children and grandchildren could become scholars and educators. Blending romantic folklore with agrarian history, Dr. Tilak Sarmah honors the quiet resilience of Gorkha families woven deeply into Assam's riverine landscape.</p>
         `,
+        hindiTranslation: `
+            <p>तुरा महाजन के सपने में राजकुमारी आने लगीं—<br />जंगल साफ़ कर गोठ की ओर बढ़ते छम-छम पायल सुनाई दी।<br />तिम्सिनापाल, राधाबरे, किस्ते, योगी—मुसे टापू पर हमारे गोठ हैं;<br />बचपन में गोठ में 'क, ख' पढ़कर आज संतानों को विद्यालय भेज ज्ञानवान बनाते हैं।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'ब्रह्मपुत्रको टापु'</strong> असम के ब्रह्मपुत्र द्वीपों (टापुओं) में बसे गोर्खाली समाज की लोकस्मृति, पशुपालन संस्कृति और शिक्षा के प्रति समर्पण का जीवन्त काव्य-दस्तावेज़ है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop",
         tags: ["Nature", "Culture", "Assam"]
@@ -206,6 +224,12 @@ export const poems = [
         englishCommentary: `
             <p><strong>Kasto Samaya (What Times Are These)</strong> is a candid, emotionally charged social reflection on betrayal, ingratitude, and moral erosion within close circles. Built around evocative folk metaphors—milk blending seamlessly with water, a snake emerging through morning fog, and someone seeking protection behind a friend during danger only to turn hostile once safe—the poem captures universal human disillusionment.</p>
         <p><strong>Thematic Resonance:</strong> Its haunting closing refrain—that living as an outsider in a distant land is easier than feeling alienated within one's own home—speaks to anyone who has experienced broken trust in modern society, urging sincerity, loyalty, and self-awareness.</p>
+        `,
+        hindiTranslation: `
+            <p>परायों से अधिक अपने ही निष्ठुर बन जाते हैं,<br />कोलाहल के बीच अपनी आवाज़ अनसुनी रह जाती है।<br />जब बाघ झपट्टा मारने आया तब मेरी ओट में छिपे थे—<br />आज अपनों के बीच पराया बनकर जीना कितना कठिन है।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'कस्तो समय'</strong> आधुनिक समाज में रिश्तों के बदलते रूप और विश्वासघात की पीड़ा को संवेदनशील लोक-प्रतीकों के माध्यम से व्यक्त करती है।</p>
         `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop",
@@ -323,6 +347,12 @@ export const poems = [
             <p><strong>Kavita Lekhna Dhipi Nagar (Do Not Insist That I Write Poetry)</strong> is simultaneously a humble self-portrait and a sweeping homage to the literary and musical pantheon of Assam, Nepal, and world literature. By protesting that his modest verses cannot feed the hungry or match immortal masters, Dr. Tilak Sarmah paradoxically composes one of his richest, most heartfelt poems.</p>
         <p><strong>Literary &amp; Historical Value:</strong> The poem serves as a priceless cultural archive, naming regional Assamese-Nepali poets, singers, and dramatists alongside giants like Bhupen Hazarika, Jyotiprasad Agarwala, Bishnuprasad Rabha, Rabindranath Tagore, William Wordsworth, Laxmiprasad Devkota, and Haribhakta Katuwal. It highlights the poet's deep sense of social responsibility—measuring art not by vanity, but by whether it consoles suffering and illuminates human dignity.</p>
         `,
+        hindiTranslation: `
+            <p>मित्र, मुझे कविता लिखने को मत कहो, ज़िद न करो—<br />मेरी कविता न तो अंधकार मिटा सकती है, न भूखे को एक मुट्ठी अन्न दे सकती है।<br />मैं वर्ड्सवर्थ, टैगोर, पन्त, निराला, विष्णु राभा, ज्योतिप्रसाद, भूपेन दा, भानुभक्त, देवकोटा और कटुवाल जैसे महान स्रष्टाओं को स्मरण करता हूँ।<br />मैं तो एक सूक्ष्म मानव हूँ—इसलिए मित्र, कविता लिखने की ज़िद न करो।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'कविता लेख्न ढिपी नगर'</strong> कवि की विनम्रता के साथ-साथ असम, नेपाल और विश्व साहित्य के महान कवियों व कलाकारों के प्रति श्रद्धांजलि है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=800&auto=format&fit=crop",
         tags: ["Inspiration", "Society", "Art"]
@@ -365,6 +395,12 @@ export const poems = [
             <p><strong>Himali</strong> is a lyrical hymn of reverence to the sacred Himalayan peaks—Annapurna, Kanchenjunga, and Sagarmatha (Mount Everest)—and to the people nourished by their rivers and valleys. Written with musical refrains suitable for choral singing, the poem dissolves the boundary between poet and landscape: the speaker longs to transform into mountain wind and snowmelt flowing beside the peaks.</p>
         <p><strong>Symbolism:</strong> In South Asian and Himalayan literary tradition, the mountains represent spiritual steadfastness, clarity, and cultural roots. By invoking <em>Abhigyan</em> (awakened consciousness), Dr. Sarmah portrays nature not merely as scenery, but as a living spiritual teacher.</p>
         `,
+        hindiTranslation: `
+            <p>हिमालय की तलहटी में बसने वाली तुम हिमाली हो—<br />तुम अन्नपूर्णा हो, तुम कंचनजंघा हो।<br />संसार के शिखर पर बैठकर निर्मल जल देती हो—<br />मैं हवा बनूँ, मैं पानी बनूँ, बहता चलूँ तुम्हारे संग।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'हिमाली'</strong> हिमालय की पावन पर्वत श्रृंखलाओं—अन्नपूर्णा, कंचनजंघा और सागरमाथा—के प्रति प्रकृति-प्रेम और आध्यात्मिक जुड़ाव का मधुर गीत है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop",
         tags: ["Nature", "Culture", "Patriotism"]
@@ -392,6 +428,12 @@ export const poems = [
             <p><strong>Geet (Song of Life)</strong> draws upon a timeless philosophical metaphor shared across both Indian spiritual traditions (<em>Leela</em>) and world drama—life as a theatrical stage where every soul plays alternating roles of joy and grief, meeting and parting, youth and old age, wealth and poverty.</p>
         <p><strong>Why It Endures:</strong> Through crisp, symmetrical couplets set to a gentle lyrical rhythm, the poem offers quiet perspective during turbulent times: neither triumph nor sorrow is permanent, and true wisdom lies in performing one's role gracefully with compassion and equilibrium.</p>
         `,
+        hindiTranslation: `
+            <p>ज़िन्दगी हमारी एक नाटक है, अभिनय करना हमारा काम है—<br />अभिनय करते हैं हम मंच पर सुख-दुःख, जन्म-मृत्यु,<br />आँसू-हँसी, मिलन-बिछोह, राजा और रंक का।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'गीत'</strong> मानव जीवन को रंगमंच का रूपक मानकर यह सिखाती है कि सुख और दुःख दोनों अस्थायी हैं, अतः मनुष्य को समभाव से अपना कर्तव्य निभाना चाहिए।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=800&auto=format&fit=crop",
         tags: ["Life", "Philosophy", "Art"]
@@ -412,6 +454,12 @@ export const poems = [
         englishCommentary: `
             <p><strong>Koshish Garchu Kati Sakchu (I Will Try as Hard as I Can)</strong> is a compact four-line motivational verse—minimalist in length yet resolute in spirit. Rejecting both naive optimism and defeatism, the poet acknowledges past setbacks ("some battles broke into fragments") while affirming unbroken perseverance for the road still ahead.</p>
         <p><strong>Literary Reflection:</strong> Short maxims like this occupy an important place in Nepali didactic poetry, serving as memorable daily affirmations for students, workers, and anyone rebuilding after hardship.</p>
+        `,
+        hindiTranslation: `
+            <p>संघर्ष मेरा कल का था, संघर्ष आज भी जारी है;<br />कुछ संघर्ष टुकड़े-टुकड़े हुए, कुछ संग्रामी यात्रा अभी शेष है।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'कोशिश गर्छु कति सक्छु'</strong> चार पंक्तियों की प्रेरक कविता है जो कठिनाइयों के बावजूद निरन्तर प्रयासरत रहने का संदेश देती है।</p>
         `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=800&auto=format&fit=crop",
@@ -473,6 +521,12 @@ export const poems = [
             <p><strong>Pyaro Darjeeling (Beloved Darjeeling)</strong> is a deeply evocative tribute to the Eastern Himalayan hill town and the ancestral Gorkha heritage rooted in its tea gardens, mountain trails, and working-class resilience. Blending sensory landmarks—Manebhanjang, Batasia Loop's Toy Train, Tiger Hill, the Japanese Peace Pagoda, Durpin Dara in Kalimpong, and Tenzing Norgay's Everest triumph—with intimate family memory, the poem honors the unseen sacrifices of grandfathers and mothers.</p>
         <p><strong>Heart of the Poem:</strong> The unforgettable image of a mother's scarred forehead from the woven <em>namlo</em> tumpline and heavy bamboo <em>doko</em> baskets captures the dignity of hill labor—reminding younger generations that cultural pride is inseparable from gratitude for ancestral sweat.</p>
         `,
+        hindiTranslation: `
+            <p>दार्जिलिंग अत्यन्त रमणीय है, यह गोर्खाभूमि मुझे प्यारी है—<br />यहाँ मेरे दादा ने सुगन्धित फूल और चाय की झाड़ियाँ लगाई थीं।<br />माँ के माथे पर नाम्लो के निशान और टॉय ट्रेन से बतासिया लूप का सौन्दर्य—<br />यह पूर्वजों की धरती, हमारी अस्मिता का घर मुझे प्राणों से प्यारी है।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'प्यारो दार्जिलिङ'</strong> पूर्वजों के परिश्रम, चाय बागानों, टाइगर हिल और माँ के त्याग को नमन करती हुई एक भावुक सांस्कृतिक कविता है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1544634076-a90160ddf44e?q=80&w=800&auto=format&fit=crop",
         tags: ["Darjeeling", "Nostalgia", "Gorkha"]
@@ -512,6 +566,12 @@ export const poems = [
             <p><strong>Ke Bhanu (What Shall I Say)</strong> is a gentle, philosophical meditation on trust, emotional maturity, and quiet companionship. Rather than demanding constant attention, the speaker asks whether love can serve as a quiet lamp—like a framed photograph glanced at morning and night that steadily renews one's strength for daily duties.</p>
         <p><strong>Core Message:</strong> Defining love through faith, wholeness, and selfless encouragement rather than suspicion, the poem contrasts "rocks of distrust" with "a river of nectar-words" capable of making a thousand blossoms open.</p>
         `,
+        hindiTranslation: `
+            <p>क्या कहूँ तुमसे—हम आपस में प्रेरणा बन सकते हैं।<br />जीवन की परिभाषा प्रेम है, यही सत्य है—स्वार्थ नहीं, आस्था है, भरोसा है, धोखा नहीं।<br />अविश्वास के पत्थर न फेंको, अमृत वाणी की नदी बहाओ—हज़ारों कलियाँ खिल उठेंगी।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'के भनुँ'</strong> मानवीय सम्बन्धों में विश्वास, निष्कपट स्नेह और सकारात्मक संवाद की आवश्यकता पर बल देती है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=800&auto=format&fit=crop",
         tags: ["Love", "Relationships", "Inspiration"]
@@ -546,6 +606,12 @@ export const poems = [
             <p><strong>Phulcha Ki Ta (Will It Bloom?)</strong> captures the creative tension between boundless idealism and everyday limitation. Framed as an affectionate letter to a fellow thinker, the poem uses the striking metaphor of a small fish trapped inside a clay water-jar (<em>gagari</em>) while dreaming of rainbows and oceans.</p>
         <p><strong>Hope Amidst Constraints:</strong> Rather than ending in bitterness, the closing question—whether a blossom can still open amid a thousand thorns—captures resilient optimism, affirming that constrained circumstances cannot extinguish a hopeful spirit.</p>
         `,
+        hindiTranslation: `
+            <p>नमस्कार मित्र, आप सकुशल होंगे—<br />आपके सुंदर विचार सुनकर मेरे भीतर का घड़ा छलक उठा।<br />मन था इन्द्रधनुष बन आकाश चमकाऊँ, पर घड़े में सिमटी मछली जैसी विवशता है—<br />फिर भी हज़ार काँटों के बीच शायद कोई फूल खिल उठे!</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'फूल्छ कि त'</strong> सीमाओं और बंधनों के बीच भी आशा और सृजनशीलता को जीवित रखने का संदेश देती है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=800&auto=format&fit=crop",
         tags: ["Friendship", "Hope", "Inspiration"]
@@ -573,6 +639,12 @@ export const poems = [
         `,
         englishCommentary: `
             <p><strong>Naya Saalko Shubhakamana (New Year Wishes)</strong> is an uplifting seasonal lyric celebrating renewal, resilience, and creative courage. Inviting readers to release past disappointments and take flight toward open skies, the poem transforms a traditional New Year greeting into an energetic call for purposeful action and artistic creation.</p>
+        `,
+        hindiTranslation: `
+            <p>नववर्ष की शुभकामनाएँ तुम्हें—स्वागत है नववर्ष का!<br />विफलता और दुःख के पल भूलकर अब नए सृजन का सपना रचो,<br />पक्षी की तरह पंख फैलाकर आकाश की ओर उड़ान भरो—सफलता शिखर चूमेगी।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'नयाँ सालको शुभकामना'</strong> अतीत की निराशा छोड़कर नए उत्साह और रचनात्मक संकल्प के साथ आगे बढ़ने का नववर्ष गीत है।</p>
         `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?q=80&w=800&auto=format&fit=crop",
@@ -635,6 +707,12 @@ export const poems = [
             <p><strong>Manma Bishwas (Faith in the Heart)</strong> is one of Dr. Tilak Sarmah's most vibrant contemporary poems—uniquely bridging classical Indian spirituality, historical women pioneers (Rani Lakshmibai, Sarojini Naidu, Kalpana Chawla, Kiran Bedi), modern pop-culture superheroes, and timeless maxims on mentorship.</p>
         <p><strong>Key Philosophical Insights:</strong> The poem's closing verses distill practical wisdom for young readers: admire others' virtues ("camera"), examine your own faults ("mirror"), unite prayerful humility with tireless effort, and pair modern intellect with ethical discipline (<em>dhyan</em> and <em>yoga</em>) so knowledge serves humanity rather than arrogance.</p>
         `,
+        hindiTranslation: `
+            <p>मन में विश्वास और आस्था हो तो हज़ार ठोकरों के बाद भी निराशा नहीं आती।<br />सच्चे गुरु वे हैं जो हमारे भीतर छिपी शक्ति जगा दें।<br />किसी में गुण देखो तो मन को कैमरा बनाओ, अवगुण देखो तो दर्पण बनाओ;<br />प्रार्थना ईश्वर पर भरोसा कर करो और प्रयास स्वयं पर—योग और ध्यान से ही बुद्धि सृजनशील बनती है।</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'मनमा विश्वास'</strong> आत्मविश्वास, सद्गुरु की भूमिका, सकारात्मक दृष्टि और ध्यान-योग के समन्वय का प्रेरक काव्य है।</p>
+        `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop",
         tags: ["Belief", "Wisdom", "Spirituality"]
@@ -673,6 +751,12 @@ export const poems = [
         englishCommentary: `
             <p><strong>Dhanya Timi Hau Mahan (Blessed Are You, O Noble One)</strong> is an inspiring ode to selfless leadership, creative courage, and civic service. Built on musical metaphors—contrasting a fading evening raga (<em>astaraga</em>) with a life-giving morning melody for the vulnerable—the poem equates moral grandeur with the steadfast, towering presence of the Himalayas.</p>
         <p><strong>Cultural Resonance:</strong> Dedicated to the unsung builders of community, educators, and visionaries, the poem affirms that true greatness lies in self-mastery, intellectual curiosity, and uplifting those who have no voice.</p>
+        `,
+        hindiTranslation: `
+            <p>धन्य तुम हो महान, इस देश के सच्चे सपूत—<br />जन्मभूमि के अबीर से हिमशिखर चमकाने वाले,<br />असहायों का गीत गाने वाले तुम अस्तराग नहीं, प्रातः का उदित राग हो—तुम ही हिमालय हो!</p>
+        `,
+        hindiCommentary: `
+            <p><strong>'धन्य तिमी हौ महान'</strong> समाजसेवी, निडर और सृजनशील व्यक्तित्व को हिमालय के समान गौरवशाली बताते हुए समर्पित वन्दना है।</p>
         `,
         author: "Dr. Tilak Sarmah",
         image: "https://images.unsplash.com/photo-1483728642387-6c3ba6c665e7?q=80&w=800&auto=format&fit=crop",

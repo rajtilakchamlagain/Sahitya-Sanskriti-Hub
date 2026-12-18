@@ -1,5 +1,5 @@
 import { useParams, useNavigate, Link } from 'react-router-dom';
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { poems } from '../data/poems';
 import { ArrowLeft, ArrowRight, Home } from 'lucide-react';
 import LikeButton from '../components/LikeButton';
@@ -12,11 +12,13 @@ import RelatedPoems from '../components/RelatedPoems';
 import BackButton from '../components/BackButton';
 import EnglishSummaryCard from '../components/EnglishSummaryCard';
 import AdSenseUnit from '../components/AdSenseUnit';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const PoemDetail = () => {
     const { id } = useParams();
     const navigate = useNavigate();
     const shareCardRef = useRef(null); // Ref for the hidden high-res card
+    const [readingMode, setReadingMode] = useState('english');
     const poemId = parseInt(id);
     const poem = poems.find(p => p.id === poemId);
 
@@ -102,6 +104,8 @@ const PoemDetail = () => {
 
                 {/* Poem Content */}
                 <main className="poem-reading-container">
+                    <EditionLanguageBar mode={readingMode} onChange={setReadingMode} theme="light" />
+
                     {/* Glassmorphic Capture Area */}
                     <div className="poem-glass-card">
                         
@@ -112,13 +116,6 @@ const PoemDetail = () => {
                         <div className="poem-author-credit">
                             — {poem.author}
                         </div>
-
-                        {/* Integrated Elegant English Summary */}
-                        {poem.englishSummary && (
-                            <div className="poem-english-summary-quote">
-                                {poem.englishSummary}
-                            </div>
-                        )}
 
                         {/* Optional Poem Illustration */}
                         {poem.image && (
@@ -142,18 +139,45 @@ const PoemDetail = () => {
                             </div>
                         )}
 
-                        {/* The formatted HTML Poem */}
-                        <div 
-                            className="nepali-poem-body" 
-                            dangerouslySetInnerHTML={{ __html: poem.excerpt }}
-                        />
+                        {readingMode === 'nepali' && (
+                            <div
+                                className="nepali-poem-body"
+                                dangerouslySetInnerHTML={{ __html: poem.excerpt }}
+                            />
+                        )}
+
+                        {readingMode === 'english' && poem.englishTranslation && (
+                            <div style={{ textAlign: 'left', maxWidth: '680px', margin: '0 auto' }}>
+                                <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '22px', color: 'var(--primary-maroon)', marginBottom: '16px', textAlign: 'center' }}>
+                                    English Verse Translation
+                                </h2>
+                                <div
+                                    style={{ fontSize: '18px', lineHeight: '1.95', color: 'var(--text-charcoal)', fontStyle: 'italic', textAlign: 'center' }}
+                                    dangerouslySetInnerHTML={{ __html: poem.englishTranslation }}
+                                />
+                            </div>
+                        )}
+
+                        {readingMode === 'hindi' && (poem.hindiTranslation ? (
+                            <div style={{ textAlign: 'left', maxWidth: '680px', margin: '0 auto' }}>
+                                <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '22px', color: 'var(--primary-maroon)', marginBottom: '16px', textAlign: 'center' }}>
+                                    हिन्दी काव्यानुवाद
+                                </h2>
+                                <div
+                                    className="nepali-poem-body"
+                                    dangerouslySetInnerHTML={{ __html: poem.hindiTranslation }}
+                                />
+                            </div>
+                        ) : (
+                            <div className="nepali-poem-body" dangerouslySetInnerHTML={{ __html: poem.excerpt }} />
+                        ))}
                         
                     </div>
 
-                    {/* English Translation & Literary Analysis */}
-                    {(poem.englishTranslation || poem.englishCommentary) && (
-                        <section aria-label="English Translation and Literary Analysis" style={{
-                            marginTop: '32px',
+                    {/* Commentary & Companion View */}
+                    {readingMode === 'english' && poem.englishCommentary && (
+                        <section aria-label="Literary Analysis and Cultural Context" style={{
+                            marginTop: '28px',
                             padding: '32px 28px',
                             backgroundColor: 'var(--bg-paper)',
                             borderRadius: '20px',
@@ -161,45 +185,49 @@ const PoemDetail = () => {
                             boxShadow: 'var(--shadow-soft)',
                             textAlign: 'left'
                         }}>
-                            {poem.englishTranslation && (
-                                <div style={{ marginBottom: poem.englishCommentary ? '32px' : 0 }}>
-                                    <h2 style={{
-                                        fontFamily: 'var(--font-heading)',
-                                        fontSize: '22px',
-                                        color: 'var(--primary-maroon)',
-                                        marginTop: 0,
-                                        marginBottom: '16px',
-                                        borderBottom: '1px solid rgba(139, 0, 0, 0.1)',
-                                        paddingBottom: '10px'
-                                    }}>
-                                        English Verse Translation
-                                    </h2>
-                                    <div
-                                        style={{ fontSize: '17px', lineHeight: '1.9', color: 'var(--text-charcoal)', fontStyle: 'italic' }}
-                                        dangerouslySetInnerHTML={{ __html: poem.englishTranslation }}
-                                    />
-                                </div>
-                            )}
+                            <h2 style={{
+                                fontFamily: 'var(--font-heading)',
+                                fontSize: '22px',
+                                color: 'var(--primary-maroon)',
+                                marginTop: 0,
+                                marginBottom: '16px',
+                                borderBottom: '1px solid rgba(139, 0, 0, 0.1)',
+                                paddingBottom: '10px'
+                            }}>
+                                Literary Analysis &amp; Cultural Context
+                            </h2>
+                            <div
+                                style={{ fontSize: '16px', lineHeight: '1.85', color: 'var(--text-charcoal)' }}
+                                dangerouslySetInnerHTML={{ __html: poem.englishCommentary }}
+                            />
+                        </section>
+                    )}
 
-                            {poem.englishCommentary && (
-                                <div>
-                                    <h2 style={{
-                                        fontFamily: 'var(--font-heading)',
-                                        fontSize: '22px',
-                                        color: 'var(--primary-maroon)',
-                                        marginTop: 0,
-                                        marginBottom: '16px',
-                                        borderBottom: '1px solid rgba(139, 0, 0, 0.1)',
-                                        paddingBottom: '10px'
-                                    }}>
-                                        Literary Analysis &amp; Cultural Context
-                                    </h2>
-                                    <div
-                                        style={{ fontSize: '16px', lineHeight: '1.85', color: 'var(--text-charcoal)' }}
-                                        dangerouslySetInnerHTML={{ __html: poem.englishCommentary }}
-                                    />
-                                </div>
-                            )}
+                    {readingMode === 'hindi' && poem.hindiCommentary && (
+                        <section aria-label="Hindi Literary Commentary" style={{
+                            marginTop: '28px',
+                            padding: '32px 28px',
+                            backgroundColor: 'var(--bg-paper)',
+                            borderRadius: '20px',
+                            border: '1px solid rgba(139, 0, 0, 0.12)',
+                            boxShadow: 'var(--shadow-soft)',
+                            textAlign: 'left'
+                        }}>
+                            <h2 style={{
+                                fontFamily: 'var(--font-heading)',
+                                fontSize: '22px',
+                                color: 'var(--primary-maroon)',
+                                marginTop: 0,
+                                marginBottom: '16px',
+                                borderBottom: '1px solid rgba(139, 0, 0, 0.1)',
+                                paddingBottom: '10px'
+                            }}>
+                                साहित्यिक भावार्थ एवं विश्लेषण
+                            </h2>
+                            <div
+                                style={{ fontSize: '16px', lineHeight: '1.85', color: 'var(--text-charcoal)' }}
+                                dangerouslySetInnerHTML={{ __html: poem.hindiCommentary }}
+                            />
                         </section>
                     )}
 

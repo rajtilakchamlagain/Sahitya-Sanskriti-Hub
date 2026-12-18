@@ -5,10 +5,12 @@ import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const ShradhanjaliYadumani = () => {
     const sectionRefs = useRef([]);
     const contentRef = useRef(null);
+    const [readingMode, setReadingMode] = useState('english');
 
     useEffect(() => {
         const observerOptions = { threshold: 0.1, rootMargin: '0px' };
@@ -201,6 +203,7 @@ const ShradhanjaliYadumani = () => {
             </header>
 
             <div className="content-wrapper" ref={contentRef}>
+                <EditionLanguageBar mode={readingMode} onChange={setReadingMode} theme="dark" />
                 {/* Intro Section */}
                 <section className="reveal premium-card" ref={el => sectionRefs.current[1] = el}>
                     <div className="portrait-wrap">
@@ -209,12 +212,22 @@ const ShradhanjaliYadumani = () => {
                         <p style={{ fontSize: '18px', color: '#a0a090', letterSpacing: '4px', textTransform: 'uppercase' }}>A Musical Legacy Remembered</p>
                     </div>
 
-                    <div className="fluid-text" style={{ marginBottom: '36px', paddingBottom: '28px', borderBottom: '1px solid rgba(212,175,55,0.2)' }}>
+                    {readingMode === 'english' && (
+                    <div className="fluid-text">
                         <p><strong>Yadumani Sharma</strong> holds a cherished place among the cultural pioneers of Assam's Gorkha community. Drawn from early childhood to music and literature, he completed his Pre-University examination in 1975 and dedicated his creative energy to nurturing Nepali folk culture, stage programs, and community consciousness across the Gohpur region during the turbulent years of the Assam Agitation.</p>
                         <p>Recognizing that festivals, spiritual faith, and song flow together like a single river, he trained village youth in dance and musical theater—remembered fondly by performers like Sewa Devi who danced under his mentorship. Beyond Nepali melodies, he sang fluently in Assamese, Hindi, and Bengali, earning early acclaim performing timeless compositions by Samar Hazarika, Dr. Bhupen Hazarika, and Hiren Bhattacharya.</p>
                         <p>In 1979, Yadumani Sharma gained recognition as an approved radio artist at <strong>All India Radio (AIR) Guwahati</strong>, during the golden era of the Nepali Purbanchal broadcast coordinated by Ganga Sharma. In an age before television or digital streaming, families across Northeast India gathered around radio sets every afternoon at 3:15 PM waiting for that signature flute prelude and his expressive voice.</p>
                     </div>
+                    )}
 
+                    {readingMode === 'hindi' && (
+                    <div className="fluid-text">
+                        <p>असम के गोर्खा समाज में विशिष्ट स्थान रखने वाले लोकसंगीत साधक <strong>यदुमनि शर्मा</strong> ने सन् 1975 में प्री-यूनिवर्सिटी परीक्षा उत्तीर्ण करने के पश्चात गहपुर क्षेत्र में नेपाली गीत, नृत्य और सांस्कृतिक चेतना को जन-जन तक पहुँचाया।</p>
+                        <p>उन्होंने केवल नेपाली ही नहीं, अपितु असमिया, हिन्दी और बंगाली भाषाओं में भी गीत गाकर समर हजारिका, डॉ. भूपेन हजारिका और हिरेन भट्टाचार्य की रचनाओं से कम आयु में ही प्रसिद्धि प्राप्त की। सन् 1979 में वे <strong>आकाशवाणी (All India Radio) गुवाहाटी</strong> के स्वीकृत रेडियो कलाकार बने—जहाँ अपराह्न 3:15 बजे पूर्वांचल कार्यक्रम में बांसुरी की धुन के साथ उनके गीत पूरे पूर्वोत्तर के श्रोताओं को मंत्रमुग्ध करते थे।</p>
+                    </div>
+                    )}
+
+                    {readingMode === 'nepali' && (
                     <div className="fluid-text">
                         <p>असमे गोर्खा समाजका विशिष्ट व्यक्तित्व यदुमनि शर्मा हाम्रो समाजमा परिचित नाम हो। सानैदेखि संगीत साहित्य आदि क्षेत्रमा रुचि राख्ने यदुमनि शर्मा सन् १९७५ मा पि यु परीक्षा पास गरिसकेपछि सांस्कृतिक क्षेत्रमा आफ्नो योगदान अघि बढाउँछन्। गहपुर क्षेत्रमा नेपाली समाजमा गोर्खाली संस्कृतिलाई गीत र संस्कृतिका विभिन्न कार्यक्रम गराएर सामाजिक सांस्कृतिक भावना जगाएका छन्।</p>
                         
@@ -226,6 +239,7 @@ const ShradhanjaliYadumani = () => {
 
                         <p>असमका विभिन्न कलाकारहरूले दिएको योगदान भित्र यदुमनि शर्मा जस्ता प्रतिभाको योगदान यो समाजका लागि उल्लेखनीय छ।</p>
                     </div>
+                    )}
                 </section>
 
                 {/* The Treasure Map of Songs */}
@@ -274,11 +288,21 @@ const ShradhanjaliYadumani = () => {
                         "A poet or artist's expression is never merely a private voice—it gives outward light to the shared joys, struggles, tenderness, and longings resting inside every human heart. Yadumani Sharma was one such inspiring artist."
                     </div>
 
-                    <div className="fluid-text" style={{ marginBottom: '36px', paddingBottom: '28px', borderBottom: '1px solid rgba(212,175,55,0.2)' }}>
+                    {readingMode === 'english' && (
+                    <div className="fluid-text">
                         <p>Beyond public stages, Yadumani Sharma shared an intimate family bond with <strong>Dr. Tilak Sarmah</strong> as his maternal uncle-in-law (<em>Mama Sasura</em>) through marriage into the Timsina family of Gohpur. Whenever Dr. Sarmah visited during Dashain or family gatherings—first from Gogamukh and later in Gohpur—his eyes immediately turned toward the harmonium, tabla, and guitar arranged lovingly in the parlor.</p>
                         <p>As soon as Dr. Sarmah opened the harmonium to hum a tune, Yadumani Sharma would join him, recounting musical memories and singing with luminous clarity, refined diction, and effortless rhythmic grace—even when frail health made singing difficult in his later years. His home remained a living sanctuary of song and cultural dialogue until his passing on <strong>April 2, 2025</strong>, leaving behind an inspiring legacy for future generations of artists.</p>
                     </div>
+                    )}
 
+                    {readingMode === 'hindi' && (
+                    <div className="fluid-text">
+                        <p>सार्वजनिक मंचों से परे यदुमनि शर्मा जी <strong>डॉ. तिलक शर्मा</strong> के साथ आत्मीय पारिवारिक सम्बन्ध (मामा ससुर) में जुड़े थे। गोगामुख और बाद में गहपुर में जब भी डॉ. शर्मा दशहरे आदि अवसरों पर उनके घर जाते, बैठक में सजे हारमोनियम, तबला और गिटार स्वतः आकर्षित कर लेते।</p>
+                        <p>जैसे ही डॉ. शर्मा हारमोनियम पर गुनगुनाते, यदुमनि शर्मा जी पुराने संगीत प्रसंग सुनाते हुए अपनी मधुर आवाज़ और अद्भुत शब्द-उच्चारण से गीत सुनाने लगते—अस्वस्थता के दिनों में भी संगीत के प्रति उनका प्रेम अडिग रहा। <strong>2 अप्रैल 2025</strong> को उनके निधन से समाज ने एक अनुपम संगीत साधक को खो दिया।</p>
+                    </div>
+                    )}
+
+                    {readingMode === 'nepali' && (
                     <div className="fluid-text">
                         <p>अब हाम्रो साइनो सम्पर्कको कुरो गर्नु हो भने हाम्रो सम्बन्ध गहपूर निवासी तिम्सिना परिवारकै भान्जी उमाकान्त तिम्सिनाकी छोरीसँग हाम्रो दाम्पत्य जीवन सुरु हुँदा यदुमनि शर्मा हाम्रा मामा ससुराको सम्बन्धमा गाँसिनुभएको छ। पहिला उहाँको गोगामुखमा बसोबास थियो। भेटघाट कम्ती थियो। जब गहपुरमा बस्न थाल्नुभयो तब वर्षमा दुई एकपल्ट भेट्ने मौका हुनथाल्यो। म उनीप्रति आग्रही पनि थिएँ। किनकि उनी एकजना विशिष्ट कलाकार हुनुहुन्छ कलाकारप्रति मेरो त्यसै झुकाउ पनि छ। गीत सुन्ने गुनगुनाउने बानी पनि छ।</p>
                         
@@ -292,6 +316,7 @@ const ShradhanjaliYadumani = () => {
                         
                         <p style={{ textAlign: 'center', color: '#D4AF37', marginTop: '30px', fontSize: '24px' }}>ॐ शान्तिः शान्तिः शान्तिः।</p>
                     </div>
+                    )}
 
                     <div className="signature-block">
                         <div className="signature-text">— ड० तिलक शर्मा</div>

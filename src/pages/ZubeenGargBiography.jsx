@@ -6,11 +6,13 @@ import SocialShare from '../components/SocialShare';
 import BackButton from '../components/BackButton';
 import ExpandableSection from '../components/ExpandableSection';
 import CommentSection from '../components/CommentSection';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const ZubeenGargBiography = () => {
     const [scrolled, setScrolled] = useState(false);
     const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
     const [activeTheme, setActiveTheme] = useState('theme-iconic');
+    const [readingMode, setReadingMode] = useState('english');
     const contentRef = useRef(null);
 
     useEffect(() => {
@@ -177,47 +179,78 @@ const ZubeenGargBiography = () => {
 
             {/* Content Container for Share/Screenshot */}
             <div ref={contentRef} style={styles.contentSection}>
+                <EditionLanguageBar mode={readingMode} onChange={setReadingMode} theme="dark" />
                 
-                {/* 1st: The Poem (Yug Purush / जुबिन गर्गको जीवन यात्रा) */}
+                {/* 1st: The Poem */}
                 <div className="theme-section" data-theme="theme-iconic">
-                <ExpandableSection title="Yug Purush: Poetic Tribute (जुबिन गर्गको जीवन यात्रा)" icon={Star} defaultOpen={true}>
+                <ExpandableSection title={readingMode === 'nepali' ? "जुबिन गर्गको जीवन यात्रा" : readingMode === 'hindi' ? "जुबीन गर्ग की जीवन यात्रा" : "Yug Purush: Poetic Tribute"} icon={Star} defaultOpen={true}>
                     <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-                        <h3 style={{ fontSize: 'clamp(18px, 3vw, 24px)', color: '#D4AF37', opacity: 0.9, letterSpacing: '4px' }}>— YUG PURUSH (SPIRIT OF AN ERA) —</h3>
+                        <h3 style={{ fontSize: 'clamp(18px, 3vw, 24px)', color: '#D4AF37', opacity: 0.9, letterSpacing: '4px' }}>
+                            {readingMode === 'nepali' ? "— युग पुरुष —" : readingMode === 'hindi' ? "— युग पुरुष —" : "— YUG PURUSH (SPIRIT OF AN ERA) —"}
+                        </h3>
                     </div>
-                    <div style={{ fontSize: 'clamp(16px, 2.2vw, 19px)', lineHeight: '1.9', color: 'rgba(255,255,255,0.95)', textAlign: 'center', maxWidth: '720px', margin: '0 auto 36px' }}>
-                        <p>Witness to a thousand eras, an ocean of heartfelt compassion;</p>
-                        <p>Steadfast like Aruni to Guru Dhaumya, selfless like Sage Dadhichi.</p>
-                        <p>Like a fearless storm climbing hills and mountain ridges—</p>
-                        <p>a single unifying current of rivers and greenery, you are the mighty <strong>Brahmaputra</strong>,</p>
-                        <p>flowing unbroken across ages—a golden legend, you are history's living inspiration.</p>
-                    </div>
-                    <div style={{ fontSize: 'clamp(18px, 3vw, 22px)', lineHeight: '2', color: '#fff', textAlign: 'center', fontStyle: 'italic', borderTop: '1px solid rgba(255,255,255,0.12)', paddingTop: '28px' }}>
-                        <p>हजार युगका साक्षी, हृदय करुणाका सागर</p>
-                        <p>गुरु धौम्यका आरुणि, दधीचिका अस्थि</p>
-                        <p>हे, <span style={{ color: '#D4AF37', fontWeight: 700 }}>झञ्झाबीर</span> पहाड पर्वत उक्लँदै</p>
-                        <p>नदी खोलाका एउटै धार, हरियालीका आधार</p>
-                        <p>तिमी <span style={{ color: '#D4AF37', fontWeight: 700 }}>ब्रह्मपुत्र</span> हौ-</p>
-                        <p>युग युग अविरल गतिमा बग्ने स्वर्णिम युग पुरुष</p>
-                        <p style={{ marginTop: '24px', fontSize: '20px', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '24px' }}>तिमी इतिहास हौ, प्रेरणाको !</p>
-                    </div>
+                    {readingMode === 'english' && (
+                        <div style={{ fontSize: 'clamp(16px, 2.2vw, 19px)', lineHeight: '1.9', color: 'rgba(255,255,255,0.95)', textAlign: 'center', maxWidth: '720px', margin: '0 auto' }}>
+                            <p>Witness to a thousand eras, an ocean of heartfelt compassion;</p>
+                            <p>Steadfast like Aruni to Guru Dhaumya, selfless like Sage Dadhichi.</p>
+                            <p>Like a fearless storm climbing hills and mountain ridges—</p>
+                            <p>a single unifying current of rivers and greenery, you are the mighty <strong style={{ color: '#D4AF37' }}>Brahmaputra</strong>,</p>
+                            <p>flowing unbroken across ages—a golden legend, you are history's living inspiration.</p>
+                        </div>
+                    )}
+                    {readingMode === 'hindi' && (
+                        <div style={{ fontSize: 'clamp(17px, 2.5vw, 21px)', lineHeight: '2', color: '#fff', textAlign: 'center', fontStyle: 'italic' }}>
+                            <p>सहस्र युगों के साक्षी, हृदय करुणा के सागर,</p>
+                            <p>गुरु धौम्य के आरुणि, महर्षि दधीचि की अस्थि।</p>
+                            <p>हे <span style={{ color: '#D4AF37', fontWeight: 700 }}>झंझावीर</span> पहाड़-पर्वत चढ़ते हुए,</p>
+                            <p>नदी-नालों की एक धारा, हरियाली के आधार,</p>
+                            <p>तुम <span style={{ color: '#D4AF37', fontWeight: 700 }}>ब्रह्मपुत्र</span> हो—</p>
+                            <p>युग-युग अविरल गति से बहने वाले स्वर्णिम युगपुरुष,</p>
+                            <p style={{ marginTop: '24px', fontSize: '20px', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '24px' }}>तुम इतिहास हो, प्रेरणा के!</p>
+                        </div>
+                    )}
+                    {readingMode === 'nepali' && (
+                        <div style={{ fontSize: 'clamp(18px, 3vw, 22px)', lineHeight: '2', color: '#fff', textAlign: 'center', fontStyle: 'italic' }}>
+                            <p>हजार युगका साक्षी, हृदय करुणाका सागर</p>
+                            <p>गुरु धौम्यका आरुणि, दधीचिका अस्थि</p>
+                            <p>हे, <span style={{ color: '#D4AF37', fontWeight: 700 }}>झञ्झाबीर</span> पहाड पर्वत उक्लँदै</p>
+                            <p>नदी खोलाका एउटै धार, हरियालीका आधार</p>
+                            <p>तिमी <span style={{ color: '#D4AF37', fontWeight: 700 }}>ब्रह्मपुत्र</span> हौ-</p>
+                            <p>युग युग अविरल गतिमा बग्ने स्वर्णिम युग पुरुष</p>
+                            <p style={{ marginTop: '24px', fontSize: '20px', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '24px' }}>तिमी इतिहास हौ, प्रेरणाको !</p>
+                        </div>
+                    )}
                 </ExpandableSection>
                 </div>
 
                 {/* 2nd: About Zubeen Garg */}
                 <div className="theme-section" data-theme="theme-iconic">
-                <ExpandableSection title="About Zubeen Garg: Voice of Compassion (जुबिन गर्ग)" icon={Mic2}>
+                <ExpandableSection title={readingMode === 'nepali' ? "जुबिन गर्ग" : readingMode === 'hindi' ? "जुबीन गर्ग का परिचय" : "About Zubeen Garg: Voice of Compassion"} icon={Mic2}>
                     <div style={{ fontSize: 'clamp(16px, 2.5vw, 18px)', lineHeight: '1.8', color: 'rgba(255,255,255,0.95)', textAlign: 'left', marginTop: '20px' }}>
-                        <div style={{ marginBottom: '28px', paddingBottom: '24px', borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
+                        {readingMode === 'english' && (
+                        <div>
                             <p style={{ marginBottom: '16px' }}>A worshipper of nature and human empathy, <strong>Zubeen Garg</strong> stood as a rare multi-dimensional artist in Indian music. Following the epoch-making legacy of Dr. Bhupen Hazarika, few voices stirred the cultural soul of Assam and India so profoundly across decades.</p>
                             <p style={{ marginBottom: '16px' }}>Few realized during his lifetime just how deeply millions loved him; when his final procession unfolded, observers called it one of Asia's largest public gatherings—not merely a farewell, but living proof of an unbreakable bond with ordinary people.</p>
-                            <p>Singer, composer, lyricist, actor, humanitarian, and cultural conscience—representing an entire "Zubeen Generation," he earned his place as an enduring <em>Yug Purush</em>.</p>
+                            <p style={{ marginBottom: '16px' }}>Singer, composer, lyricist, actor, humanitarian, and cultural conscience—representing an entire "Zubeen Generation," he earned his place as an enduring <em>Yug Purush</em>.</p>
                         </div>
+                        )}
+                        {readingMode === 'hindi' && (
+                        <div>
+                            <p style={{ marginBottom: '16px' }}>प्रकृति और करुणा के उपासक <strong>जुबीन गर्ग</strong> भारतीय संगीत जगत के बहुमुखी साधक थे। डॉ. भूपेन हजारिका के बाद असम और भारत की संगीत धारा को दशकों तक झंकृत करने वाले वे युगान्तकारी स्वरशिल्पी रहे।</p>
+                            <p style={{ marginBottom: '16px' }}>उनके जीवित रहते शायद किसी ने अनुमान भी नहीं लगाया था कि करोड़ों लोग उन्हें इतना प्रेम करते हैं। उनके अंतिम दर्शन में उमड़े जनसैलाब को एशिया के सबसे बड़े जनसमूहों में से एक माना गया—जो जनता से उनके आत्मीय संबंध का जीवंत प्रमाण था।</p>
+                            <p>गायक, संगीतकार, गीतकार, अभिनेता, मानवतावादी और समाज-चेतक—'जुबीन जनरेशन' के प्रतीक बनकर वे सदैव एक युगपुरुष के रूप में स्मरणीय रहेंगे।</p>
+                        </div>
+                        )}
+                        {readingMode === 'nepali' && (
+                        <div>
                         <p style={{ marginBottom: '20px' }}>प्रकृति र करुणाका पूजारी जुबिन गर्ग सङ्गीत जगतका एकजना बहुमुखी साधक हुन्।</p>
                         <p style={{ marginBottom: '20px' }}>भारतवर्षको सङ्गीत इतिहासमा भुपेन हाजिरीका पछि लामो समय गीत–सङ्गीतले आलोड़न ल्याउने कण्ठशिल्पी हुन् जुबिन गर्ग। दुबै व्यक्तित्व भारतीय सङ्गीतका युगान्तकारी शिल्पी हुन्। असमको सौभाग्य हो—यस्ता कालजयी कण्ठशिल्पी असममै जन्म लिएका छन्।</p>
                         <p style={{ marginBottom: '20px' }}>भारतीय सङ्गीत जगतका ताराहरू मध्ये जुबिन गर्ग एक हुन्, जसको उज्यालो केवल असमको भूभागमा मात्र सीमित नरही सम्पूर्ण सांगीतिक जगतलाई आलोकित पारेको छ। जुबिन सङ्गीत जगतका अद्वितीय व्यक्तित्व हुन्।</p>
                         <p style={{ marginBottom: '20px' }}>उनी जीवित रहँदा उनलाई मन पराउने मान्छे यति धेरै रहेछन् भन्ने कुरा धेरैलाई थाहा थिएन। जब उनको परलोक भयो, पार्थिव शरीरको अन्तिम यात्रा गराउँदा मात्र त्यो स्पष्ट भयो। आम जनताको भीड़ देखेर धेरैले यसलाई एसियाकै सर्वबृहत् जनभेला भएको दाबी गरेका छन्। यो केवल अन्तिम बिदाइ मात्र थिएन, जनतासँगको आत्मीय सम्बन्धको प्रत्यक्ष प्रमाण थियो।</p>
                         <p style={{ marginBottom: '20px' }}>आफूलाई “जुबिन जेनेरेसन”को प्रतीक मान्ने जुबिनले देशकाल र परिस्थितिअनुसार चौतर्फी योगदान दिएका रहेछन्। उनले नयाँ पुस्तालाई नयाँ नौलो सन्देश दिएका छन्। एकजना मानवतावादी, सु–गायक, सङ्गीतकार, गीतकार, अभिनेता, सांस्कृतिक सूत्रधार र समाज–सचेतक — यी सबै परिचय उनका जीवन र कृतित्वका आयाम हुन्।</p>
                         <p style={{ fontSize: 'clamp(18px, 3vw, 22px)', color: '#D4AF37', fontWeight: 700, marginTop: '32px', textAlign: 'center' }}>त्यसैले उनी युगपुरुषका रूपमा चिनिएका छन्।</p>
+                        </div>
+                        )}
                     </div>
                 </ExpandableSection>
                 </div>
@@ -240,12 +273,26 @@ const ZubeenGargBiography = () => {
 
                 {/* 4th: Early Life */}
                 <div className="theme-section" data-theme="theme-nostalgic">
-                <ExpandableSection title="Early Life & Family Heritage (प्रारम्भिक जीवन)" icon={Star}>
+                <ExpandableSection title={readingMode === 'nepali' ? "प्रारम्भिक जीवन" : readingMode === 'hindi' ? "प्रारम्भिक जीवन एवं पारिवारिक विरासत" : "Early Life & Family Heritage"} icon={Star}>
                     <div style={{ fontSize: 'clamp(16px, 2.5vw, 18px)', lineHeight: '1.8', color: 'rgba(255,255,255,0.95)', textAlign: 'left', marginTop: '20px' }}>
-                        <div style={{ marginBottom: '28px', paddingBottom: '24px', borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
+                        {readingMode === 'english' && (
+                        <div>
                             <p style={{ marginBottom: '16px' }}>Zubeen Garg was born on November 18, 1972, in Tura (Meghalaya) to Mohini Mohan Borthakur and the late Ily Borthakur, alongside sisters Jongki and Palme Borthakur. Originally from Jaji in Sivasagar, his father's administrative postings carried the family across Meghalaya and Assam. Playful and fearless as a toddler—his mother famously tied tiny ankle bells (<em>jhunuka</em>) on his feet to keep track of him—Zubeen grew up surrounded by books, dance, theater, and classical music.</p>
                             <p style={{ marginBottom: '16px' }}>Nicknamed "Goldie" at home and known as Zubeen Borthakur in school, he later adopted his ancestral gotra "Garg" during matriculation. An admirer of conductor Zubin Mehta, his father explained that "Zubeen" signifies a sacred sword (<em>tarowal / hengdang</em>). Beyond his duties as an APSC magistrate, Mohini Mohan Borthakur is a respected Assamese poet and author writing under the literary pen name <strong>Kapil Borthakur</strong>, authoring works including <em>Dukhar Dinar Lakhimi</em>, <em>Bhoy Mrityu Aru Chada Khundarata</em>, <em>Khonali Mahar Din</em>, <em>Kalpataru Barnamala</em>, <em>Antarmukhi Yatra</em>, <em>Katha Kowa Chhabi</em>, and the English novel <em>Someone Somewhere</em>.</p>
                         </div>
+                        )}
+                        {readingMode === 'hindi' && (
+                        <div>
+                            <p style={{ marginBottom: '16px' }}>जुबीन गर्ग का जन्म 18 नवंबर 1972 को मेघालय के तुरा में मोहिनी मोहन बरठाकुर और स्वर्गीय इली बरठाकुर के घर हुआ। जोंकी और पामी उनकी दो बहनें थीं। मूल रूप से शिवसागर के जाजी निवासी मोहिनी मोहन बरठाकुर प्रशासनिक सेवा में मजिस्ट्रेट थे और 'कपिल बरठाकुर' के साहित्यिक नाम से प्रसिद्ध कवि व लेखक भी हैं।</p>
+                            <p style={{ marginBottom: '16px' }}>बचपन में उन्हें 'गोल्डी' कहकर पुकारा जाता था। माँ इली बरठाकुर नृत्य, गायन और अभिनय से जुड़ी थीं, जिससे घर में बचपन से ही संगीतमय वातावरण रहा। मैट्रिक परीक्षा के समय उन्होंने बरठाकुर के स्थान पर अपना गोत्र 'गर्ग' लिखना आरम्भ किया।</p>
+                            <div style={{ padding: '20px', background: 'rgba(212, 175, 55, 0.05)', borderRadius: '15px', borderLeft: '4px solid #D4AF37', margin: '24px 0' }}>
+                                <h3 style={{ color: '#D4AF37', marginBottom: '12px', fontSize: '18px' }}>कपिल बरठाकुर की प्रमुख साहित्यिक कृतियाँ:</h3>
+                                <p style={{ margin: 0 }}>दुःखर दिनर लखिमी, भय मृत्यु आरु चढ़ खुन्दरता, खोनाली माहर दिन, कल्पतरु वर्णमाला, अन्तर्मुखी यात्रा, कथा कोवा छवि तथा अंग्रेजी उपन्यास 'Someone Somewhere'.</p>
+                            </div>
+                        </div>
+                        )}
+                        {readingMode === 'nepali' && (
+                        <div>
                         <p style={{ marginBottom: '20px' }}>जुबिन गर्गको जन्म १८ नोभेम्बर १९७२ मा तुराको ब्राह्मण पारा (मेघालय) मा भएको हो। उनका पिताको नाम मोहिनी मोहन बरठाकुर र माताको नाम स्वर्गीय इलि बठाकुर। उनीहरूका तीन सन्तानमध्ये एकजना जुविन अनि दुई छोरी जङ्की र पामी बरठाकुर। मोहिनी बरठाकुरको प्रकृत घर शिवसागरको जाजी भन्ने ठाउँमा हो। तर कर्मसूत्रले असमको विभिन्न ठाउँमा सरुवा भइरहनु पर्ने हुनाले जुबिनको यात्रा पनि विभिन्न ठाउँमा भएको छ। मेघालयको गाह्रो पहाडको रमाइलो हरियाली प्राकृतिक परिवेशलाई डाँडा काट्दै तुरा पुगिन्थ्यो। हरियालीले भरिएको तुराको प्राकृतिक परिवेश मनोरम छ। जोबिन बाल्यकालमा साह्रै सुन्दर थिए। बामे सर्ने उमेरमा नानीहरूको स्वभाव भन्दा अलिक फरक नडराउने स्वभावका थिए। घरको काम धन्दाले पनि कोहीबेला हेर्न नभ्याउने आमा इली बरठाकुरले जुबिनका खुट्टामा झुनुका बाँधी दिएर चन्चले जुबिनको स्थान निगरानी गर्थिन्।</p>
                         
                         <p style={{ marginBottom: '20px' }}>बाल्यकालमा जुबिनलाई पिताजीले गोल्डी भनेर बोलाउने गर्थे। त्यसबेला स्कुलहरुमा जुबिन बरठाकुर नामले परिचित थिए। पछि मेट्रिक परीक्षा दिने समयमा आफ्नो नामका पछि थर नलेखेर गोत्र लेख्न थाले। त्यसबेला देखि जुबिन गर्ग नामले परिचित हुँदै आए। उनका पिता जुबिन मेहताका अनुरागी थिए। पिताजीका लागि यो परिचित मात्र होइन आदर्शको नाम थियो। जुबिनको अर्थ भयो पार्सीहरूका देवताले लिने तरोवाल। जुविनले पछिल्ला समयमा विभिन्न मञ्चमा आफ्नो नामलाई त्यसरी परिभाषित गरेका छन्। जसलाई असमीयामा 'तरोवाल' र आहोम भाषामा 'हेङदाङ' भनेर भनिन्छ।</p>
@@ -268,18 +315,30 @@ const ZubeenGargBiography = () => {
                         </div>
                         
                         <p>वर्तमान अवसर लिए पछि घरमै रहेर साहित्य सेवा गर्दै आएका छन्। तर अपर्झट एकमात्र छोराको अकाल वियोगले उनी मर्माहत भएका छन्।</p>
+                        </div>
+                        )}
                     </div>
                 </ExpandableSection>
                 </div>
 
                 {/* 5th: Education */}
                 <div className="theme-section" data-theme="theme-rockstar">
-                <ExpandableSection title="Education & Musical Awakening (शिक्षा)" icon={BookOpen}>
+                <ExpandableSection title={readingMode === 'nepali' ? "शिक्षा" : readingMode === 'hindi' ? "शिक्षा एवं संगीत साधना" : "Education & Musical Awakening"} icon={BookOpen}>
                     <div style={{ fontSize: 'clamp(16px, 2.5vw, 18px)', lineHeight: '1.8', color: 'rgba(255,255,255,0.95)', textAlign: 'left', marginTop: '20px' }}>
-                        <div style={{ marginBottom: '28px', paddingBottom: '24px', borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
+                        {readingMode === 'english' && (
+                        <div>
                             <p style={{ marginBottom: '16px' }}>Due to his father's administrative transfers, Zubeen spent his childhood across Tezpur, Carmel School in Jorhat (1975), and eight formative years in Karimganj, where he grew fluent in Sylheti Bengali and trained on tabla under master Robin Banerjee while performing with the <em>Shilpi Tirtha</em> troupe. Moving later to Bijni and Tamulpur (where he passed matriculation with 70% marks), he studied Assamese folk music under Guru Ramani Rai and classical music under Guru Utpal Sharma.</p>
                             <p>At Jagannath Barooah College in Jorhat (1988), gifted a keyboard by his mother and guided by Luna Sonowal and theatre pioneer Nilu Chakraborty, he recorded early songs for radio. After moving to Guwahati in 1991 to pursue B.Sc. Chemistry at B. Borooah College, Zubeen realized his true calling lay wholly in music—leaving formal college behind to revolutionize modern Assamese and Indian music forever.</p>
                         </div>
+                        )}
+                        {readingMode === 'hindi' && (
+                        <div>
+                            <p style={{ marginBottom: '16px' }}>पिता के स्थानान्तरण के कारण जुबीन की शिक्षा तेजपुर, जोरहाट के कार्मेल स्कूल (1975) तथा लगभग आठ वर्षों तक करीमगंज में हुई, जहाँ उन्होंने तबला वादक रबिन बनर्जी से तबला सीखा और 'शिल्पी तीर्थ' नाट्य दल में भाग लिया। इसके बाद बिजनी और तामोलपुर में अध्ययन करते हुए उन्होंने मैट्रिक परीक्षा में 70% अंक प्राप्त किए तथा गुरु रमणी राय व गुरु उत्पल शर्मा से संगीत की शिक्षा ली।</p>
+                            <p>1988 में जोरहाट के जगन्नाथ बरुवा कॉलेज तथा 1991 में गुवाहाटी के बी. बरुवा कॉलेज में विज्ञान अध्ययन के दौरान उनका झुकाव पूर्णतः संगीत की ओर हो गया। उन्होंने औपचारिक कॉलेज शिक्षा छोड़कर संगीत को ही अपना जीवन-लक्ष्य बना लिया।</p>
+                        </div>
+                        )}
+                        {readingMode === 'nepali' && (
+                        <div>
                         <div style={{ textAlign: 'center', marginBottom: '30px', fontStyle: 'italic', color: '#D4AF37', fontSize: 'clamp(18px, 3vw, 22px)' }}>
                             <p>गुरूर्ब्रह्मा गुरूर्विष्णुः गुरूर्देवो महेश्वरः।</p>
                             <p>गुरूर्साक्षात परब्रह्म तस्मै श्री गुरवे नमः॥</p>
@@ -302,6 +361,8 @@ const ZubeenGargBiography = () => {
                         <p style={{ fontSize: 'clamp(18px, 3vw, 22px)', color: '#D4AF37', fontWeight: 700, marginTop: '32px', textAlign: 'center' }}>
                             अनुष्ठानिक शिक्षाका उप्रान्त जीवनमा उनले जति गीत लेखे, जति गीत गाए, जति बाद्य - बादनको ज्ञान लिएर काममा लगाए जति मानवताको विचार सङ्गाले, जति समाजिक चिन्ता समाजमा साझा गरे त्यो यस संसारका लागि सर्वश्रेष्ठ शिक्षा थियो।
                         </p>
+                        </div>
+                        )}
                     </div>
                 </ExpandableSection>
                 </div>
