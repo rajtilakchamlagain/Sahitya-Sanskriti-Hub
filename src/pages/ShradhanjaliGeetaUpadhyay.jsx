@@ -1,14 +1,15 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
 import EditionLanguageBar from '../components/EditionLanguageBar';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 const ShradhanjaliGeetaUpadhyay = () => {
     const contentRef = useRef(null);
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
 
     useEffect(() => {
         window.scrollTo(0, 0);

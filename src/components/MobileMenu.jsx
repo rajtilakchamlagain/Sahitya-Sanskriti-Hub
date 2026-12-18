@@ -194,14 +194,15 @@ const MobileMenu = ({ isOpen, onClose }) => {
                 <div style={{ padding: '0 16px 16px 16px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
                     <div style={{
                         padding: '12px',
-                        background: 'transparent',
-                        borderRadius: '12px',
+                        background: 'rgba(139, 0, 0, 0.03)',
+                        borderRadius: '14px',
                         border: '1px solid var(--primary-glow)',
                         display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'space-between'
+                        flexDirection: 'column',
+                        gap: '10px',
+                        alignItems: 'flex-start'
                     }}>
-                        <span style={{ fontSize: '14px', fontWeight: 500, color: 'var(--text-muted)' }}>Language</span>
+                        <span style={{ fontSize: '13px', fontWeight: 700, color: 'var(--primary-maroon)' }}>🌐 Reading Language (भाषा)</span>
                         <LanguageSwitcher />
                     </div>
                 </div>

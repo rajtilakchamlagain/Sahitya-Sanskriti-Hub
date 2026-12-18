@@ -1,10 +1,16 @@
 import React from 'react';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 /**
- * High-visibility, age-friendly 3-language switcher (English / Nepali / Hindi)
- * with subtle animated visual cue so readers can switch effortlessly.
+ * High-visibility, age-friendly global 3-language switcher (Nepali / Hindi / English)
+ * Order requested: Nepali first, Hindi second, English third (with English selected by default).
+ * Connected globally via ReadingLanguageContext so changing once updates the entire site.
  */
-const EditionLanguageBar = ({ mode, onChange, theme = 'light', style = {} }) => {
+const EditionLanguageBar = ({ mode: propMode, onChange: propOnChange, theme = 'light', style = {} }) => {
+    const { readingMode: globalMode, setReadingMode: setGlobalMode } = useReadingLanguage();
+    const mode = propMode ?? globalMode;
+    const onChange = propOnChange ?? setGlobalMode;
+
     const isDark = theme === 'dark';
 
     const containerBg = isDark
@@ -18,16 +24,17 @@ const EditionLanguageBar = ({ mode, onChange, theme = 'light', style = {} }) => 
     const headingColor = isDark ? '#F5E6C4' : '#5c1a1b';
     const subColor = isDark ? 'rgba(255, 255, 255, 0.82)' : '#555';
 
+    // Exact order: Nepali -> Hindi -> English (with English default selected)
     const options = [
-        { id: 'english', flag: '🇬🇧', primary: 'English', sub: 'Default Edition' },
         { id: 'nepali', flag: '🇳🇵', primary: 'नेपाली', sub: 'Nepali • मूल पाठ', highlight: true },
-        { id: 'hindi', flag: '🇮🇳', primary: 'हिन्दी', sub: 'Hindi संस्करण' }
+        { id: 'hindi', flag: '🇮🇳', primary: 'हिन्दी', sub: 'Hindi संस्करण' },
+        { id: 'english', flag: '🇬🇧', primary: 'English', sub: 'Default Edition' }
     ];
 
     return (
         <div
             role="region"
-            aria-label="Reading Language Switcher"
+            aria-label="Global Reading Language Switcher"
             style={{
                 background: containerBg,
                 border: `2px solid ${borderColor}`,
@@ -77,14 +84,14 @@ const EditionLanguageBar = ({ mode, onChange, theme = 'light', style = {} }) => 
                             color: headingColor,
                             lineHeight: 1.3
                         }}>
-                            Change Reading Language • पढ्ने भाषा छान्नुहोस् • भाषा चुनें
+                            पढ्ने भाषा छान्नुहोस् • भाषा चुनें • Choose Language
                         </div>
                         <div style={{
                             fontSize: '13px',
                             color: subColor,
                             marginTop: '2px'
                         }}>
-                            Tap a button below to read in Nepali, Hindi, or English
+                            Applies across all articles, poems, stories &amp; tributes
                         </div>
                     </div>
                 </div>
@@ -107,8 +114,8 @@ const EditionLanguageBar = ({ mode, onChange, theme = 'light', style = {} }) => 
 
             <div style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(145px, 1fr))',
-                gap: '12px'
+                gridTemplateColumns: 'repeat(auto-fit, minmax(115px, 1fr))',
+                gap: '10px'
             }}>
                 {options.map((opt) => {
                     const isActive = mode === opt.id;
@@ -131,8 +138,8 @@ const EditionLanguageBar = ({ mode, onChange, theme = 'light', style = {} }) => 
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
-                                gap: '10px',
-                                padding: '12px 16px',
+                                gap: '8px',
+                                padding: '12px 12px',
                                 minHeight: '54px',
                                 borderRadius: '14px',
                                 border: isActive ? `2px solid ${activeBg}` : inactiveBorder,
@@ -146,9 +153,9 @@ const EditionLanguageBar = ({ mode, onChange, theme = 'light', style = {} }) => 
                                 animation: (!isActive && opt.highlight) ? 'nepaliPulse 2.4s infinite' : 'none'
                             }}
                         >
-                            <span style={{ fontSize: '22px', lineHeight: 1 }}>{opt.flag}</span>
+                            <span style={{ fontSize: '20px', lineHeight: 1 }}>{opt.flag}</span>
                             <div style={{ display: 'flex', flexDirection: 'column' }}>
-                                <span style={{ fontSize: '16px', fontWeight: 700, lineHeight: 1.2 }}>
+                                <span style={{ fontSize: '15px', fontWeight: 700, lineHeight: 1.2 }}>
                                     {opt.primary}
                                 </span>
                                 <span style={{

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Music, MapPin, Calendar, Heart, Sparkles, Quote, Disc3, RefreshCw } from 'lucide-react';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
@@ -6,11 +6,12 @@ import SocialShare from '../components/SocialShare';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
 import EditionLanguageBar from '../components/EditionLanguageBar';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 const ShradhanjaliYadumani = () => {
     const sectionRefs = useRef([]);
     const contentRef = useRef(null);
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
 
     useEffect(() => {
         const observerOptions = { threshold: 0.1, rootMargin: '0px' };

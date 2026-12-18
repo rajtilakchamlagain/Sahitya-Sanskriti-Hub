@@ -7,12 +7,13 @@ import BackButton from '../components/BackButton';
 import ExpandableSection from '../components/ExpandableSection';
 import CommentSection from '../components/CommentSection';
 import EditionLanguageBar from '../components/EditionLanguageBar';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 const ZubeenGargBiography = () => {
     const [scrolled, setScrolled] = useState(false);
     const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
     const [activeTheme, setActiveTheme] = useState('theme-iconic');
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
     const contentRef = useRef(null);
 
     useEffect(() => {

@@ -7,6 +7,7 @@ import App from './App.jsx'
 import './index.css'
 import { ThemeProvider } from './context/ThemeContext';
 import { AuthProvider } from './context/AuthContext';
+import { ReadingLanguageProvider } from './context/ReadingLanguageContext';
 
 import { Analytics } from '@vercel/analytics/react';
 
@@ -59,8 +60,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <BrowserRouter>
           <AuthProvider>
             <ThemeProvider>
-              <App />
-              <Analytics />
+              <ReadingLanguageProvider>
+                <App />
+                <Analytics />
+              </ReadingLanguageProvider>
             </ThemeProvider>
           </AuthProvider>
         </BrowserRouter>

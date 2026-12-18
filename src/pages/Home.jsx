@@ -15,6 +15,7 @@ import ShradhanjaliBanner from '../components/ShradhanjaliBanner'
 import DiscoveryConsole from '../components/DiscoveryConsole'
 import ZubeenBanner from '../components/ZubeenBanner' // [NEW] Premium Section
 import AdSenseUnit from '../components/AdSenseUnit'
+import EditionLanguageBar from '../components/EditionLanguageBar'
 
 const Home = () => {
     return (
@@ -76,6 +77,10 @@ const Home = () => {
                                 <DiscoveryConsole />
                             </div>
                         </section>
+
+                        <div style={{ padding: '0 16px' }}>
+                            <EditionLanguageBar theme="light" style={{ marginBottom: '8px' }} />
+                        </div>
 
                         {/* Latest Articles Section (Moved to Top) */}
                         <div className="grid-item-articles" style={{ padding: '0 16px' }}>

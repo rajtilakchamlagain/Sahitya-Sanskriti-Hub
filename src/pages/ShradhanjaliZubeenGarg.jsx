@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
@@ -6,9 +6,10 @@ import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
 import AdSenseUnit from '../components/AdSenseUnit';
 import EditionLanguageBar from '../components/EditionLanguageBar';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 const ShradhanjaliZubeenGarg = () => {
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
 
     useEffect(() => {
         window.scrollTo(0, 0);

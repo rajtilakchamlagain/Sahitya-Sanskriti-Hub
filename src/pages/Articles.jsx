@@ -3,6 +3,7 @@ import ArticleCard from '../components/ArticleCard';
 import Header from '../components/Header';
 import BottomNav from '../components/BottomNav';
 import DesktopSidebar from '../components/DesktopSidebar';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const Articles = () => {
     return (
@@ -47,6 +48,8 @@ const Articles = () => {
                             Thought-provoking writings on literature, culture, and society by Dr. Tilak Sarmah.
                         </p>
                     </div>
+
+                    <EditionLanguageBar theme="light" />
 
                     {/* Articles Grid - Reusing dedicated article grid styling */}
                     <div className="article-grid">

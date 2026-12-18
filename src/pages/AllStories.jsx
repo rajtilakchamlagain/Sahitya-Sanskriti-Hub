@@ -4,6 +4,7 @@ import { collection, getDocs } from 'firebase/firestore';
 import { stories as staticStories } from '../data/stories';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, BookOpen, Heart, Clock } from 'lucide-react';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const AllStories = () => {
     const [stories, setStories] = useState([]);
@@ -79,6 +80,8 @@ const AllStories = () => {
                     </p>
                 </div>
             </div>
+
+            <EditionLanguageBar theme="light" />
 
             {/* List */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>

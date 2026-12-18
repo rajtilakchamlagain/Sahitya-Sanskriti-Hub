@@ -1,5 +1,5 @@
 import { useParams, useNavigate, Link } from 'react-router-dom';
-import { useRef, useState } from 'react';
+import { useRef } from 'react';
 import { poems } from '../data/poems';
 import { ArrowLeft, ArrowRight, Home } from 'lucide-react';
 import LikeButton from '../components/LikeButton';
@@ -13,12 +13,13 @@ import BackButton from '../components/BackButton';
 import EnglishSummaryCard from '../components/EnglishSummaryCard';
 import AdSenseUnit from '../components/AdSenseUnit';
 import EditionLanguageBar from '../components/EditionLanguageBar';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 const PoemDetail = () => {
     const { id } = useParams();
     const navigate = useNavigate();
     const shareCardRef = useRef(null); // Ref for the hidden high-res card
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
     const poemId = parseInt(id);
     const poem = poems.find(p => p.id === poemId);
 

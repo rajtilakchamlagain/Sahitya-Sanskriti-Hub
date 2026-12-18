@@ -1,7 +1,7 @@
 import { ArrowLeft, PlayCircle, Heart, Bookmark, Share2, Type } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { stories } from '../data/stories';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
 import SocialShare from '../components/SocialShare';
@@ -12,11 +12,12 @@ import ReadingProgressBar from '../components/ReadingProgressBar'; // New Compon
 import BackButton from '../components/BackButton';
 import EnglishSummaryCard from '../components/EnglishSummaryCard';
 import EditionLanguageBar from '../components/EditionLanguageBar';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
 
 const StoryDetail = () => {
     const { id } = useParams();
     const shareCardRef = useRef(null);
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
     const story = stories.find(s => s.id === parseInt(id));
 
     useEffect(() => {

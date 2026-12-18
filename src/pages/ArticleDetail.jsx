@@ -12,13 +12,14 @@ import BackButton from '../components/BackButton';
 import EnglishSummaryCard from '../components/EnglishSummaryCard'; // AdSense Summary Component
 import AdSenseUnit from '../components/AdSenseUnit';
 import EditionLanguageBar from '../components/EditionLanguageBar';
-import { useEffect, useRef, useState } from 'react';
+import { useReadingLanguage } from '../context/ReadingLanguageContext';
+import { useEffect, useRef } from 'react';
 
 const ArticleDetail = () => {
     const { id } = useParams();
     const navigate = useNavigate();
     const shareCardRef = useRef(null);
-    const [readingMode, setReadingMode] = useState('english');
+    const { readingMode, setReadingMode } = useReadingLanguage();
     const article = articles.find(a => String(a.id) === String(id));
 
     useEffect(() => {

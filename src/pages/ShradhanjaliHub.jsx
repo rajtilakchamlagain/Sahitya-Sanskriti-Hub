@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Sparkles, Heart, Music, GraduationCap, ChevronRight, BookOpen, Mic } from 'lucide-react';
 import SEO from '../components/SEO';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const ShradhanjaliHub = () => {
     const tributes = [
@@ -189,6 +190,9 @@ const ShradhanjaliHub = () => {
                 <p className="hub-subtitle">
                     Honoring luminaries of music, literature, education, and social service whose lives continue to guide future generations.
                 </p>
+                <div style={{ maxWidth: '640px', margin: '32px auto 0', textAlign: 'left' }}>
+                    <EditionLanguageBar theme="light" style={{ marginBottom: 0 }} />
+                </div>
             </div>
 
             <div className="portals-grid">

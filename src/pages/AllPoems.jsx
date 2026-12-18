@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Heart, BookOpen } from 'lucide-react';
 import { usePoems } from '../hooks/usePoems';
+import EditionLanguageBar from '../components/EditionLanguageBar';
 
 const AllPoems = () => {
     const { poems, loading } = usePoems();
@@ -115,6 +116,8 @@ const AllPoems = () => {
                         </p>
                     </div>
                 </div>
+
+                <EditionLanguageBar theme="light" />
 
                 {/* Table of Contents - "Book Index" Style with Thumbnails */}
                 <div style={{
