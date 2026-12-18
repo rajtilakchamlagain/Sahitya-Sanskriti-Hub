@@ -320,7 +320,7 @@ const ShradhanjaliZubeenGarg = () => {
                 </div>
 
                 <div className="author-meta">
-                    <p>लेखक: कपिल बरठाकुर | प्रकाशित: सेप्टेम्बर २०२५ | Sahitya Sanskriti</p>
+                    <p>लेखक: डा. तिलक शर्मा (Dr. Tilak Sarmah) | प्रकाशित: सेप्टेम्बर २०२५ | Sahitya Sanskriti</p>
                 </div>
 
                 <div style={{ marginTop: '40px', display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
