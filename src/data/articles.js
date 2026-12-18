@@ -7,6 +7,12 @@ export const articles = [
         title: "वर्षदिन तिमी बि: जुबिन गर्गलाई श्रद्धाञ्जली",
         excerpt: "भारतीय संगीत जगतका अमर तारा जुबिन गर्गको पहिलो पुण्यतिथिमा भावपूर्ण श्रद्धाञ्जली। ३८,०००+ गीत, ४०+ भाषा, र करोडौं हृदयलाई छोएको एक महान् स्वर।",
         englishSummary: "A heartfelt tribute on the first death anniversary of Zubeen Garg, the legendary Assamese singer, composer, and humanitarian. Known for over 38,000 songs in 40+ languages including 'Ya Ali', he was a cultural icon, philanthropist, and voice of a generation. He passed away on September 19, 2025.",
+        englishContent: `
+            <h2>Remembering Zubeen Garg: A Year Without Assam's Immortal Voice</h2>
+        <p>A year has passed since Assam and the wider Indian musical world lost one of its most luminous and compassionate voices—Zubeen Garg (1972–2025). Born in Tura, Meghalaya on November 18, 1972, to Mohini Mohan Borthakur (a magistrate and noted poet known by the pen name Kapil Borthakur) and the late Ily Borthakur, Zubeen grew up surrounded by poetry, classical dance, folk traditions, and deep literary sensitivity.</p>
+        <p>From his breakthrough Assamese album <em>Anamika</em> (1992) to national fame with <em>Ya Ali</em> from <em>Gangster</em> (2006), Zubeen Garg recorded over 38,000 songs across more than 40 languages—including Assamese, Hindi, Bengali, Nepali, Bodo, and South Indian languages. Beyond his extraordinary musical versatility, he stood for humanitarian service: opening his own home as a COVID care center, aiding Assam flood victims, championing environmental conservation, and speaking fearlessly against animal cruelty.</p>
+        <p>This tribute by Dr. Tilak Sarmah reflects on his lifelong artistic discipline, his philosophy of choosing richness of heart over material wealth, and the unprecedented sea of grief and love witnessed during his final journey—a testament that true genius never dies.</p>
+        `,
         content: `<p>भारतीय संगीत जगतका जुबिन यस्ता तारा हुन, जसले आफ्नो उज्यालोले केवल एक भूभागलाई मात्र नभई सम्पूर्ण सांगीतिक संसारलाई आलोकित पारेका छन्।</p><p><em>"जिनियस सधैँ जिनियस — जिनियस कहिल्यै मरेर जाँदैन।" — जुबिन गर्ग</em></p>`,
         author: "Dr. Tilak Sarmah",
         date: "September 19, 2025",
@@ -22,6 +28,20 @@ export const articles = [
         title: "जामुगुरिहाटको गमिरिपालमा सनातनी हिन्दू सम्मेलन आयोजना",
         excerpt: "शोणितपुर जिल्लाको जामुगुरिहाट गमिरिपालमा पूव बरभोगीया हिन्दू समितिको आयोजनामा भव्य सनातनी हिन्दू सम्मेलन सम्पन्न।",
         englishSummary: "A grand Sanatan Hindu Sammelan was organized in Gamiripal, Jamugurihat. The event featured cultural processions, traditional songs, and speeches emphasizing the values of the Sanatan Hindu tradition, environmental protection, and social harmony.",
+        englishContent: `
+            <h2>Grand Sanatan Hindu Sammelan Held at Gamiripal, Jamugurihat</h2>
+        <p>A full-day Sanatan Hindu Sammelan (Cultural &amp; Spiritual Convention) was successfully organized at Gamiripal in Jamugurihat, Sonitpur district, Assam, under the auspices of the Purba Barbhagia Hindu Committee. The gathering brought together community elders, educators, students, folk artists, and spiritual thinkers to celebrate Sanatan Dharma, social unity, and cultural preservation.</p>
+        <h3>Morning Procession and Inaugural Ceremonies</h3>
+        <p>The day began with an uplifting <em>Prabhat Pheri</em> (morning cultural procession) through the village, followed by the hoisting of the Dharma flag by Pandit Meghnath Mishra. The ceremonial lamp was lit by <strong>Dr. Tilak Sarmah</strong>, while respected community matriarch Balakumari Devi offered floral tributes. Students of Jatiya Vidyalaya, Kusumtola enchanted the gathering with Sanskrit Vedic mantras, after which women from Khenshuwa village dressed in traditional Assamese attire performed devotional <em>Diha Naam</em>.</p>
+        <h3>Distinguished Guests and Cultural Performances</h3>
+        <p>Held at the Gamiripal Natya Mandir, the assembly opened with patriotic and organizational hymns sung jointly by Lohit Acharya, Tinku Devi, Ishuraj Sangroula, Dr. Tilak Sarmah, Nikita Devi, Gita Devi, Champa Devi, Bimala Devi, Usha Devi, Neha Kafle, Rupa Sharma, Jina Devi, Shobha Devi, Hira Devi, and Puja Devi. Ashok Sharma welcomed the guests on behalf of the organizing committee, while retired teacher Dal Bahadur Chhetri anchored the program.</p>
+        <p>Prominent attendees included acclaimed folk artist and Assam Government artiste-pensioner Chakrapani Sharma, Tezpur Vibhag Karyavah Satyabrat Baruah, social worker Arun Sharma, retired teacher Baneswar Bora, and Pandit Dhundiraj Upadhyaya. Students of Jatiya Vidyalaya, Kusumtola—directed by teachers including Dambaru Da and Dipa Bhattarai—presented patriotic songs and devotional dances that deeply moved the audience.</p>
+        <h3>Messages of Social Harmony and Panch Parivartan</h3>
+        <p>Addressing the assembly as keynote speaker, Assam Prant Pracharak Nripen Barman reflected on the history of national service and emphasized that nurturing Sanatan cultural values strengthens an ideal, harmonious society. Assam Brahmin Samaj President Eknak Dev Adhikari reminded attendees that nobility is defined by <em>karma</em> (righteous action) rather than birth, calling upon all communities to unite in uplifting shared cultural heritage.</p>
+        <p>Social worker Bhanu Devi spoke eloquently on the five pillars of social transformation (<em>Panch Parivartan</em>): Swadeshi self-reliance, social harmony, environmental conservation, family awakening (<em>Kutumba Prabodhan</em>), and civic duty. A vibrant traditional Maruni dance troupe—comprising Bharati Devi, Naina Devi, Dipanjali Devi, and Manjita Devi—showcased the living richness of Gorkha-Hindu folk culture.</p>
+        <h3>Conclusion</h3>
+        <p>Speakers emphasized the urgent need to host such gatherings regularly to pass cultural values to younger generations. Organizers thanked Khadga Karyavah Dambaru Chhetri along with Rajiv Das, Bhaskar Bora, Raju Barman, and the Gamiripal village committee. Following the closing Kalyan Mantra by Chakrapani Sharma, Rupa Sharma, Champa Devi, and Bimala Devi delivered the vote of thanks, concluding a peaceful, disciplined, and spiritually uplifting convention.</p>
+        `,
         content: `
             <p>शोणितपुर जिल्लाको जामुगुरिहाट गमिरिपालमा पूव बरभोगीया हिन्दू समितिको आयोजनामा दिनभरीको कार्यक्रम लिएर सनातनी हिन्दू सम्मेलन सम्पन्न भयो। यस अवसरमा प्रभात फेरी निकालिनुका साथै धर्म ध्वजा रोहण गर्नु भयो पण्डित मेघनाथ मिश्रजीले, दीप प्रज्वलन गर्नु भयो ड०तिलक शर्मा र माल्यार्पण गर्नु भयो धर्मप्राणा महिला बालाकुमारी देवीले। यस कार्यसूचीलाई अघि बढाउन जातीय विद्यालय कुसुमतोलाका विद्यार्थी वर्गले संस्कृतमा दिप प्रज्लन मन्त्रले मन्त्रमुग्ध पारेको थियो। यसपछि अर्को कार्यसूचीमा खेनशुवा गाउँका असमीया पारम्परिक साज-सज्जा सज्जित महिला वर्गले दिहा नाम परिवेशन गरेका थिए।</p>
 
@@ -55,6 +75,24 @@ export const articles = [
         title: "समसामयिक चर्चा    यो--त्यो ...",
         excerpt: "यो युग वैज्ञानिक युग हो। वर्तमान हर कुराहरु प्रयोगशालाको साँचोमा हालेर तौलिने गरिन्छ। हाम्रो सामाजिक परम्परा र संस्कृतिलाई पालन गर्ने पद्धति र शैली वस्तुनिष्ठ हुनु जरुरी छ।",
         englishSummary: "A contemporary discussion on the need to evaluate our social traditions and cultural practices through an objective and scientific lens. It emphasizes true karma (duty), unselfish action, and maintaining a balanced harmony with nature in the modern scientific era.",
+        englishContent: `
+            <h2>Contemporary Reflections: Objective Reasoning, Karma Yoga, and Social Harmony</h2>
+        <p>We live in a scientific age in which ideas, claims, and social practices are increasingly weighed against reason and evidence. Unless a subject is examined through an objective and rational lens, sound judgment becomes difficult. In an era of rapid technological progress, a crucial question confronts our communities: what is the rational and objective foundation of our inherited social traditions? Dr. Tilak Sarmah explores how timeless spiritual philosophy—rooted in the Bhagavad Gita, cultural discipline, and lived memory—can harmonize with modern objective inquiry.</p>
+        <h3>Leadership, Moral Responsibility, and Living Heritage</h3>
+        <p>The essay begins with a candid critique of moral decay in public life: when individuals seek positions of leadership out of ego or self-interest rather than genuine service, society suffers. True integrity requires selfless commitment, as exemplified by historical figures of the Indian Gorkha community such as Babu Chhabilal Upadhyaya, Dalbir Singh Lohar, and Baijanti Devi. Their sacrifices remind us that cultural dignity cannot be preserved through hollow slogans; it demands ethical conduct in daily life.</p>
+        <blockquote style="font-style: italic; border-left: 4px solid var(--accent-gold); padding-left: 16px; margin: 24px 0; color: var(--text-muted);">
+            "Karmanye vadhikaraste ma phaleshu kadachana — You have a right to perform your prescribed duty, but you are not entitled to the fruits of action." (Bhagavad Gita 2.47)
+        </blockquote>
+        <h3>Objective Thinking Inside Everyday Tradition</h3>
+        <p>Objective thinking (<em>Vastunishtha Soch</em>) does not mean discarding ancestral customs blindly; rather, it means understanding their deeper social and ecological purpose. Traditional practices—hospitality, mutual exchange (<em>aincho-paincho</em>), respect for daughters and elders, festivals such as Dashain and Tihar, and reverence for nature—are not empty formalities. When practiced with genuine warmth and unity, they anchor busy modern lives in spiritual awareness and communal solidarity.</p>
+        <p>In Assam and across India, diverse linguistic and ethnic communities share a single cultural tapestry of unity in diversity. Yet narrow-minded prejudice or superficial interpretations of scripture can mislead simple-hearted people. Objective evaluation relies on evidence, critical analysis, consistency, and universal human welfare rather than personal bias or fleeting anger.</p>
+        <h3>The Three Paths: Karma Yoga, Jnana Yoga, and Bhakti Yoga</h3>
+        <p>Drawing upon classical Indian philosophy, Dr. Sarmah connects everyday professions with spiritual growth. Through <strong>Karma Yoga</strong>, farmers, teachers, scientists, engineers, students, and workers all attain fulfillment by performing honest work without selfish attachment. Through <strong>Jnana Yoga</strong> and Sankhya philosophy, seekers discern the eternal truth beyond the five physical elements. And through <strong>Bhakti Yoga</strong>, collective devotional singing dissolves barriers of caste and status, inspiring prayers for the well-being of all humanity, animals, trees, rivers, and the entire natural world.</p>
+        <h3>A Childhood Memory on the Brahmaputra at Silghat</h3>
+        <p>To illustrate how crisis reveals deeper truth, the author shares a vivid personal memory from sixth or seventh grade before the Bhomoraguri Bridge was built. During the Ramnavami fair near the Kamakhya temple at Silghat, he and fellow villagers boarded a crowded three-tier river ferry across the mighty Brahmaputra from Panpur Ghat. On the return journey, fierce western winds whipped up towering waves that surged over the deck. Terrified passengers cried out to the divine for protection—a stark moment where worldly illusions fell away and human dependence on a higher truth became unmistakable.</p>
+        <h3>Selfless Sacrifice and Living Traditions</h3>
+        <p>History remembers those who transcended narrow self-interest—from Sage Dadhichi to freedom fighters like Khudiram Bose, Bhagat Singh, Maniram Dewan, Kanaklata, and Ram Singh Thakuri, as well as scientists who devoted lifetimes to discovery without applause. Just as traditional herbal remedies like Tulsi, Chiraito, Neem, and Bojho remain valuable when tested thoughtfully, our cultural heritage endures best when examined with clarity, humility, and scientific spirit—guiding future generations toward truth and humane living.</p>
+        `,
         content: `
             <p>यो युग वैज्ञानिक युग हो। वर्तमान हर कुराहरु प्रयोगशालाको साँचोमा हालेर तौलिने गरिन्छ। वैज्ञानिक ढाँचा अथवा विज्ञान सम्मत तरिकाले विचार विमर्श नगरेसम्म त्यस विषयको सठिक निर्णय लिन सकिन्न। कुनै पनि विषयलाई हेर्ने दृष्टिकोण वस्तुनिष्ठ वा युक्तिसंगत हुनुपर्छ, त्यो अहिलेको सभ्यताको माँग हो। वर्तमान प्रगतिको शिखरमा पुग्न लागेको यो  दुनियाँमा हाम्रा परम्परित सामाजिक व्यवस्थाको नाप तौल गर्ने युक्ति सङ्गत आधार के हो ?  यो एउटा ठूलो प्रश्न हो। हाम्रो सामाजिक परम्परा र संस्कृतिलाई पालन गर्ने पद्धति र शैली वस्तुनिष्ठ हुनु जरुरी छ,र व्यवस्थित तरिकाले तिनीहरूको विश्लेषण गरिनु प्रयोजन भएको छ। नत्र हाम्रो व्यवस्थाले हामीलाई अर्कै बाटो धकेल्ने सम्म हुने देखिन्छ।</p>
             
@@ -122,6 +160,15 @@ export const articles = [
         title: "\"कोशीको किनारमा के फूल फुल्यो \" -----काठपोरामा भव्यरुपमा तीज सम्मेलन ----",
         excerpt: "गमिरिपाल -- हालैमा  जामुगुडीहाट क्षेत्रको दक्षिणमा काजिरंगा षष्ठ संयोजन सीमावर्ती चितलमारी भेकको काठपोरा गाउँमा गोर्खाहरुको लोक संस्कृति रमाइलो तीज सम्मेलन अनुष्ठान सम्पन्न भएको छ।",
         englishSummary: "A cultural report on the grand Teej festival and cultural congregation celebrated in Kathpora village near Kaziranga, Jamugurihat. The event highlighted traditional Gorkha and Nepali folk dances, music, and social unity.",
+        englishContent: `
+            <h2>Vibrant Teej Cultural Convention Celebrated at Kathpora near Kaziranga</h2>
+        <p>A joyful and culturally rich Teej Sammelan was celebrated at Kathpora Primary School grounds in the Chitalmari area near the sixth addition of Kaziranga, south of Jamugurihat in Assam. Devotees and cultural groups from Chitalmari, Majbasti, Thultika, and 2 No. Khalihamari came together to honor women's folk traditions, devotional devotion, and community solidarity.</p>
+        <h3>Mythological Roots and Folk Significance of Teej</h3>
+        <p>Addressing the gathering as designated keynote speaker, <strong>Dr. Tilak Sarmah</strong>, Head of the Department of Nepali at Tyagbir Hem Baruah College, explained the spiritual and psychological depth of the festival—also singing traditional <em>Sangini</em> verses to illustrate its heritage. Rooted in the Puranic devotion of Goddess Sati and Parvati, the Haritalika Teej fast on Bhadra Shukla Tritiya symbolizes inner purification, devotion, and prayers for family peace and longevity. Historically, Teej also offered women a cherished annual reunion at their maternal homes after exhausting monsoon farm work, where sisters shared life's joys and hardships through <em>Sangini</em> folk songs.</p>
+        <h3>Program Highlights and Community Participation</h3>
+        <p>The event opened with lamp-lighting and floral tributes by retired teacher Balakumari Devi, social worker Tek Bahadur Paudel Chhetri, and village elders. Balakumari Devi presided over the proceedings, with welcoming remarks from organizing secretary Nava Devi and president Dipa Devi. Chief guest <strong>Padma Hazarika</strong>, MLA of Sootea/Naoduar, praised Gorkha culture as an integral part of greater Assamese society, sang the beloved Nepali folk song <em>"Rato Rani Phule Jhai"</em>, and announced a development grant for Kathpora school.</p>
+        <p>Picture-perfect folk performances followed from Ekadashi Mahila Sangha, Pandepal Teej Dance, Chitalmari, Majbasti, Thultika, and Kathpora youth—coordinated by Khemraj Dhakal—concluding with a warm community <em>Dar</em> feast shared among daughters and sisters of the village.</p>
+        `,
         content: `
             <p>गमिरिपाल -- हालैमा  जामुगुडीहाट क्षेत्रको दक्षिणमा काजिरंगा षष्ठ संयोजन सीमावर्ती चितलमारी भेकको काठपोरा गाउँमा गोर्खाहरुको लोक संस्कृति रमाइलो तीज सम्मेलन अनुष्ठान सम्पन्न भएको छ। यस तीज सम्मेलन अनुष्ठानमा चित्तलमारी, माजवस्ती, ठुलटिका, दुई नम्बर खलियामारी आदि क्षेत्रका भक्तालु महिलाहरूद्वारा भव्य रूपमा तीज समारोहका विभिन्न कार्यसूचीहरू काठपोरा प्राथमिक विद्यालय प्राङ्गणमा सम्पन्न गरेका छन्।</p>
             <p>सृष्टि र संहार गर्ने महाशक्ति शिवजीलाई पतिका रुपमा पाउनको लागि हिमालयकी छोरी सतीले १०७ जन्म सम्म अनेक तपस्या गरेर 107 जन्म पछि 108 जन्ममा भदौको तृतीया तिथिमा निराहार निर्जला भई तपस्या गरेर शिवजीलाई प्रकट गराएकी थिन। यसरी भक्तिमा शक्ति कति छ भन्ने कुरा सतीले शिवजीलाई स्वामीका रुपमा पाएर जीवन यात्रालाई बलियो पारेकी थिइन्। त्यही पौराणिक आख्यानलाई गोर्खाली नारीहरुले जन्म जन्मदेखि पालन गरि आएका छन। भदौको तृतीय शुक्ल तिथिमा निर्जला व्रत लिएर चतुर्थीमा गणेशको पूजा गरेर पञ्चमी तिथिमा तुलसी, आपको जराको माटो, अपमार्ग, अमला, आदि आदिले स्नान गरेर मानसिक विकार पखाल्नुका साथै शरीरको रोग निवारणार्थ फूल नैवेद्य आदिले पूजा अर्चना गर्दै आफ्ना पतिको दीर्घायु र घर परिवार र समाजमा सौभाग्य र शान्तिको कामना गर्छन्, साथै अघिका दिनमा नारीहरुको जीवन दुख कष्टले भरिएको थियो , तीनै दुःखका दिनहरु बर्खाको खेतीपाती सकेर माईत जाने अनि संगिनीका रूपमा आफ्ना कर्ममय जीवनका दुःखकष्ट, पीर व्यथाहरु सबै चेलीबेटी मिलेर लय भाका हालेर संगिनीको रुपमा गाएर आफ्नो दुःख भूलाउछन। जीवनका विविध पक्षले जोडिएको यो सामाजिक धार्मिक परम्परा वर्तमान पनि गोर्खाली नारीले पालन गरि आएका छन।</p>
@@ -143,6 +190,14 @@ export const articles = [
         title: "आदर्शवादी गुरुआमा भूवनेश्वरी देवीको परलोक",
         excerpt: "गमिरिपाल निवासी आदर्शवादी गुरुआमा भूवनेश्वरी देवीको गत 13 फरवरी 2022 आईतवारका दिन 79 वर्षको उमेरमा परलोक भएको समाचारले क्षेत्रमा शोक छाएको छ।",
         englishSummary: "An obituary honoring the life and legacy of Bhubaneswari Devi, an idealistic and dedicated teacher from Gamiripal who passed away at the age of 79, leaving behind a 44-year legacy of educational service.",
+        englishContent: `
+            <h2>Remembering Idealist Educator Bhubaneswari Devi (1944–2022)</h2>
+        <p>Residents of Gamiripal and the surrounding Jamugurihat region mourned the passing of respected retired teacher Bhubaneswari Devi, who passed away at the age of 79 on Sunday, February 13, 2022. Born in Gamiripal in 1944, she dedicated more than four decades of her life to primary education and community values.</p>
+        <h3>Early Education and 44-Year Teaching Career</h3>
+        <p>Bhubaneswari Devi completed her early schooling at Gamiripal Primary School and studied up to Class VII at Purba Barbhagia M.V. School in Badpokhari. In 1958, encouraged by her father Haribhakta Adhikari, she began her career as a teacher at Khalihamari Primary School before transferring after four years to Gamiripal Primary School, where she served generations of village children until completing roughly 44 years of government service.</p>
+        <h3>Family Life and Legacy</h3>
+        <p>In 1961, she married Punya Parajuli of the same village and raised three sons and a daughter, instilling in them a lifelong dedication to learning and service. Remembered for her gentle speech, warm hospitality, love of reading, and deep religious devotion, she received heartfelt tributes from numerous local organizations and community elders who offered condolences to her bereaved family.</p>
+        `,
         content: `
             <p>गमिरिपाल निवासी आदर्शवादी गुरुआमा भूवनेश्वरी देवीको गत 13 फरवरी 2022 आईतवारका दिन परलोक भएको समाचारले क्षेत्रमा शोकले छाएको छ। सन् 1944 मा गमिरिपालमा जन्म ग्रहण गर्ने भूवनेश्वरी देवीले प्रारम्भिक शिक्षा गमिरिपालको प्राथमिक विद्यालयमा गर्नु हुन्छ। प्राथमिक विद्यालय सम्पूर्ण भएपछि बडपोखरिको पूव वरभगीया एम भी स्कुलबाट क्लास सात कक्षा सम्म अध्ययन गर्नु हुन्छ।</p>
             <p>यसरी शिक्षा चल्दा चल्दै सन 1958 मा पिता हरिभक्त अधिकारीको सक्रियतामा खलिहामारी प्राथमिक विद्यालयमा शिक्षिकाको जागीरे जीवन शुरु गर्नु हुन्छ। त्यहाँ 4 बर्ष सम्म जागीर गरेपश्चात गमिरिपाल प्राथमिक विद्यालयमा सरुवा हुनुहुन्छ। उनको वैवाहिक जीवन सन् 1961 मा गाउँकै निवासी पूण्य पराजुलीसँग विवाह सम्पन्न भएको थियो। उनका तीन भाई छोरा र एक छोरी गरी जम्मा चारै छोरा छोरीको विवाह सम्पन्न गर्नुका साथै एक छोरा बी एस सी शिक्षक अर्का भेटेनरी विभागमा मैईट (ए,आई) टेक्नीसियन दायित्वमा सेवा अघि बढाई रहेका छन्।</p>
@@ -161,6 +216,16 @@ export const articles = [
         title: "कवि हरिभक्त कटुवाल र उनको 'पुतली रानी' बालगीत",
         excerpt: "हरिभक्त कटुवालद्वारा रचित ‘पुतली रानी’ बालगीतमा कविले पुतलीको सौन्दर्य, चञ्चलता र स्वतन्त्र स्वभावलाई अत्यन्त आकर्षक ढङ्गले चित्रण गरेका छन्।",
         englishSummary: "An analysis of 'Putali Rani' (Queen Butterfly), a popular children's poem by renowned Nepali poet Haribhakta Katuwal. The article highlights how the poem beautifully captures the butterfly's vibrant nature while subtly teaching children about environmental conservation and the joy of freedom.",
+        englishContent: `
+            <h2>Poet Haribhakta Katuwal and His Beloved Children's Song 'Putali Rani'</h2>
+        <p><strong>Haribhakta Katuwal</strong> (July 2, 1935 – September 10, 1980), born in Khowang, Digboi (Assam) to Bir Bahadur Katuwal and Bishnumaya Katuwal, stands among the finest lyricists, poets, and children's writers in Indian Nepali literature. Beginning his literary journey in 1953 while still a Class 10 student by translating Durgeshwar Sharma's Assamese poem, Katuwal went on to author classics such as <em>Samjhana</em> (1960), <em>Bhitri Manchhe Bolna Khojchha</em> (1962), <em>Sudha</em> (1964), <em>Yo Jindagi Khoi Ke Jindagi</em>, and the story collection <em>Spashtikaran</em>.</p>
+        <h3>Joy, Nature, and Freedom in 'Putali Rani'</h3>
+        <p>Featured in the <em>Haribhakta Katuwal Rachanawali</em> edited by Dr. Daibaki Devi Timsina, the children's poem <em>Putali Rani</em> ("Queen Butterfly") captures the restless beauty, vibrant colors, and carefree flight of a butterfly fluttering from flower to flower. Addressing the butterfly playfully as a queen, Katuwal bridges the child's imagination with the rhythms of the natural world—evoking wonder, lightness, and emotional warmth.</p>
+        <h3>Poetic Craft, Musicality, and Personification</h3>
+        <p>Although free from rigid classical meters, <em>Putali Rani</em> possesses a natural musical cadence ideal for singing aloud. Repetitive refrains such as <em>"phirphir phirphir"</em> and <em>"nachi-nachi"</em> create rich alliteration (<em>Anupras Alankar</em>) and rhythmic delight, while attributing playful affection to the butterfly employs graceful personification (<em>Manavikaran Alankar</em>) infused with innocent joy.</p>
+        <h3>Ecological Relevance in the Digital Age</h3>
+        <p>In an era where children spend increasing hours glued to smartphones and screens—and when pollution, habitat loss, and chemical pesticides threaten pollinators like butterflies—<em>Putali Rani</em> remains deeply relevant. By awakening affection for living creatures and biodiversity, Katuwal's verse gently inspires environmental stewardship, creative curiosity, and appreciation for harmony in diversity.</p>
+        `,
         content: `
             <p><strong>कवि हरिभक्त कटुवाल र उनको 'पुतली रानी' बालगीत -</strong></p>
             <div style="margin-bottom: 24px; text-align: center;">
@@ -211,6 +276,16 @@ export const articles = [
         title: "भारतको पहिलो हाइड्रोजन रेल : स्वच्छ, दिगो र हरित भविष्यतर्फको ऐतिहासिक यात्रा",
         excerpt: "भारतले रेल यातायातको इतिहासमा नयाँ अध्याय सुरु गर्दै १७ जुलाई २०२६ मा आफ्नो पहिलो हाइड्रोजन इन्धनबाट सञ्चालित रेल सञ्चालनमा ल्याउने तयारी गरेको छ।",
         englishSummary: "An informative article about India's first hydrogen-powered train, set to operate on the Jind-Sonipat route. It discusses the technology behind hydrogen fuel cells, the environmental benefits of zero-emission transport, and India's strides toward sustainable, green energy.",
+        englishContent: `
+            <h2>India's First Hydrogen Train: A Historic Leap Toward Clean, Sustainable Rail</h2>
+        <p>Marking a milestone in Indian railway history, India has prepared its first hydrogen-powered train for operation along the roughly 90-kilometer Jind–Sonipat corridor in Haryana. Equipped with 10 coaches and capable of speeds up to 120 km/h, this zero-emission train represents a landmark step toward green mobility, indigenous engineering, and reduced travel times.</p>
+        <h3>How a Hydrogen Fuel-Cell Train Works</h3>
+        <p>Unlike conventional electric trains that depend on overhead catenary wires, a hydrogen train carries its own onboard clean power plant. Hydrogen stored in pressurized tanks reacts chemically with oxygen from the air inside a <strong>hydrogen fuel cell</strong>, generating electricity to drive the traction motors. Its sole emission is harmless water vapor (<em>H<sub>2</sub>O</em>)—making it a true zero-emission transport solution.</p>
+        <h3>Strategic Importance for India and the Environment</h3>
+        <p>Designed by the Research Designs and Standards Organisation (RDSO) and manufactured at the Integral Coach Factory (ICF) under the <strong>Make in India</strong> initiative, the project places India alongside global leaders such as Germany and Japan in clean rail innovation. Crucially, hydrogen trains offer an ideal alternative to diesel locomotives on hilly, heritage, or remote routes where overhead electrification is impractical, supporting India's National Green Hydrogen Mission and 2070 Net Zero target.</p>
+        <h3>Challenges and the Road Ahead</h3>
+        <p>Key hurdles remain, notably the high production cost of green hydrogen derived from renewable energy, the capital investment needed for refueling stations and storage infrastructure, and stringent safety protocols for handling flammable gas. Yet with sustained innovation and policy support under the National Green Hydrogen Mission, the Jind–Sonipat pilot promises to usher South Asia into a cleaner, quieter era of rail travel.</p>
+        `,
         content: `
             <p>भारतले रेल यातायातको इतिहासमा नयाँ अध्याय सुरु गर्दै १७ जुलाई 2026मा आफ्नो पहिलो हाइड्रोजन इन्धनबाट सञ्चालित रेल सञ्चालनमा ल्याउने तयारी गरेको छ। हरियाणाको जिन्द सहर देखि–सोनीपत बीचको करिब ९० किलोमिटर रेलमार्गमा सञ्चालन हुने यो सेवा भारतको हरित विकास, आधुनिक प्रविधि र दिगो यातायाततर्फको महत्त्वपूर्ण कदम मानिएको छ। १० डिब्बा (कोच) भएको यस रेलले उक्त मार्गको यात्रा समय करिब आधा घटाउने छ।</p>
             <p>यस रेलको अधिकतम गति प्रतिघण्टा १२० किलोमिटर रहेको छ। यसमा इन्धनका रूपमा हाइड्रोजन प्रयोग गरिने भएकाले सञ्चालनका क्रममा कार्बन उत्सर्जन हुँदैन। हाइड्रोजन र अक्सिजनको रासायनिक प्रतिक्रियाबाट ऊर्जा उत्पादन हुने हुँदा यसबाट जलवाष्प (बाफ) मात्र उत्सर्जित हुन्छ।</p>
@@ -244,6 +319,13 @@ export const articles = [
         title: "श्रद्धाञ्जली: गीता उपाध्यायको स्मृतिमा",
         excerpt: "हामी सबैकी दिदी गीता उपाध्यायको स्मृतिमा विशेष श्रद्धाञ्जली लेख, जसले आफ्नो सम्पूर्ण जीवन शिक्षा र साहित्यमा समर्पित गरिन्।",
         englishSummary: "A heartfelt tribute to Geeta Upadhyay, a pioneering figure in literature and education. Known affectionately as 'Didi', her lifelong dedication to bridging Assamese and Nepali cultures and her significant literary contributions are fondly remembered.",
+        englishContent: `
+            <h2>In Loving Memory of Padma Shri Geeta Upadhyay (1939–2026)</h2>
+        <p>Padma Shri <strong>Geeta Upadhyay</strong>—affectionately known across Assam and Indian Nepali society as <em>"Didi"</em>—was a towering educator, writer, and literary translator who built an enduring cultural bridge between the Assamese and Nepali languages. Born on February 14, 1939, in Gangmouthan, Biswanath (Assam), she was the granddaughter of freedom fighter Chhabilal Upadhyaya and daughter of scholar-translator Tanknath Upadhyaya and Bhagirathi Devi.</p>
+        <h3>Pioneering Educationist and Literary Bridge</h3>
+        <p>After studying at Behali High School and Handique Girls' College, Guwahati, she earned her Master's degree in Political Science in 1964—becoming the first woman from Assam's Gorkha community to obtain a postgraduate degree—and taught for 34 years at Sibsagar College before retiring as Head of Department in 1999. Her original Nepali novel <em>Janmabhumi Mero Swadesh</em> won the prestigious <strong>Sahitya Akademi Award (2016)</strong>, while her translation of <em>The Diary of Anne Frank</em> into Assamese and Nepali brought world literature to regional readers.</p>
+        <p>Honored with the <strong>Padma Shri (2025)</strong> and Assam's <strong>Sati Sadhani Award (2026)</strong>, Geeta Didi passed away on July 13, 2026 (Bhanu Jayanti), leaving behind an inspiring legacy of scholarship, humility, and cultural unity.</p>
+        `,
         author: "Sahitya Hub",
         date: "July 24, 2026",
         readTime: "5 min read",
@@ -256,6 +338,60 @@ export const articles = [
         title: "गोर्खाली हातहतियार र यिनको प्रयोग",
         excerpt: "गोर्खाली समाजमा परम्परादेखि प्रयोग हुँदै आएका हातहतियार र औजारहरूको ऐतिहासिक, सांस्कृतिक, सामाजिक तथा प्रतीकात्मक महत्त्वको अध्ययन प्रस्तुत गर्ने संगोष्ठी पत्र।",
         englishSummary: "A comprehensive seminar paper by Dr. Tilak Sarmah exploring the historical, cultural, social, and symbolic significance of traditional Gorkhali weapons and implements—from the iconic Khukuri in the Battle of Nalapani and both World Wars to everyday tools like Hansiya, Khurpa, and Chulensi—along with museum preservation efforts and government initiatives such as PM Vishwakarma Yojana.",
+        englishContent: `
+            <h2>Traditional Gorkhali Weapons and Their Cultural, Historical, and Practical Use</h2>
+        <div style="background-color: rgba(139, 0, 0, 0.04); border-left: 4px solid var(--primary-maroon); padding: 16px 20px; border-radius: 0 8px 8px 0; margin-bottom: 24px;">
+            <p style="margin: 0 0 6px 0; font-weight: 700; color: var(--primary-maroon);">Seminar Research Paper</p>
+            <p style="margin: 0 0 4px 0;"><strong>Presenter:</strong> Dr. Tilak Sarmah, Tyagbir Hem Baruah College, Jamugurihat (Kusumtola, Sonitpur, Assam)</p>
+            <p style="margin: 0; font-size: 14px; color: var(--text-muted);"><strong>Keywords:</strong> Gorkhali Culture, Traditional Weapons, Khukuri, Folk Heritage, Valor, Preservation, Craftsmanship</p>
+        </div>
+
+        <h3>Abstract</h3>
+        <p>This seminar paper investigates the historical, cultural, social, and symbolic importance of traditional weapons and household implements used across Gorkhali society. Material culture serves as a mirror of a community's identity, craftsmanship, values, and civilization. Classifying implements crafted from iron, wood, bamboo, and stone, the study traces their inseparable role in domestic, agricultural, religious, and defensive life. Particular attention is given to the iconic <strong>Khukuri</strong>, analyzing its role in the Battle of Nalapani (1814) and both World Wars alongside everyday implements such as the <em>Khunda, Bhala, Dhanush-Baan, Dhal, Bancharo, Katar, Hansiya, Khurpa,</em> and <em>Chulensi</em>. Finally, the paper addresses the threat posed by modern industrialization to traditional blacksmithing skills and highlights museum conservation alongside government initiatives such as the PM Vishwakarma Yojana and Make in India.</p>
+
+        <h3>1. Background: Material Culture and Ethnic Identity</h3>
+        <p>Culture defines how a community lives, remembers, creates, and upholds shared values. As scholars such as Dr. Narendra Chapagai, Ramdhari Singh Dinkar, Durga Ghimire, and Yuddhavir Rana observe, a community preserves its soul through its customs and indigenous crafts. Handmade tools and weapons forged from local iron and timber embody centuries of ancestral skill, adaptability, and resilience.</p>
+
+        <h3>2. Meaning and Symbolism of Traditional Weapons</h3>
+        <p>In Gorkhali society, the term <em>Hathatiyar</em> encompasses both combat arms and essential domestic or agricultural tools. As folklorist Satyamohan Joshi noted, traditional weapons are living emblems of Gorkhali history and courage. Field Marshal Sam Manekshaw famously captured this fearless spirit:</p>
+        <blockquote style="font-style: italic; border-left: 4px solid var(--accent-gold); padding-left: 16px; margin: 24px 0; color: var(--text-muted);">
+            "If a man says he is not afraid of dying, he is either lying or he is a Gurkha."
+        </blockquote>
+
+        <h3>3. How the Khukuri Earned Global Renown</h3>
+        <ul>
+            <li><strong>Battle of Nalapani (Khalanga War, 1814):</strong> Under Balabhadra Kunwar, around 600 Gorkha defenders repelled three British assaults using Khukuris and spears—earning deep respect from the British and leading to the Treaty of Sugauli and the historic Khalanga War Memorial in Dehradun.</li>
+            <li><strong>First World War (1914–1918):</strong> Over 100,000 Gorkha soldiers served across France and Flanders (Neuve Chapelle, Ypres, Loos), Gallipoli, Mesopotamia, Persia, Palestine, Egypt, and Salonika. In mud-choked trenches where rifles frequently jammed, the heavy Mark I Khukuri proved decisive in close combat. Riflemen Kulbir Thapa (1915, first Gorkha Victoria Cross) and Karanbahadur Rana (1918) earned supreme military honors.</li>
+            <li><strong>Second World War (1939–1945):</strong> More than 250,000 Gorkha soldiers fought across Burma (Imphal, Kohima, Arakan, Mandalay), Northeast India, North Africa (Libya, Egypt, Tunisia), Monte Cassino in Italy, Malaya, and Singapore. Their battle cry—<em>"Jai Mahakali, Ayo Gorkhali!"</em>—and extraordinary bravery earned Victoria Crosses for heroes including Lalbahadur Thapa, Gaje Ghale, Tulbahadur Pun, and Ganju Lama.</li>
+        </ul>
+
+        <h3>4. Anatomy and Uses of the Khukuri</h3>
+        <p>A traditional Khukuri consists of three parts: the curved iron <strong>blade</strong>, the <strong>hilt (Muth)</strong>, and the protective <strong>scabbard (Daap)</strong>, which also houses two smaller tools—the sharp <em>Karda</em> (small utility knife) and the unsharpened <em>Chakmak</em> (used for honing the edge and striking sparks). Popular regional variants include <em>Lampate, Sirupate,</em> and <em>Bhojpure</em>. Beyond warfare and clearing forests, the Khukuri serves in domestic chores, ceremonial Dashain worship, and as the proud emblem on caps, banners, and regimental insignia.</p>
+
+        <h3>5. Taxonomy of Traditional Gorkhali Weapons &amp; Implements</h3>
+        <ul>
+            <li><strong>Katti:</strong> A heavy three-foot cutting blade requiring great strength for decisive strokes.</li>
+            <li><strong>Khunda (Ceremonial Sword):</strong> A broad-tipped heavy sword preserved in temples and ritually cleaned and worshipped during Phulpati and Dashain.</li>
+            <li><strong>Bhala (Spear):</strong> A long wooden shaft tipped with pointed iron, historically used for self-defense and hunting.</li>
+            <li><strong>Dhanush-Baan (Bow &amp; Arrow):</strong> Crafted from bamboo or wood with iron-tipped arrows, celebrated both in ancient epics and hillside hunting traditions.</li>
+            <li><strong>Dhal (Shield):</strong> Crafted from copper, iron, wood, or hardened hide to deflect incoming blows—the ancestral equivalent of body armor.</li>
+            <li><strong>Bancharo (Axe) &amp; Farsa (Battle/Utility Axe):</strong> Heavy iron heads fitted to bamboo or hardwood handles for splitting timber or agricultural and defensive work.</li>
+            <li><strong>Katar &amp; Chhura (Dagger &amp; Short Knife):</strong> Compact, sharp blades carried easily for utility, woodwork, and self-defense.</li>
+            <li><strong>Hansiya &amp; Khurpa (Sickle &amp; Billhook):</strong> Curved blades—serrated <em>Hansiya</em> for harvesting paddy and grass, and heavier smooth-edged <em>Khurpa</em> for clearing brush and cutting firewood.</li>
+            <li><strong>Chulensi (Kitchen Vegetable Cutter):</strong> A floor-anchored curved kitchen blade held steady with the foot while slicing vegetables near the hearth.</li>
+            <li><strong>Blacksmith &amp; Hearth Tools (Sanaso, Bahuli, Chimta, Jhir, Odan, Basula):</strong> Iron tongs for glowing forge metal (<em>Sanaso</em>), curved pot-lifters (<em>Bahuli</em>), ember tongs (<em>Chimta</em>), skewers/sel-roti rods (<em>Jhir</em>), three-legged iron hearth stands (<em>Odan</em>), and woodworking adzes (<em>Basula</em>).</li>
+        </ul>
+
+        <h3>6. Modern Challenges, Preservation &amp; Government Support</h3>
+        <p>Rapid modernization and declining youth interest threaten traditional blacksmithing (<em>Kami / Lohar</em>) craftsmanship. Preservation requires museum archives—such as the <strong>Kaziranga Orchid Gorkha Cultural Museum</strong> supported through the efforts of Binod Khanal—alongside academic curricula and cultural exhibitions by literary bodies. Crucially, Indian government programs now offer tangible support to traditional artisans:</p>
+        <ul>
+            <li><strong>PM Vishwakarma Yojana:</strong> Officially recognizes blacksmiths and armourers, providing ID certification, ₹15,000 toolkit e-vouchers, 5–15 day skill training with ₹500 daily stipends, and collateral-free loans up to ₹3 lakh at 5% interest.</li>
+            <li><strong>Make in India &amp; MSME Support:</strong> Prioritizes domestic procurement of Khukuris for defence and paramilitary regiments, alongside PM MUDRA loans, handicraft clusters, GeM portal market access, and Hunar Haat exhibitions.</li>
+        </ul>
+
+        <h3>Conclusion</h3>
+        <p>Traditional Gorkhali weapons and household tools are far more than instruments of war or labor—they are living archives of ancestral sweat, craftsmanship, valor, and cultural dignity. Documenting, studying, and sustaining these traditions ensures that the proud heritage of Gorkhali civilization endures for future generations.</p>
+        `,
         content: `
             <div style="background-color: rgba(139, 0, 0, 0.04); border-left: 4px solid var(--primary-maroon); padding: 16px 20px; border-radius: 0 8px 8px 0; margin-bottom: 24px;">
             <p style="margin: 0 0 6px 0; font-weight: 700; color: var(--primary-maroon);">संगोष्ठी पत्र-</p>

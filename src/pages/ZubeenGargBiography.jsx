@@ -41,10 +41,10 @@ const ZubeenGargBiography = () => {
     }, []);
 
     const timelineData = [
-        { year: '1971', event: 'Born Zubeen Borthakur in Tura, Meghalaya.' },
+        { year: '1972', event: 'Born Zubeen Borthakur on November 18, 1972, in Tura, Meghalaya.' },
         { year: '1992', event: 'Released breakthrough album "Anamika", changing the face of Assamese music.' },
-        { year: '2000s', event: 'Ruled Bollywood with hits like "Ya Ali" (Gangster), winning Global Music Awards.' },
-        { year: 'Present', event: 'The voice of millions, a social activist, and a living cultural institution.' }
+        { year: '2006', event: 'Captivated the nation with "Ya Ali" (Gangster), winning major Indian & Global Music Awards.' },
+        { year: 'Legacy', event: 'Over 38,000 songs in 40+ languages, philanthropist, and an immortal cultural icon.' }
     ];
 
     const quotes = [
@@ -178,28 +178,40 @@ const ZubeenGargBiography = () => {
             {/* Content Container for Share/Screenshot */}
             <div ref={contentRef} style={styles.contentSection}>
                 
-                {/* 1st: The Poem (जुबिन गर्गको जीवन यात्रा) */}
+                {/* 1st: The Poem (Yug Purush / जुबिन गर्गको जीवन यात्रा) */}
                 <div className="theme-section" data-theme="theme-iconic">
-                <ExpandableSection title="जुबिन गर्गको जीवन यात्रा" icon={Star} defaultOpen={true}>
-                    <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-                        <h3 style={{ fontSize: 'clamp(18px, 3vw, 24px)', color: '#D4AF37', opacity: 0.8, letterSpacing: '6px' }}>— युग पुरुष —</h3>
+                <ExpandableSection title="Yug Purush: Poetic Tribute (जुबिन गर्गको जीवन यात्रा)" icon={Star} defaultOpen={true}>
+                    <div style={{ textAlign: 'center', marginBottom: '32px' }}>
+                        <h3 style={{ fontSize: 'clamp(18px, 3vw, 24px)', color: '#D4AF37', opacity: 0.9, letterSpacing: '4px' }}>— YUG PURUSH (SPIRIT OF AN ERA) —</h3>
                     </div>
-                    <div style={{ fontSize: 'clamp(18px, 3vw, 24px)', lineHeight: '2', color: '#fff', textAlign: 'center', fontStyle: 'italic' }}>
+                    <div style={{ fontSize: 'clamp(16px, 2.2vw, 19px)', lineHeight: '1.9', color: 'rgba(255,255,255,0.95)', textAlign: 'center', maxWidth: '720px', margin: '0 auto 36px' }}>
+                        <p>Witness to a thousand eras, an ocean of heartfelt compassion;</p>
+                        <p>Steadfast like Aruni to Guru Dhaumya, selfless like Sage Dadhichi.</p>
+                        <p>Like a fearless storm climbing hills and mountain ridges—</p>
+                        <p>a single unifying current of rivers and greenery, you are the mighty <strong>Brahmaputra</strong>,</p>
+                        <p>flowing unbroken across ages—a golden legend, you are history's living inspiration.</p>
+                    </div>
+                    <div style={{ fontSize: 'clamp(18px, 3vw, 22px)', lineHeight: '2', color: '#fff', textAlign: 'center', fontStyle: 'italic', borderTop: '1px solid rgba(255,255,255,0.12)', paddingTop: '28px' }}>
                         <p>हजार युगका साक्षी, हृदय करुणाका सागर</p>
                         <p>गुरु धौम्यका आरुणि, दधीचिका अस्थि</p>
                         <p>हे, <span style={{ color: '#D4AF37', fontWeight: 700 }}>झञ्झाबीर</span> पहाड पर्वत उक्लँदै</p>
                         <p>नदी खोलाका एउटै धार, हरियालीका आधार</p>
                         <p>तिमी <span style={{ color: '#D4AF37', fontWeight: 700 }}>ब्रह्मपुत्र</span> हौ-</p>
                         <p>युग युग अविरल गतिमा बग्ने स्वर्णिम युग पुरुष</p>
-                        <p style={{ marginTop: '24px', fontSize: '22px', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '24px' }}>तिमी इतिहास हौ, प्रेरणाको !</p>
+                        <p style={{ marginTop: '24px', fontSize: '20px', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '24px' }}>तिमी इतिहास हौ, प्रेरणाको !</p>
                     </div>
                 </ExpandableSection>
                 </div>
 
-                {/* 2nd: About Zubeen Garg (जुबिन गर्ग) */}
+                {/* 2nd: About Zubeen Garg */}
                 <div className="theme-section" data-theme="theme-iconic">
-                <ExpandableSection title="जुबिन गर्ग" icon={Mic2}>
+                <ExpandableSection title="About Zubeen Garg: Voice of Compassion (जुबिन गर्ग)" icon={Mic2}>
                     <div style={{ fontSize: 'clamp(16px, 2.5vw, 18px)', lineHeight: '1.8', color: 'rgba(255,255,255,0.95)', textAlign: 'left', marginTop: '20px' }}>
+                        <div style={{ marginBottom: '28px', paddingBottom: '24px', borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
+                            <p style={{ marginBottom: '16px' }}>A worshipper of nature and human empathy, <strong>Zubeen Garg</strong> stood as a rare multi-dimensional artist in Indian music. Following the epoch-making legacy of Dr. Bhupen Hazarika, few voices stirred the cultural soul of Assam and India so profoundly across decades.</p>
+                            <p style={{ marginBottom: '16px' }}>Few realized during his lifetime just how deeply millions loved him; when his final procession unfolded, observers called it one of Asia's largest public gatherings—not merely a farewell, but living proof of an unbreakable bond with ordinary people.</p>
+                            <p>Singer, composer, lyricist, actor, humanitarian, and cultural conscience—representing an entire "Zubeen Generation," he earned his place as an enduring <em>Yug Purush</em>.</p>
+                        </div>
                         <p style={{ marginBottom: '20px' }}>प्रकृति र करुणाका पूजारी जुबिन गर्ग सङ्गीत जगतका एकजना बहुमुखी साधक हुन्।</p>
                         <p style={{ marginBottom: '20px' }}>भारतवर्षको सङ्गीत इतिहासमा भुपेन हाजिरीका पछि लामो समय गीत–सङ्गीतले आलोड़न ल्याउने कण्ठशिल्पी हुन् जुबिन गर्ग। दुबै व्यक्तित्व भारतीय सङ्गीतका युगान्तकारी शिल्पी हुन्। असमको सौभाग्य हो—यस्ता कालजयी कण्ठशिल्पी असममै जन्म लिएका छन्।</p>
                         <p style={{ marginBottom: '20px' }}>भारतीय सङ्गीत जगतका ताराहरू मध्ये जुबिन गर्ग एक हुन्, जसको उज्यालो केवल असमको भूभागमा मात्र सीमित नरही सम्पूर्ण सांगीतिक जगतलाई आलोकित पारेको छ। जुबिन सङ्गीत जगतका अद्वितीय व्यक्तित्व हुन्।</p>
@@ -226,10 +238,14 @@ const ZubeenGargBiography = () => {
                 </ExpandableSection>
                 </div>
 
-                {/* 4th: Early Life (प्रारम्भिक जीवन) */}
+                {/* 4th: Early Life */}
                 <div className="theme-section" data-theme="theme-nostalgic">
-                <ExpandableSection title="प्रारम्भिक जीवन" icon={Star}>
+                <ExpandableSection title="Early Life & Family Heritage (प्रारम्भिक जीवन)" icon={Star}>
                     <div style={{ fontSize: 'clamp(16px, 2.5vw, 18px)', lineHeight: '1.8', color: 'rgba(255,255,255,0.95)', textAlign: 'left', marginTop: '20px' }}>
+                        <div style={{ marginBottom: '28px', paddingBottom: '24px', borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
+                            <p style={{ marginBottom: '16px' }}>Zubeen Garg was born on November 18, 1972, in Tura (Meghalaya) to Mohini Mohan Borthakur and the late Ily Borthakur, alongside sisters Jongki and Palme Borthakur. Originally from Jaji in Sivasagar, his father's administrative postings carried the family across Meghalaya and Assam. Playful and fearless as a toddler—his mother famously tied tiny ankle bells (<em>jhunuka</em>) on his feet to keep track of him—Zubeen grew up surrounded by books, dance, theater, and classical music.</p>
+                            <p style={{ marginBottom: '16px' }}>Nicknamed "Goldie" at home and known as Zubeen Borthakur in school, he later adopted his ancestral gotra "Garg" during matriculation. An admirer of conductor Zubin Mehta, his father explained that "Zubeen" signifies a sacred sword (<em>tarowal / hengdang</em>). Beyond his duties as an APSC magistrate, Mohini Mohan Borthakur is a respected Assamese poet and author writing under the literary pen name <strong>Kapil Borthakur</strong>, authoring works including <em>Dukhar Dinar Lakhimi</em>, <em>Bhoy Mrityu Aru Chada Khundarata</em>, <em>Khonali Mahar Din</em>, <em>Kalpataru Barnamala</em>, <em>Antarmukhi Yatra</em>, <em>Katha Kowa Chhabi</em>, and the English novel <em>Someone Somewhere</em>.</p>
+                        </div>
                         <p style={{ marginBottom: '20px' }}>जुबिन गर्गको जन्म १८ नोभेम्बर १९७२ मा तुराको ब्राह्मण पारा (मेघालय) मा भएको हो। उनका पिताको नाम मोहिनी मोहन बरठाकुर र माताको नाम स्वर्गीय इलि बठाकुर। उनीहरूका तीन सन्तानमध्ये एकजना जुविन अनि दुई छोरी जङ्की र पामी बरठाकुर। मोहिनी बरठाकुरको प्रकृत घर शिवसागरको जाजी भन्ने ठाउँमा हो। तर कर्मसूत्रले असमको विभिन्न ठाउँमा सरुवा भइरहनु पर्ने हुनाले जुबिनको यात्रा पनि विभिन्न ठाउँमा भएको छ। मेघालयको गाह्रो पहाडको रमाइलो हरियाली प्राकृतिक परिवेशलाई डाँडा काट्दै तुरा पुगिन्थ्यो। हरियालीले भरिएको तुराको प्राकृतिक परिवेश मनोरम छ। जोबिन बाल्यकालमा साह्रै सुन्दर थिए। बामे सर्ने उमेरमा नानीहरूको स्वभाव भन्दा अलिक फरक नडराउने स्वभावका थिए। घरको काम धन्दाले पनि कोहीबेला हेर्न नभ्याउने आमा इली बरठाकुरले जुबिनका खुट्टामा झुनुका बाँधी दिएर चन्चले जुबिनको स्थान निगरानी गर्थिन्।</p>
                         
                         <p style={{ marginBottom: '20px' }}>बाल्यकालमा जुबिनलाई पिताजीले गोल्डी भनेर बोलाउने गर्थे। त्यसबेला स्कुलहरुमा जुबिन बरठाकुर नामले परिचित थिए। पछि मेट्रिक परीक्षा दिने समयमा आफ्नो नामका पछि थर नलेखेर गोत्र लेख्न थाले। त्यसबेला देखि जुबिन गर्ग नामले परिचित हुँदै आए। उनका पिता जुबिन मेहताका अनुरागी थिए। पिताजीका लागि यो परिचित मात्र होइन आदर्शको नाम थियो। जुबिनको अर्थ भयो पार्सीहरूका देवताले लिने तरोवाल। जुविनले पछिल्ला समयमा विभिन्न मञ्चमा आफ्नो नामलाई त्यसरी परिभाषित गरेका छन्। जसलाई असमीयामा 'तरोवाल' र आहोम भाषामा 'हेङदाङ' भनेर भनिन्छ।</p>
@@ -256,10 +272,14 @@ const ZubeenGargBiography = () => {
                 </ExpandableSection>
                 </div>
 
-                {/* 5th: Education (शिक्षा) */}
+                {/* 5th: Education */}
                 <div className="theme-section" data-theme="theme-rockstar">
-                <ExpandableSection title="शिक्षा" icon={BookOpen}>
+                <ExpandableSection title="Education & Musical Awakening (शिक्षा)" icon={BookOpen}>
                     <div style={{ fontSize: 'clamp(16px, 2.5vw, 18px)', lineHeight: '1.8', color: 'rgba(255,255,255,0.95)', textAlign: 'left', marginTop: '20px' }}>
+                        <div style={{ marginBottom: '28px', paddingBottom: '24px', borderBottom: '1px solid rgba(255,255,255,0.15)' }}>
+                            <p style={{ marginBottom: '16px' }}>Due to his father's administrative transfers, Zubeen spent his childhood across Tezpur, Carmel School in Jorhat (1975), and eight formative years in Karimganj, where he grew fluent in Sylheti Bengali and trained on tabla under master Robin Banerjee while performing with the <em>Shilpi Tirtha</em> troupe. Moving later to Bijni and Tamulpur (where he passed matriculation with 70% marks), he studied Assamese folk music under Guru Ramani Rai and classical music under Guru Utpal Sharma.</p>
+                            <p>At Jagannath Barooah College in Jorhat (1988), gifted a keyboard by his mother and guided by Luna Sonowal and theatre pioneer Nilu Chakraborty, he recorded early songs for radio. After moving to Guwahati in 1991 to pursue B.Sc. Chemistry at B. Borooah College, Zubeen realized his true calling lay wholly in music—leaving formal college behind to revolutionize modern Assamese and Indian music forever.</p>
+                        </div>
                         <div style={{ textAlign: 'center', marginBottom: '30px', fontStyle: 'italic', color: '#D4AF37', fontSize: 'clamp(18px, 3vw, 22px)' }}>
                             <p>गुरूर्ब्रह्मा गुरूर्विष्णुः गुरूर्देवो महेश्वरः।</p>
                             <p>गुरूर्साक्षात परब्रह्म तस्मै श्री गुरवे नमः॥</p>

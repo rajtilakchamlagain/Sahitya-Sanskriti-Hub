@@ -150,6 +150,59 @@ const PoemDetail = () => {
                         
                     </div>
 
+                    {/* English Translation & Literary Analysis */}
+                    {(poem.englishTranslation || poem.englishCommentary) && (
+                        <section aria-label="English Translation and Literary Analysis" style={{
+                            marginTop: '32px',
+                            padding: '32px 28px',
+                            backgroundColor: 'var(--bg-paper)',
+                            borderRadius: '20px',
+                            border: '1px solid rgba(139, 0, 0, 0.12)',
+                            boxShadow: 'var(--shadow-soft)',
+                            textAlign: 'left'
+                        }}>
+                            {poem.englishTranslation && (
+                                <div style={{ marginBottom: poem.englishCommentary ? '32px' : 0 }}>
+                                    <h2 style={{
+                                        fontFamily: 'var(--font-heading)',
+                                        fontSize: '22px',
+                                        color: 'var(--primary-maroon)',
+                                        marginTop: 0,
+                                        marginBottom: '16px',
+                                        borderBottom: '1px solid rgba(139, 0, 0, 0.1)',
+                                        paddingBottom: '10px'
+                                    }}>
+                                        English Verse Translation
+                                    </h2>
+                                    <div
+                                        style={{ fontSize: '17px', lineHeight: '1.9', color: 'var(--text-charcoal)', fontStyle: 'italic' }}
+                                        dangerouslySetInnerHTML={{ __html: poem.englishTranslation }}
+                                    />
+                                </div>
+                            )}
+
+                            {poem.englishCommentary && (
+                                <div>
+                                    <h2 style={{
+                                        fontFamily: 'var(--font-heading)',
+                                        fontSize: '22px',
+                                        color: 'var(--primary-maroon)',
+                                        marginTop: 0,
+                                        marginBottom: '16px',
+                                        borderBottom: '1px solid rgba(139, 0, 0, 0.1)',
+                                        paddingBottom: '10px'
+                                    }}>
+                                        Literary Analysis &amp; Cultural Context
+                                    </h2>
+                                    <div
+                                        style={{ fontSize: '16px', lineHeight: '1.85', color: 'var(--text-charcoal)' }}
+                                        dangerouslySetInnerHTML={{ __html: poem.englishCommentary }}
+                                    />
+                                </div>
+                            )}
+                        </section>
+                    )}
+
                     {/* Hidden Premium Card for Capture - Rendered Off-screen */}
                     <div style={{ position: 'absolute', top: '-9999px', left: '-9999px' }}>
                         <PremiumShareCard

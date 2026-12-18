@@ -119,7 +119,7 @@ function ResearchPapers() {
                         </div>
 
                         {/* Action Button */}
-                        <Link to={paper.id === 1 ? "/research/nepali-contribution-assam" : paper.link} style={{
+                        <Link to={paper.link} style={{
                             display: 'inline-flex',
                             alignItems: 'center',
                             gap: '8px',
@@ -129,11 +129,11 @@ function ResearchPapers() {
                             textDecoration: 'none',
                             padding: '8px 16px',
                             borderRadius: '8px',
-                            backgroundColor: paper.id === 1 ? '#FDE68A' : '#F8FAFC', // Highlight the actionable one
-                            border: paper.id === 1 ? '1px solid #F59E0B' : '1px solid #E2E8F0',
+                            backgroundColor: '#FDE68A',
+                            border: '1px solid #F59E0B',
                             transition: 'all 0.2s ease'
                         }}>
-                            {paper.id === 1 ? "Read Full Report" : "Read Paper"} <ArrowRight size={16} />
+                            Read Full Report <ArrowRight size={16} />
                         </Link>
                     </div>
                 ))}

@@ -30,40 +30,44 @@ const ShradhanjaliYadumani = () => {
 
     const songs = [
         {
-            title: "शुभकामना तिमीलाई",
+            title: "Shubhakamana Timilai (शुभकामना तिमीलाई)",
             lyrics: "शुभकामना तिमीलाई \nफलोस् फुलोस् भोलिको जीवन \nयही नै कामना। शुभकामना...",
-            meaning: "यस गीतमा मानवीय सम्बन्धभित्रको पवित्र शुभेच्छा र आशीर्वादको भावना अभिव्यक्त भएको छ। जीवनका अनिश्चितताबीच पनि प्रियजनको उज्ज्वल भविष्यको कामना गर्ने उदात्त मनोभाव यहाँ प्रकट हुन्छ। यसले केवल व्यक्तिगत सुखको कामना मात्र होइन, समग्र जीवनलाई सकारात्मक सोच, आशा र उत्साहले भरिपूर्ण बनाउने सन्देश दिन्छ। यो गीत मानौँ जीवनको यात्रामा एक आत्मीय साथीजस्तै हो, जसले सधैं अगाडि बढ्न प्रेरित गरेको छ। गायकले यस गीतमा भावपूर्ण स्वरलाई समावेश गरेका छन्।"
+            meaning: "Good Wishes to You: A heartfelt blessing for a loved one's bright and blossoming future. Beyond personal affection, the song radiates optimism, warmth, and steady encouragement through life's uncertainties. — यस गीतमा मानवीय सम्बन्धभित्रको पवित्र शुभेच्छा र आशीर्वादको भावना अभिव्यक्त भएको छ।"
         },
         {
-            title: "मादलुको तालैमा नाची",
+            title: "Madaluko Talaima Nachi (मादलुको तालैमा नाची)",
             lyrics: "मादलुको तालैमा नाची\nबाँसुरीको स्वरैमा गाई\nघुमी घुमी नाचहे मारुनी...",
-            meaning: "यो गीत नेपाली लोकजीवनको जीवन्त चित्र हो। गाउँघरको मेला, पर्व, उत्सव र सामूहिक रमाइलोपनको झल्को यसमा पाइन्छ। मादल र बाँसुरीजस्ता परम्परागत वाद्ययन्त्रहरू केवल संगीतका साधन मात्र होइनन्, ती हाम्रो पहिचान र संस्कृतिका प्रतीक हुन्। यस गीतले समुदायबीचको एकता, उल्लास र सांस्कृतिक निरन्तरताको भावना उजागर गर्दै, जीवनलाई सरल र आनन्दमय रूपमा बाँच्ने प्रेरणा दिएको छ।"
+            meaning: "Dancing to the Rhythm of Madal: A vibrant celebration of Himalayan folk festivals, community joy, and cultural unity centered on the traditional madal drum, bamboo flute, and Maruni dance. — यो गीत नेपाली लोकजीवनको जीवन्त चित्र हो जसले सांस्कृतिक निरन्तरता र उल्लास उजागर गर्दछ।"
         },
         {
-            title: "कसले मेरो बाटोमा काँडा रोपिदिन्छ",
+            title: "Kasle Mero Batoma Kada (कसले मेरो बाटोमा काँडा रोपिदिन्छ)",
             lyrics: "कसले मेरो बाटोमा काँडा रोपिदिन्छ\nकसले मेरो छातीमा पिर थपिदिन्छ....\nतिमी काँडा रोप्दै जाउ म सुसेल्दै जाउँला\nभेटेसम्म तिम्रो भूल सच्चाउदै जाउँला।",
-            meaning: "शब्दमा जति नै गहिराई नआओस् किन यदि भाव र स्वरको सही समायोजन भएन भने त्यो गीत सुन्नमा त्यति आनन्द आउँदैन। त्यसैले कलाकारले यस गीतमा आफ्नो इच्छा शक्तिलाई प्रयोग गरेका छन्। यस गीतमा जीवनका कठिनाइ, धोका र पीडाको यथार्थ चित्रण गरिएको छ। तर यसको गहिराइ त्यतिमै सीमित छैन—यसले प्रतिकूल परिस्थितिमा पनि धैर्य, सहनशीलता र क्षमाशीलताको बाटो रोज्नुपर्ने सन्देश दिन्छ। “तिमी काँडा रोप्दै जाउ, म सुसेल्दै जाउँला” भन्ने भावले नकारात्मकतामाथि सकारात्मकताको विजयलाई देखाउँछ। यो गीतले मानिसलाई द्वेष होइन, सहिष्णुता र आत्मबलका साथ अघि बढ्न प्रेरित गरेको छ।"
+            meaning: "Who Plants Thorns Upon My Path: A profound anthem of forgiveness and inner strength—responding to betrayal not with hatred, but by walking forward whistling and gently mending wrongs. — यस गीतले प्रतिकूल परिस्थितिमा पनि धैर्य, सहिष्णुता र क्षमाशीलताको बाटो रोज्नुपर्ने सन्देश दिन्छ।"
         },
         {
-            title: "मुटुमा काँडा बिजे",
+            title: "Mutuma Kada Bije (मुटुमा काँडा बिजे)",
             lyrics: "मुटुमा काँडा बिजे हाँसीहाँसी सहनुपर्छ\nजिन्दगीको गोरेटोमा सुख दुःख झेल्नुपर्छ।",
-            meaning: "गीत जीवनदर्शनको गहिरो अभिव्यक्ति हो। यहाँ दुःख, पीडा र संघर्षलाई जीवनको अभिन्न अङ्गका रूपमा स्वीकार गर्नुपर्ने सन्देश दिइएको छ। जीवनको यात्रामा सुख र दुःख दुवै आउँछन्, र ती सबैलाई धैर्य र सकारात्मक दृष्टिकोणका साथ सामना गर्नुपर्छ भन्ने शिक्षा यसमा निहित छ। हाँसीहाँसी पीडा सहनु भनेको हार मान्नु होइन, बरु जीवनप्रति दृढता र आत्मबल कायम राख्नु हो भन्ने गहिरो सन्देश यसले दिएको छ। सुख दुःख पीडामा व्यक्त गर्ने भाव स्वर यहाँ कलाकारमा प्रचुर मात्रामा पाइन्छ।"
+            meaning: "Thorns in the Heart: A philosophical reflection on accepting both joy and sorrow along life's trail with a smiling, unbroken spirit—teaching that quiet endurance is true courage. — यहाँ दुःख, पीडा र संघर्षलाई जीवनको अभिन्न अङ्गका रूपमा स्वीकार गरी सकारात्मक दृष्टिकोणले अघि बढ्न प्रेरित गरिएको छ।"
         },
         {
-            title: "निरस यो जिन्दगीमा",
+            title: "Niras Yo Jindagima (निरस यो जिन्दगीमा)",
             lyrics: "निरस यो जिन्दगीमा गीत पनि देउ कल्पना\nरित्तो यो सम्झनामा याद बनिदेउ कल्पना\nकालो यो रातहरूमा ज्योति भएर चन्द्रमा\nमेरै बनेर साथमा सपना बनिदेउ सम्झना।",
-            meaning: "गीत भावनात्मक शून्यता र एक्लोपनको अवस्थाबाट जन्मिएको जस्तो लाग्छ। जीवन जब निरस र रित्तो महसुस हुन्छ, त्यतिबेला प्रेम, कल्पना र स्मृतिहरूले त्यसलाई अर्थपूर्ण बनाउने प्रयास गर्छन्। “कल्पना” यहाँ केवल व्यक्ति होइन, जीवनमा रंग भर्ने एक प्रतीक हो—आशा, प्रेम र सौन्दर्यको प्रतीक। यो गीतले जीवनमा भावनात्मक सम्पर्क र आत्मीयताको कति ठूलो महत्व हुन्छ भन्ने कुरा अत्यन्त मार्मिक रूपमा व्यक्त गरिएको छ। कोहीबेला रुवाईको स्वरले पनि मानिसको संवेदनाका भावहरु अलगअलग रुपमा प्रकट गर्दछ। यदुमनि शर्माले गीतहरूमा आफ्नो जोडदार स्वर पक्षलाई राखेका छन्।"
+            meaning: "In This Drab Life: Born from quiet solitude, the song transforms longing and memory into light—invoking imagination and music as moonlight illuminating dark nights. — जीवन जब निरस महसुस हुन्छ, त्यतिबेला प्रेम, कल्पना र स्मृतिहरूले त्यसलाई अर्थपूर्ण बनाउँछन्।"
         },
         {
-            title: "जहाँ रहेपनि गीतमा",
+            title: "Jaha Rahepani Geetma (जहाँ रहेपनि गीतमा)",
             lyrics: "जहाँ रहेपनि गीतमा मेरो तिम्रै हुने छ,\nधोका नै सही म माथि तिम्रो यो गुण रहने छ -\nसाँझको यामको गहना बनी जुनकिरी बाले झैँ,\nएकान्त पाखामा मोहिनी फिजाई बतास चले झैँ-\nहिँड्दा तिमी पाउमा नुपुर रुन्झुन् रुन्झुन हुनेछ...",
-            meaning: "गीतमा प्रेमको गहिरो समर्पण र स्थायित्वको अनुभूति हुन्छ। त्यहाँ स्वरले यसको चरम शिखरमा पुर्याउँछ। यो चरम प्राप्ति केवल कलाकारको हृदयको स्वरबाट मात्र सम्भव छ। दूरी, समय वा परिस्थितिले प्रेमलाई कमजोर पार्न सक्दैन भन्ने भाव यसमा स्पष्ट छ। “धोका नै सही” भन्ने स्वीकारोक्ति भित्र पनि प्रेमको निस्वार्थता र त्याग झल्किन्छ। यो गीतले सम्बन्धको आध्यात्मिक गहिराइलाई उजागर गर्दै, साँचो प्रेम शरीरभन्दा पर, स्मृति र आत्मामा बाँचिरहने कुरा व्यक्त गर्छ। अत्यन्त कोमल, मार्मिक र आत्मीय अनुभूति दिने यो गीत प्रेमको अमर स्वरूपको प्रतीक हो।"
+            meaning: "Wherever You Are, In My Song: A timeless ballad of selfless devotion—showing how genuine love endures beyond distance or disappointment, echoing like fireflies at dusk and anklets along quiet hillsides. — दूरी, समय वा परिस्थितिले साँचो प्रेमलाई कमजोर पार्न सक्दैन भन्ने भाव यसमा स्पष्ट छ।"
         }
     ];
 
     return (
         <div className="shradhanjali-memorial">
-            <SEO title="श्रद्धाञ्जली: कलाकार यदुमनि शर्मा | Sahitya Sanskriti" />
+            <SEO
+                title="Tribute to Yadumani Sharma — Folk Singer & AIR Guwahati Artist | Sahitya Sanskriti"
+                description="Heartfelt memorial tribute by Dr. Tilak Sarmah celebrating the musical legacy, All India Radio Guwahati days, and personal memories of Assamese-Nepali folk singer Yadumani Sharma."
+                article={true}
+            />
             <BackButton />
             <style>{`
                 .shradhanjali-memorial { 
@@ -201,8 +205,14 @@ const ShradhanjaliYadumani = () => {
                 <section className="reveal premium-card" ref={el => sectionRefs.current[1] = el}>
                     <div className="portrait-wrap">
                         <img src="/shradhanjali_tribute_portrait_1775849567109.png" alt="Yadumani Sharma" className="portrait-img" />
-                        <h1 className="fluid-heading">कलाकार यदुमनि शर्मा</h1>
-                        <p style={{ fontSize: '18px', color: '#a0a090', letterSpacing: '4px', textTransform: 'uppercase' }}>एक सम्झना</p>
+                        <h1 className="fluid-heading">Artist Yadumani Sharma <span style={{ display: 'block', fontSize: '0.65em', opacity: 0.85, marginTop: '6px' }}>कलाकार यदुमनि शर्मा</span></h1>
+                        <p style={{ fontSize: '18px', color: '#a0a090', letterSpacing: '4px', textTransform: 'uppercase' }}>A Musical Legacy Remembered</p>
+                    </div>
+
+                    <div className="fluid-text" style={{ marginBottom: '36px', paddingBottom: '28px', borderBottom: '1px solid rgba(212,175,55,0.2)' }}>
+                        <p><strong>Yadumani Sharma</strong> holds a cherished place among the cultural pioneers of Assam's Gorkha community. Drawn from early childhood to music and literature, he completed his Pre-University examination in 1975 and dedicated his creative energy to nurturing Nepali folk culture, stage programs, and community consciousness across the Gohpur region during the turbulent years of the Assam Agitation.</p>
+                        <p>Recognizing that festivals, spiritual faith, and song flow together like a single river, he trained village youth in dance and musical theater—remembered fondly by performers like Sewa Devi who danced under his mentorship. Beyond Nepali melodies, he sang fluently in Assamese, Hindi, and Bengali, earning early acclaim performing timeless compositions by Samar Hazarika, Dr. Bhupen Hazarika, and Hiren Bhattacharya.</p>
+                        <p>In 1979, Yadumani Sharma gained recognition as an approved radio artist at <strong>All India Radio (AIR) Guwahati</strong>, during the golden era of the Nepali Purbanchal broadcast coordinated by Ganga Sharma. In an age before television or digital streaming, families across Northeast India gathered around radio sets every afternoon at 3:15 PM waiting for that signature flute prelude and his expressive voice.</p>
                     </div>
 
                     <div className="fluid-text">
@@ -260,11 +270,15 @@ const ShradhanjaliYadumani = () => {
                         <h2 className="fluid-heading">एक आत्मीय साइनो</h2>
                     </div>
 
-                    {/* Extracted Highlight Quote Box */}
                     <div className="highlight-quote-box">
-                        "कवि कलाकारहरूको भाव विचार केवल व्यक्तिको आवाज होइन हरेक व्यक्तिमा रहने सक्ने भावनाहरुको बाह्य प्रकाश हो। समाज प्रकृति सामाजिक व्यवस्था माया प्रेम सद्भाव पीडा व्यथा यौवन सबै विचारहरु कवि कलाकारहरुले पवित्र हृदयले व्यक्त गरेका हुन्छन्। यदुमनि शर्मा पनि त्यस्तै एकजना प्रेरणादायी कलाकार हुन्।"
+                        "A poet or artist's expression is never merely a private voice—it gives outward light to the shared joys, struggles, tenderness, and longings resting inside every human heart. Yadumani Sharma was one such inspiring artist."
                     </div>
-                    
+
+                    <div className="fluid-text" style={{ marginBottom: '36px', paddingBottom: '28px', borderBottom: '1px solid rgba(212,175,55,0.2)' }}>
+                        <p>Beyond public stages, Yadumani Sharma shared an intimate family bond with <strong>Dr. Tilak Sarmah</strong> as his maternal uncle-in-law (<em>Mama Sasura</em>) through marriage into the Timsina family of Gohpur. Whenever Dr. Sarmah visited during Dashain or family gatherings—first from Gogamukh and later in Gohpur—his eyes immediately turned toward the harmonium, tabla, and guitar arranged lovingly in the parlor.</p>
+                        <p>As soon as Dr. Sarmah opened the harmonium to hum a tune, Yadumani Sharma would join him, recounting musical memories and singing with luminous clarity, refined diction, and effortless rhythmic grace—even when frail health made singing difficult in his later years. His home remained a living sanctuary of song and cultural dialogue until his passing on <strong>April 2, 2025</strong>, leaving behind an inspiring legacy for future generations of artists.</p>
+                    </div>
+
                     <div className="fluid-text">
                         <p>अब हाम्रो साइनो सम्पर्कको कुरो गर्नु हो भने हाम्रो सम्बन्ध गहपूर निवासी तिम्सिना परिवारकै भान्जी उमाकान्त तिम्सिनाकी छोरीसँग हाम्रो दाम्पत्य जीवन सुरु हुँदा यदुमनि शर्मा हाम्रा मामा ससुराको सम्बन्धमा गाँसिनुभएको छ। पहिला उहाँको गोगामुखमा बसोबास थियो। भेटघाट कम्ती थियो। जब गहपुरमा बस्न थाल्नुभयो तब वर्षमा दुई एकपल्ट भेट्ने मौका हुनथाल्यो। म उनीप्रति आग्रही पनि थिएँ। किनकि उनी एकजना विशिष्ट कलाकार हुनुहुन्छ कलाकारप्रति मेरो त्यसै झुकाउ पनि छ। गीत सुन्ने गुनगुनाउने बानी पनि छ।</p>
                         

@@ -19,7 +19,8 @@ export default function TrollPage() {
       fontFamily: 'var(--font-heading)'
     }}>
       <Helmet>
-        <title>Access Denied 👎</title>
+        <title>Access Denied</title>
+        <meta name="robots" content="noindex, nofollow" />
       </Helmet>
 
       <div style={{

@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { Search, ArrowLeft, BookOpen, Quote, FileText } from 'lucide-react';
 import { poems } from '../data/poems';
 import { articles } from '../data/articles';
@@ -75,6 +76,9 @@ const ExploreKeyword = () => {
             fontFamily: 'var(--font-body)',
             backgroundColor: 'var(--bg-paper)'
         }}>
+            <Helmet>
+                <meta name="robots" content="noindex, follow" />
+            </Helmet>
             <div style={{ maxWidth: '800px', margin: '0 auto', padding: '40px 16px', position: 'relative', zIndex: 10 }}>
                 {/* Header Navigation */}
                 <div style={{ marginBottom: '32px', display: 'flex', alignItems: 'center', gap: '16px' }}>

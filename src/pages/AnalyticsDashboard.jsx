@@ -19,7 +19,7 @@ const AnalyticsDashboard = () => {
 
     return (
         <div className="content-paper" style={{ padding: '40px', maxWidth: '1000px', margin: '40px auto' }}>
-            <SEO title="Analytics Dashboard | Private" description="Private statistics" />
+            <SEO title="Analytics Dashboard | Private" description="Private statistics" noindex={true} />
 
             <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '40px' }}>
                 <div>

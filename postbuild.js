@@ -16,41 +16,66 @@ const DOMAIN = 'https://sahityasanskriti.online';
 // Clean, verified SEO configuration for core pillar routes
 const SEO_CONFIG = {
     '/': {
-        title: 'साहित्य संस्कृति हब | Sahitya Sanskriti Hub — नेपाली साहित्य र संस्कृति',
-        description: 'नेपाली साहित्य, कविता, कथा, अनुसन्धान र सांस्कृतिक धरोहरको आधिकारिक मञ्च। डा. तिलक शर्माका उत्कृष्ट साहित्यिक रचनाहरू।',
-        keywords: 'नेपाली साहित्य, नेपाली कविता, डा. तिलक शर्मा, Sahitya Sanskriti Hub, Nepali Literature, Nepali Poems'
+        title: 'Sahitya Sanskriti Hub | Literature, Culture & Research by Dr. Tilak Sarmah',
+        description: 'Official bilingual literary and cultural portal by Dr. Tilak Sarmah featuring English-Nepali essays, poetry with translations and commentary, short stories, memorial tributes, and academic research on Himalayan and Assamese heritage.',
+        keywords: 'Sahitya Sanskriti Hub, Dr. Tilak Sarmah, Nepali Literature, Assamese Culture, Poetry Translations, Research',
+        bodyHtml: `
+            <main style="max-width:900px;margin:40px auto;padding:24px;font-family:sans-serif;line-height:1.75;">
+                <h1>Welcome to Sahitya Sanskriti Hub</h1>
+                <p>A curated bilingual sanctuary for poetry, cultural essays, short stories, memorial biographies, and academic research rooted in Himalayan and Assamese heritage, authored and curated by <strong>Dr. Tilak Sarmah</strong>.</p>
+                <h2>Featured Articles &amp; Essays</h2>
+                <ul>
+                    ${articles.map(a => `<li><a href="${a.link || `/article/${a.id}`}">${a.title}</a> — ${a.englishSummary || a.excerpt || ''}</li>`).join('')}
+                </ul>
+                <h2>Poetry Collection with English Translations &amp; Commentary</h2>
+                <ul>
+                    ${poems.map(p => `<li><a href="/poem/${p.id}">${p.title}</a> — ${p.englishSummary || ''}</li>`).join('')}
+                </ul>
+                <h2>Short Stories &amp; Literary Reflections</h2>
+                <ul>
+                    ${stories.map(s => `<li><a href="/story/${s.id}">${s.title}</a> — ${s.englishSummary || ''}</li>`).join('')}
+                </ul>
+                <h2>Research, Memorial Tributes &amp; Guides</h2>
+                <ul>
+                    <li><a href="/research/nepali-contribution-assam">Contribution of Nepali Community to the Assamese Society and Culture</a></li>
+                    <li><a href="/shradhanjali">Shradhanjali Memorial Tributes (Zubeen Garg, Padma Shri Geeta Upadhyay, Yadumani Sharma, Dev Sharma Chapagai)</a></li>
+                    <li><a href="/zubeen-garg">Zubeen Garg Biography &amp; Cultural Legacy</a></li>
+                    <li><a href="/nepali-sahitya">History &amp; Evolution of Nepali Literature</a></li>
+                    <li><a href="/about">About Sahitya Sanskriti Hub</a> | <a href="/privacy">Privacy Policy</a> | <a href="/contact">Contact Us</a></li>
+                </ul>
+            </main>`
     },
     '/nepali-sahitya': {
-        title: 'नेपाली साहित्यको इतिहास र विकास | Sahitya Sanskriti Hub',
-        description: 'नेपाली साहित्यको ऐतिहासिक विकासक्रम, प्रमुख कालखण्ड, साहित्यिक आन्दोलन र आधुनिक प्रवृत्तिहरूको विस्तृत विवेचना।',
-        keywords: 'नेपाली साहित्य, नेपाली साहित्यको इतिहास, भानुभक्त, आधुनिक नेपाली साहित्य',
+        title: 'History & Evolution of Nepali Literature | Sahitya Sanskriti Hub',
+        description: 'Comprehensive guide to the historical eras, classical and modern trends, major genres, and diaspora contributions of Nepali literature.',
+        keywords: 'Nepali Literature, History of Nepali Sahitya, Bhanubhakta, Laxmi Prasad Devkota, Modern Nepali Literature',
         schema: {
             "@context": "https://schema.org",
             "@type": "Article",
-            "headline": "नेपाली साहित्यको इतिहास र विकास",
-            "description": "नेपाली साहित्यको ऐतिहासिक विकासक्रम र आधुनिक प्रवृत्तिहरूको विवेचना।",
+            "headline": "History & Evolution of Nepali Literature",
+            "description": "Comprehensive guide to the historical eras and modern trends of Nepali literature.",
             "author": { "@type": "Person", "name": "Dr. Tilak Sarmah" }
         }
     },
     '/nepali-kavita': {
-        title: 'नेपाली कविता सङ्ग्रह | उत्कृष्ट नेपाली कविताहरू | Nepali Poetry',
-        description: 'नेपाली आधुनिक र परम्परागत कविताहरूको समृद्ध सङ्ग्रह। प्रकृति, देशप्रेम, दर्शन र मानवीय संवेदनाका गहिरा अभिव्यक्तिहरू।',
-        keywords: 'नेपाली कविता, नेपाली साहित्य, कविता सङ्ग्रह, Nepali Poetry, Kavita'
+        title: 'Nepali Poetry Collection & Guide | Classical & Modern Verse | Sahitya Sanskriti Hub',
+        description: 'Explore Nepali metrical poetry, prose poetry, experimental movements, Ghazals, and original bilingual poems with literary analysis.',
+        keywords: 'Nepali Poetry, Nepali Kavita, Metrical Poetry, Free Verse, Dr. Tilak Sarmah Poems'
     },
     '/nepali-kavita-arth': {
-        title: 'नेपाली कविता भावार्थ र विश्लेषण | Poetry Meaning & Analysis',
-        description: 'नेपाली कविताहरूको गम्भीर भावार्थ, प्रतीक, अलङ्कार र सन्देशको प्राज्ञिक व्याख्या।',
-        keywords: 'कविता भावार्थ, नेपाली कविता व्याख्या, कविता विश्लेषण'
+        title: 'How to Analyze Nepali Poetry | Sabda Shakti, Rasa & Alankar Guide',
+        description: 'Academic guide to interpreting Nepali poetry using Sabda Shakti, Rasa, Alankar, and Saprasanga Vyakhya.',
+        keywords: 'Poetry Analysis, Poem Meaning, Sabda Shakti, Rasa and Alankar, Literary Criticism'
     },
     '/culture': {
-        title: 'नेपाली तथा गोर्खा संस्कृति र परम्परा | Himalayan Culture',
-        description: 'असम तथा पूर्वोत्तर भारतका नेपाली समाजको मौलिक संस्कृति, चाडपर्व, रीतिथिति र लोकपरम्पराको संरक्षण।',
-        keywords: 'नेपाली संस्कृति, असम नेपाली समाज, लोक संस्कृति, परम्परा'
+        title: 'Nepali & Himalayan Culture, Festivals & Folk Heritage | Sahitya Sanskriti Hub',
+        description: 'Exploring festivals, folk instruments, attire, and living cultural traditions across the Himalayas and Northeast India.',
+        keywords: 'Nepali Culture, Himalayan Heritage, Folk Music, Assam Gorkha Culture, Festivals'
     },
     '/author/dr-tilak-sarmah': {
-        title: 'डा. तिलक शर्मा | व्यक्तित्व एवं कृतित्व | Dr. Tilak Sarmah',
-        description: 'वरिष्ठ साहित्यकार, प्राज्ञ तथा अनुसन्धाता डा. तिलक शर्माको जीवनी, साहित्यिक योगदान र प्रकाशित कृतिहरू।',
-        keywords: 'डा. तिलक शर्मा, Dr Tilak Sarmah, Tilak Sarmah works, Nepali Literature Author',
+        title: 'Dr. Tilak Sarmah | Scholar, Poet & Cultural Historian | Sahitya Sanskriti Hub',
+        description: 'Official literary portfolio of scholar, poet, and educator Dr. Tilak Sarmah—featuring his essays, poetry, translations, and academic research.',
+        keywords: 'Dr. Tilak Sarmah, Nepali Literature Author, Assamese Culture Scholar, Jamugurihat',
         schema: {
             "@context": "https://schema.org",
             "@type": "Person",
@@ -60,49 +85,65 @@ const SEO_CONFIG = {
         }
     },
     '/shradhanjali': {
-        title: 'श्रद्धाञ्जली मञ्च | हाम्रो गौरवमय स्मृति | Memorial Tributes',
-        description: 'साहित्य, संगीत, शिक्षा र समाजसेवामा विशिष्ट योगदान पुर्‍याउनुहुने महान् व्यक्तित्वहरूको स्मृतिमा समर्पित श्रद्धाञ्जली।',
-        keywords: 'श्रद्धाञ्जली, Memorial Tributes, जुबिन गर्ग, गीता उपाध्याय, यदुमनि शर्मा, देव शर्मा चापागाईं'
+        title: 'Shradhanjali: Memorial Tributes & Biographies | Sahitya Sanskriti Hub',
+        description: 'Bilingual memorial tributes honoring luminaries in Indian music, literature, education, and social service.',
+        keywords: 'Shradhanjali, Memorial Tributes, Zubeen Garg, Geeta Upadhyay, Yadumani Sharma, Dev Sharma Chapagai'
     },
     '/shradhanjali/zubeen-garg': {
-        title: 'वर्षदिन तिमी बि: जुबिन गर्गलाई श्रद्धाञ्जली | Zubeen Garg Tribute',
-        description: 'भारतीय संगीत जगतका अमर तारा जुबिन गर्गको पहिलो पुण्यतिथिमा भावपूर्ण श्रद्धाञ्जली आलेख।',
-        keywords: 'जुबिन गर्ग, Zubeen Garg, श्रद्धाञ्जली, वर्षदिन तिमी बि, Assamese Singer, Ya Ali',
+        title: 'One Year Without You — Zubeen Garg Tribute (1972–2025) | Sahitya Sanskriti',
+        description: 'First anniversary tribute by Dr. Tilak Sarmah celebrating Zubeen Garg’s 38,000+ songs across 40+ languages, awards, and humanitarian legacy.',
+        keywords: 'Zubeen Garg, Zubeen Garg Tribute, Barshadin Timi Bi, Assamese Music, Ya Ali',
         image: '/zubeen_varshadin.jpg'
     },
     '/shradhanjali/geeta-upadhyay': {
-        title: 'हामी सबैकी दिदी: गीता उपाध्यायको स्मृतिमा | Geeta Upadhyay Tribute',
-        description: 'शिक्षा, साहित्य र संस्कृतिकी सेतु स्वर्गीय गीता उपाध्यायको पुण्य स्मृतिमा विशेष श्रद्धाञ्जली।',
+        title: 'Padma Shri Geeta Upadhyay — Bridge Between Assamese & Nepali Literature',
+        description: 'Memorial biography honoring Sahitya Akademi and Padma Shri awardee Geeta Upadhyay (1939–2026), educator and translator of Anne Frank’s Diary.',
         image: '/aaa.jpeg'
     },
     '/shradhanjali/yadumani-sharma': {
-        title: 'कलाकार यदुमनि शर्मालाई श्रद्धाञ्जली | Yadumani Sharma Tribute',
-        description: 'विशिष्ट सङ्गीत साधक तथा लोककलाकार यदुमनि शर्माको स्मृतिमा भावपूर्ण श्रद्धाञ्जली।'
+        title: 'Tribute to Yadumani Sharma — Folk Singer & AIR Artist | Sahitya Sanskriti',
+        description: 'Memorial tribute celebrating the folk music, All India Radio Guwahati legacy, and personal memories of Yadumani Sharma.'
     },
     '/shradhanjali/dev-sharma-chapagai': {
-        title: 'कृति शिक्षक देव शर्मा चापागाईंलाई श्रद्धाञ्जली | Dev Sharma Tribute',
-        description: 'आदर्श शिक्षक तथा समाज सेवी देव शर्मा चापागाईंको पुण्य स्मृतिमा श्रद्धाञ्जली।'
+        title: 'Tribute to Dev Sharma Chapagai — Ideal Educator & Social Servant',
+        description: 'Memorial tribute honoring Kriti Shikshak Dev Sharma Chapagai (1941–2022) and his forty years of teaching service.'
     },
     '/about': {
-        title: 'हाम्रो बारेमा | About Sahitya Sanskriti Hub',
-        description: 'साहित्य संस्कृति हबको उद्देश्य, सम्पादकीय दृष्टिकोण र नेपाली भाषा-संस्कृतिको जगेर्ना गर्ने हाम्रो सङ्कल्प।'
+        title: 'About Sahitya Sanskriti Hub | Mission, Editorial Vision & Literary Archive',
+        description: 'Learn about Sahitya Sanskriti Hub, our bilingual mission to preserve Himalayan and Assamese literature, and our editorial team.'
     },
     '/privacy': {
-        title: 'गोपनीयता नीति | Privacy Policy | Sahitya Sanskriti Hub',
-        description: 'प्रयोगकर्ताको गोपनीयता, कुकीज नीति, र गुगल एडसेन्स सम्बन्धी हाम्रा नीतिगत विवरणहरू।'
+        title: 'Privacy Policy | Sahitya Sanskriti Hub',
+        description: 'Privacy policy, cookie disclosures, Google AdSense advertising disclosures, and reader data protections.'
     },
     '/terms': {
-        title: 'नियम तथा सर्तहरू | Terms of Service | Sahitya Sanskriti Hub',
-        description: 'साहित्य संस्कृति हबको सामग्री उपयोग र प्रयोगकर्ता नियमहरू।'
+        title: 'Terms of Service | Sahitya Sanskriti Hub',
+        description: 'Terms of use, intellectual property rights, and editorial guidelines for Sahitya Sanskriti Hub.'
     },
     '/contact': {
-        title: 'सम्पर्क | Contact Us | Sahitya Sanskriti Hub',
-        description: 'सम्पादकीय समूहसँग सम्पर्क, प्रतिक्रिया र साहित्यिक रचना पठाउने माध्यम।'
+        title: 'Contact Us | Sahitya Sanskriti Hub',
+        description: 'Get in touch with the editorial team at Sahitya Sanskriti Hub for submissions, feedback, or inquiries.'
     },
     '/zubeen-garg': {
-        title: 'जुबिन गर्ग: जीवन र सांगीतिक यात्रा | Zubeen Garg Biography',
-        description: 'असमका महान् गायक तथा संगीतकार जुबिन गर्गको सांगीतिक यात्रा, जीवनका आरोह-अवरोह र अमर धरोहर।',
+        title: 'Zubeen Garg: Biography, Musical Journey & Cultural Legacy | Sahitya Sanskriti',
+        description: 'Bilingual biography tracing Zubeen Garg’s early life in Meghalaya and Assam, education, literary roots, and unforgettable musical legacy.',
         image: '/images/zubeen_epic.png'
+    },
+    '/research/nepali-contribution-assam': {
+        title: 'Contribution of Nepali Community to the Assamese Society and Culture | Research',
+        description: 'Peer-reviewed research paper by Tilak Sarmah and Khagen Sarma exploring the history, literature, freedom struggle, and cultural contributions of the Nepali community in Assam.'
+    },
+    '/study/art-of-writing': {
+        title: 'The Art of Literary Writing | Study Material | Sahitya Sanskriti Hub',
+        description: 'Comprehensive study guide on literary craft, poetic expression, essay structure, and critical writing.'
+    },
+    '/en/nepali-literature': {
+        title: 'Nepali Literature & Poetry: An Overview | Dr. Tilak Sarmah',
+        description: 'Explore the history of Nepali literature, poetry analysis, and Himalayan cultural heritage in English.'
+    },
+    '/hi/nepali-sahitya': {
+        title: 'नेपाली साहित्य और कविता | Dr. Tilak Sarmah',
+        description: 'नेपाली साहित्य और संस्कृति का विस्तृत परिचय। आधुनिक नेपाली कविता का अर्थ और डॉ. तिलक सरमाह की रचनाओं का विश्लेषण।'
     }
 };
 
@@ -162,6 +203,18 @@ async function injectSEO() {
         const canonicalTag = `<link rel="canonical" href="${DOMAIN}${route}" />`;
         html = html.replace('</head>', `${canonicalTag}\n</head>`);
 
+        // 5. Inject pre-rendered semantic fallback inside #root for crawlers (React replaces #root on mount)
+        const fallbackBody = config.bodyHtml || `
+            <main style="max-width:800px;margin:40px auto;padding:24px;font-family:sans-serif;line-height:1.7;">
+                <h1>${config.title || 'Sahitya Sanskriti Hub'}</h1>
+                <p>${cleanDesc}</p>
+                <p>Published by <strong>Sahitya Sanskriti Hub</strong> — an English-primary bilingual literary, cultural, and academic research archive curated by <strong>Dr. Tilak Sarmah</strong> (Tyagbir Hem Baruah College, Jamugurihat, Assam). Explore full essays, translated poetry with literary commentary, short stories, memorial biographies, and peer-reviewed studies bridging Himalayan and Assamese traditions.</p>
+                <nav aria-label="Quick links">
+                    <a href="/">Home</a> | <a href="/articles">Articles</a> | <a href="/poems">Poems</a> | <a href="/stories">Stories</a> | <a href="/research/nepali-contribution-assam">Research Paper</a> | <a href="/shradhanjali">Shradhanjali Tributes</a> | <a href="/about">About</a> | <a href="/privacy">Privacy Policy</a> | <a href="/contact">Contact</a>
+                </nav>
+            </main>`;
+        html = html.replace('<div id="root"></div>', `<div id="root">${fallbackBody}</div>`);
+
         fs.writeFileSync(path.join(routeDir, 'index.html'), html, 'utf-8');
     };
 
@@ -172,12 +225,14 @@ async function injectSEO() {
         writeFile(route, config);
     }
 
-    // 2. Articles
+    // 2. Articles (pre-render primary English edition matching ArticleDetail default view)
     articles.forEach(article => {
+        const desc = article.englishSummary || article.excerpt || cleanExcerpt(article.content);
         writeFile(`/article/${article.id}`, {
             title: `${article.title} | Sahitya Sanskriti`,
-            description: article.excerpt || cleanExcerpt(article.content),
+            description: desc,
             image: article.image,
+            bodyHtml: `<main style="max-width:800px;margin:40px auto;padding:24px;line-height:1.7;"><h1>${article.title}</h1><p><strong>Author:</strong> ${article.author || 'Dr. Tilak Sarmah'} | ${article.date || ''}</p>${article.englishContent || (article.englishSummary ? `<p>${article.englishSummary}</p>` : '')}</main>`,
             schema: {
                 "@context": "https://schema.org",
                 "@type": "Article",
@@ -190,9 +245,11 @@ async function injectSEO() {
 
     // 3. Poems
     poems.forEach(poem => {
+        const desc = poem.englishSummary || poem.excerpt || cleanExcerpt(poem.content);
         writeFile(`/poem/${poem.id}`, {
-            title: `${poem.title} | कविता | Sahitya Sanskriti`,
-            description: poem.excerpt || cleanExcerpt(poem.content),
+            title: `${poem.title} | Nepali Poetry with English Translation | Sahitya Sanskriti`,
+            description: desc,
+            bodyHtml: `<main style="max-width:800px;margin:40px auto;padding:24px;line-height:1.7;"><h1>${poem.title}</h1><p><strong>Author:</strong> ${poem.author || 'Dr. Tilak Sarmah'}</p>${poem.englishSummary ? `<p>${poem.englishSummary}</p>` : ''}${poem.englishTranslation ? `<section><h2>English Verse Translation</h2>${poem.englishTranslation}</section>` : ''}${poem.englishCommentary ? `<section><h2>Literary Analysis &amp; Commentary</h2>${poem.englishCommentary}</section>` : ''}<section><h2>Original Nepali Poem</h2>${poem.excerpt || ''}</section></main>`,
             schema: {
                 "@context": "https://schema.org",
                 "@type": "CreativeWork",
@@ -202,11 +259,13 @@ async function injectSEO() {
         });
     });
 
-    // 4. Stories
+    // 4. Stories (pre-render primary English edition matching StoryDetail default view)
     stories.forEach(story => {
+        const desc = story.englishSummary || story.excerpt || cleanExcerpt(story.content);
         writeFile(`/story/${story.id}`, {
-            title: `${story.title} | कथा | Sahitya Sanskriti`,
-            description: story.excerpt || cleanExcerpt(story.content),
+            title: `${story.title} | Story & English Translation | Sahitya Sanskriti`,
+            description: desc,
+            bodyHtml: `<main style="max-width:800px;margin:40px auto;padding:24px;line-height:1.7;"><h1>${story.title}</h1><p><strong>Author:</strong> ${story.author || 'Dr. Tilak Sarmah'}</p>${story.englishContent || (story.englishSummary ? `<p>${story.englishSummary}</p>` : '')}</main>`,
             schema: {
                 "@context": "https://schema.org",
                 "@type": "CreativeWork",
@@ -228,11 +287,13 @@ async function injectSEO() {
 ${uniqueUrls.map(url => `  <url>\n    <loc>${DOMAIN}${url}</loc>\n    <changefreq>${url === '/' ? 'daily' : 'weekly'}</changefreq>\n    <priority>${url === '/' ? '1.0' : (url.startsWith('/shradhanjali') || url.startsWith('/article') ? '0.9' : '0.8')}</priority>\n  </url>`).join('\n')}
 </urlset>`;
 
+    const robotsTxt = `User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /analytics\nDisallow: /troll\nDisallow: /profile\nDisallow: /explore/\n\nSitemap: ${DOMAIN}/sitemap.xml\n`;
     fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapContent, 'utf-8');
-    fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${DOMAIN}/sitemap.xml\n`, 'utf-8');
+    fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), robotsTxt, 'utf-8');
 
     // Also update public copies
     fs.writeFileSync(path.join(__dirname, 'public', 'sitemap.xml'), sitemapContent, 'utf-8');
+    fs.writeFileSync(path.join(__dirname, 'public', 'robots.txt'), robotsTxt, 'utf-8');
 
     console.log("Clean sitemap.xml and robots.txt ready.");
 }

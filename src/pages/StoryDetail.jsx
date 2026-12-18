@@ -1,7 +1,7 @@
 import { ArrowLeft, PlayCircle, Heart, Bookmark, Share2, Type } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { stories } from '../data/stories';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import LikeButton from '../components/LikeButton';
 import CommentSection from '../components/CommentSection';
 import SocialShare from '../components/SocialShare';
@@ -15,6 +15,7 @@ import EnglishSummaryCard from '../components/EnglishSummaryCard';
 const StoryDetail = () => {
     const { id } = useParams();
     const shareCardRef = useRef(null);
+    const [readingMode, setReadingMode] = useState('english');
     const story = stories.find(s => s.id === parseInt(id));
 
     useEffect(() => {
@@ -119,16 +120,98 @@ const StoryDetail = () => {
                     <span style={{ fontSize: '12px', color: 'var(--text-muted)' }}>{story.readTime}</span>
                 </div>
 
-                <EnglishSummaryCard text={story.englishSummary} />
+                {story.englishContent ? (
+                    <>
+                        {/* Language Edition Switcher */}
+                        <div style={{
+                            display: 'flex',
+                            flexWrap: 'wrap',
+                            gap: '8px',
+                            marginBottom: '24px',
+                            padding: '6px',
+                            backgroundColor: 'rgba(139, 0, 0, 0.04)',
+                            borderRadius: '12px',
+                            border: '1px solid rgba(139, 0, 0, 0.1)',
+                            width: 'fit-content'
+                        }}>
+                            {[
+                                { id: 'english', label: 'English Edition' },
+                                { id: 'nepali', label: 'मूल नेपाली कथा (Nepali)' },
+                                { id: 'both', label: 'Bilingual (Both)' }
+                            ].map(tab => (
+                                <button
+                                    key={tab.id}
+                                    type="button"
+                                    onClick={() => setReadingMode(tab.id)}
+                                    style={{
+                                        padding: '8px 16px',
+                                        borderRadius: '8px',
+                                        border: 'none',
+                                        cursor: 'pointer',
+                                        fontSize: '13px',
+                                        fontWeight: 600,
+                                        backgroundColor: readingMode === tab.id ? 'var(--primary-maroon)' : 'transparent',
+                                        color: readingMode === tab.id ? '#fff' : 'var(--text-charcoal)',
+                                        transition: 'all 0.2s ease'
+                                    }}
+                                >
+                                    {tab.label}
+                                </button>
+                            ))}
+                        </div>
 
-                {/* Content */}
-                <article style={{
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '18px',
-                    lineHeight: '1.8',
-                    color: 'var(--text-charcoal)',
-                    whiteSpace: 'pre-wrap'
-                }} dangerouslySetInnerHTML={{ __html: story.content }} />
+                        {(readingMode === 'english' || readingMode === 'both') && (
+                            <section aria-label="English Translation and Commentary" style={{ marginBottom: '36px' }}>
+                                <article style={{
+                                    fontFamily: 'var(--font-body)',
+                                    fontSize: '18px',
+                                    lineHeight: '1.85',
+                                    color: 'var(--text-charcoal)'
+                                }} dangerouslySetInnerHTML={{ __html: story.englishContent }} />
+                            </section>
+                        )}
+
+                        {(readingMode === 'nepali' || readingMode === 'both') && (
+                            <section aria-label="Original Nepali Story" style={{
+                                marginTop: readingMode === 'both' ? '36px' : '0',
+                                padding: '28px',
+                                backgroundColor: 'rgba(180, 83, 9, 0.03)',
+                                border: '1px solid rgba(180, 83, 9, 0.16)',
+                                borderRadius: '16px'
+                            }}>
+                                <h2 style={{
+                                    fontFamily: 'var(--font-heading)',
+                                    fontSize: '22px',
+                                    color: 'var(--primary-maroon)',
+                                    marginTop: 0,
+                                    marginBottom: '20px',
+                                    paddingBottom: '12px',
+                                    borderBottom: '1px solid rgba(139, 0, 0, 0.12)'
+                                }}>
+                                    मूल नेपाली कथा • Original Nepali Story
+                                </h2>
+                                <article style={{
+                                    fontFamily: 'var(--font-heading)',
+                                    fontSize: '18px',
+                                    lineHeight: '1.8',
+                                    color: 'var(--text-charcoal)',
+                                    whiteSpace: 'pre-wrap'
+                                }} dangerouslySetInnerHTML={{ __html: story.content }} />
+                            </section>
+                        )}
+                    </>
+                ) : (
+                    <>
+                        <EnglishSummaryCard text={story.englishSummary} />
+                        <article style={{
+                            fontFamily: 'var(--font-heading)',
+                            fontSize: '18px',
+                            lineHeight: '1.8',
+                            color: 'var(--text-charcoal)',
+                            whiteSpace: 'pre-wrap'
+                        }} dangerouslySetInnerHTML={{ __html: story.content }} />
+                    </>
+                )}
 
                 <div style={{ height: '40px' }} />
 

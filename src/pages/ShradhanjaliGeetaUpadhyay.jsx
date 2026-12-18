@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
@@ -7,6 +7,7 @@ import CommentSection from '../components/CommentSection';
 
 const ShradhanjaliGeetaUpadhyay = () => {
     const contentRef = useRef(null);
+    const [readingMode, setReadingMode] = useState('english');
 
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -187,12 +188,16 @@ const ShradhanjaliGeetaUpadhyay = () => {
                 }
             `}</style>
             
-            <SEO title="हामी सबैकी दिदी: गीता उपाध्यायको स्मृतिमा" />
+            <SEO
+                title="Padma Shri Geeta Upadhyay — Bridge Between Assamese & Nepali Literature"
+                description="Memorial biography and tribute by Dr. Tilak Sarmah honoring Sahitya Akademi and Padma Shri awardee Geeta Upadhyay (1939–2026), pioneering educator and translator of Anne Frank's Diary."
+                article={true}
+            />
             <BackButton />
             
             <div className="memorial-header">
-                <h1 className="memorial-title">हामी सबैकी दिदी: गीता उपाध्यायको स्मृतिमा</h1>
-                <span className="memorial-subtitle">शिक्षा, साहित्य र संस्कृतिकी सेतु</span>
+                <h1 className="memorial-title">Geeta Upadhyay: A Bridge Between Cultures <span style={{ display: 'block', fontSize: '0.62em', opacity: 0.8, marginTop: '8px' }}>हामी सबैकी दिदी: गीता उपाध्यायको स्मृतिमा</span></h1>
+                <span className="memorial-subtitle">Educator, Author &amp; Cultural Bridge (1939–2026)</span>
                 
                 <div className="shloka-box">
                     <div className="shloka-text">
@@ -207,6 +212,69 @@ const ShradhanjaliGeetaUpadhyay = () => {
             </div>
 
             <main className="content-wrapper" ref={contentRef}>
+                {/* Language Edition Switcher */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '24px', padding: '6px', backgroundColor: 'rgba(140,120,83,0.08)', borderRadius: '12px', border: '1px solid rgba(140,120,83,0.2)', width: 'fit-content' }}>
+                    {[
+                        { id: 'english', label: 'English Edition' },
+                        { id: 'nepali', label: 'मूल नेपाली श्रद्धाञ्जली (Nepali)' },
+                        { id: 'both', label: 'Bilingual (Both)' }
+                    ].map(tab => (
+                        <button
+                            key={tab.id}
+                            type="button"
+                            onClick={() => setReadingMode(tab.id)}
+                            style={{
+                                padding: '8px 16px',
+                                borderRadius: '8px',
+                                border: 'none',
+                                cursor: 'pointer',
+                                fontSize: '13px',
+                                fontWeight: 600,
+                                backgroundColor: readingMode === tab.id ? '#8C7853' : 'transparent',
+                                color: readingMode === tab.id ? '#fff' : '#333',
+                                transition: 'all 0.2s ease'
+                            }}
+                        >
+                            {tab.label}
+                        </button>
+                    ))}
+                </div>
+
+                {/* Comprehensive English Memorial Biography */}
+                {(readingMode === 'english' || readingMode === 'both') && (
+                <section aria-label="English Memorial Biography" style={{ marginBottom: '48px', padding: '32px', background: '#FAF9F6', borderRadius: '16px', border: '1px solid rgba(140, 120, 83, 0.22)' }}>
+                    <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '10px' }}>
+                        English Memorial Biography • By Dr. Tilak Sarmah
+                    </div>
+                    <h2 className="sub-heading" style={{ marginTop: 0 }}>Honoring Padma Shri Geeta Upadhyay ("Didi")</h2>
+                    <p className="memorial-paragraph">
+                        Among the luminaries who enriched Indian Nepali literature from Assam, <strong>Geeta Upadhyay</strong>—affectionately called <em>"Didi"</em> across generations—holds a singular place. Born on February 14, 1939, in Gangmouthan (then Darrang, now Biswanath district, Assam), she was the granddaughter of freedom fighter and social reformer Chhabilal Upadhyaya and daughter of scholar-translator Tanknath Upadhyaya and Bhagirathi Devi.
+                    </p>
+                    <p className="memorial-paragraph">
+                        At a time when higher education for young women was rare, her family encouraged her scholarly ambitions. After completing matriculation at Behali High School (1955) and graduating from Handique Girls' College, Guwahati (1959), she earned her Master's degree in Political Science in 1964—becoming the <strong>first woman from Assam's Gorkha community to achieve a postgraduate degree</strong>. In 1965, she joined Sibsagar College, teaching Political Science for 34 years until retiring as Head of Department in 1999.
+                    </p>
+
+                    <h3 className="sub-heading">Literary Works &amp; Translations Between Assamese and Nepali</h3>
+                    <p className="memorial-paragraph">
+                        Geeta Upadhyay built a lifelong literary bridge connecting Assamese, Nepali, and world literature. Her acclaimed original Nepali works include the historical novel <em>Janmabhumi Mero Swadesh</em> (2013)—prescribed in Gauhati University's curriculum and translated into English by Sarita Sharma as <em>Swadesh – My Motherland</em>—alongside <em>Jivanlai Farkera Herda</em> (2018), <em>Kathanjali</em> (2005), <em>Mahapurush Shankardev</em> (2003), and <em>Aama Ma First Bhayen</em> (1997). In Assamese, she authored works including <em>Ma Moi First Holon</em> and <em>Subhashit Batah</em>.
+                    </p>
+                    <p className="memorial-paragraph">
+                        She translated iconic Assamese works such as Jyotiprasad Agarwala's <em>Karengar Ligiri</em> (<em>Darbarki Susare</em>) and Nirupama Borgohain's <em>Abhiyatri</em> (<em>Abhivyakti</em>) into Nepali, and brought classics like Bhanubhakta's <em>Ramayana</em> and Laxmiprasad Devkota's <em>Muna Madan</em> into Assamese. Most memorably, her Assamese and Nepali translations of <strong>The Diary of Anne Frank</strong>—discovered by Dr. Tilak Sarmah years ago in the library of Tyagbir Hem Baruah College—introduced regional readers to one of the twentieth century's most profound human testimonies.
+                    </p>
+
+                    <h3 className="sub-heading">National Honors &amp; Personal Remembrance</h3>
+                    <p className="memorial-paragraph">
+                        Her extraordinary service earned the <strong>Sahitya Akademi Translation Prize (2012)</strong>, the <strong>Sahitya Akademi Award (2016)</strong> for <em>Janmabhumi Mero Swadesh</em>, recognition on <strong>Femina's Fab List (2025)</strong>, the Government of India's <strong>Padma Shri (2025)</strong>, and Assam's <strong>Sati Sadhani Award (2026)</strong>. She also served on the Management Board of Tezpur University and led Nepali Sahitya Parishad (Assam), Bharatiya Gorkha Parisangh (Assam), and Asam Lekhika Samiti.
+                    </p>
+                    <p className="memorial-paragraph">
+                        Dr. Tilak Sarmah recalls visiting her Tezpur home in 2020 during the pandemic, speaking respectfully from a distance while hoping to bring college students to meet her once times grew safer. Sadly, on the evening of <strong>July 13, 2026</strong>—the very birth anniversary of Adikavi Bhanubhakta Acharya—news of her passing stunned Assam's literary world. Her life remains a beacon of scholarship, courage, and cultural harmony.
+                    </p>
+                </section>
+                )}
+
+                {(readingMode === 'nepali' || readingMode === 'both') && (
+                <div>
+                <h3 className="sub-heading" style={{ marginTop: 0 }}>मूल नेपाली श्रद्धाञ्जली • Original Nepali Memorial</h3>
                 <p className="memorial-paragraph">
                     भारतीय नेपाली साहित्यमा असमको योगदान अत्यन्त महत्त्वपूर्ण मानिन्छ। यस योगदानलाई समृद्ध बनाउने स्रष्टाहरूमध्ये गीता उपाध्यायको स्थान विशिष्ट छ। शिक्षाविद्, साहित्यकार र अनुवादकका रूपमा नेपाली तथा असमिया साहित्यलाई एकअर्कासँग जोड्ने सेतुको रूपमा गीता उपाध्यायलाई चिनिन्छ। अङ्ग्रेजी तथा भारतीय साहित्यद्वारा भाषा, संस्कृति र समाजबीच आपसी सद्भाव विस्तार गर्नु उहाँको साहित्यिक यात्राको प्रमुख विशेषता हो।
                 </p>
@@ -339,6 +407,8 @@ const ShradhanjaliGeetaUpadhyay = () => {
                     <p>दिदीको प्रेरणा हामी सबैलाई सधैँ मिलिरहोस् । दिदीको विदेह आत्माले परम शान्ति पाओस्। उहाँप्रति हार्दिक श्रद्धाञ्जली अर्पण गर्दछु।</p>
                     <div className="om-shanti">ॐ शान्तिः शान्तिः शान्तिः।</div>
                 </div>
+                </div>
+                )}
 
                 <div style={{ marginTop: '50px', display: 'flex', gap: '16px', justifyContent: 'center', marginBottom: '40px' }}>
                     <SocialShare elementRef={contentRef} title="हामी सबैकी दिदी: गीता उपाध्यायको स्मृतिमा" />

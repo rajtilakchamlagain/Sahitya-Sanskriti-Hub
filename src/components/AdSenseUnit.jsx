@@ -16,13 +16,14 @@ const AdSenseUnit = ({
 
     useEffect(() => {
         try {
-            if (window.adsbygoogle && !isPushed.current) {
-                // Ensure the ad element is mounted and has not been filled yet
-                if (adRef.current && adRef.current.innerHTML.trim() === "") {
-                    (window.adsbygoogle = window.adsbygoogle || []).push({});
-                    isPushed.current = true;
-                }
+            if (isPushed.current || !adRef.current) return;
+            // Skip if AdSense already processed or filled this slot
+            if (adRef.current.dataset.adsbygoogleStatus || adRef.current.innerHTML.trim() !== "") {
+                return;
             }
+            // Queue push even if async adsbygoogle.js is still downloading
+            (window.adsbygoogle = window.adsbygoogle || []).push({});
+            isPushed.current = true;
         } catch (e) {
             console.debug("AdSense load check:", e?.message);
         }

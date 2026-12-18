@@ -7,6 +7,19 @@ export const stories = [
         readTime: '6 min read',
         audioDuration: '03:15',
         englishSummary: "A thoughtful story titled 'Flowers Wilt Before Blooming in a Closed Room'. It addresses the intense academic pressure placed on children today and highlights the crucial role of play, freedom, and social interaction in a child's healthy psychological development.",
+        englishContent: `
+            <h2>Flowers Wilt Before Blooming in a Closed Room</h2>
+        <p>My friend Manju had recently been transferred to Tezpur. Both the town and its residents were unfamiliar to her, and her young son Avirat had just been admitted to Class Five at a local school. Coincidentally, a girl named Radha from the same neighborhood attended the very same class. Hoping to ease her son's loneliness in a new town, Manju walked with Avirat one afternoon to introduce themselves to Radha's family.</p>
+        <p>Surprised to see a stranger with a young boy at her doorstep, Radha's mother—Mrs. Kanta—invited them inside onto the sofa. As the clock neared half past three, Manju noticed the house was quiet and asked warmly if Radha was outside playing with neighborhood children.</p>
+        <p>"Play? At this hour?" Mrs. Kanta replied with pride. "No, Mrs. Manju, Radha is studying right now. I rarely let her go outside—in fact, I never allow her to play outdoors. It wastes precious time, there is dust everywhere, and mixing with neighborhood children will only distract her mind and spoil her focus. My daughter does nothing but study, and I know her exam results will be outstanding."</p>
+        <p>Manju felt a quiet ache realizing how heavy a burden rested on the shoulders of a fifth-grade child. At her gentle request, Mrs. Kanta reluctantly called Radha out for a minute. Radha appeared with disheveled hair and a weary, downcast face—clearly suffocating under relentless indoor confinement. Later, Avirat mentioned that at school too, Radha never looked cheerful and sat alone during lunch break.</p>
+        <h3>The Turning Point</h3>
+        <p>Weeks later, after mathematics and Hindi class tests, Radha scored two marks fewer than Avirat. Mrs. Kanta immediately telephoned Manju in frustration: "My Radha studies all day long, yet your son plays outside and still scored higher! How is that possible?"</p>
+        <p>Calmly, Manju explained what every parent needs to remember: "One or two marks never measure a child's true intelligence. Children need open air, laughter, and play. Outdoor games refresh the mind, build physical strength, teach teamwork, and renew their energy for studies. We must never rob children of their childhood in the name of constant memorization. Look at icons like Tenzing Norgay, Sunil Chhetri, and Uma Chhetri—or thinkers like Thomas Edison and Isaac Newton—who discovered wonders while exploring the world freely."</p>
+        <p>Manju's words pierced through Mrs. Kanta's rigid fears. A few days later, Avirat came home beaming: "Mom, Radha came out to play with us today—she was jumping and laughing so happily!" When the next month's exam results arrived, Mrs. Kanta visited Manju's home with a box of sweets and heartfelt gratitude. Both children were now playing regularly and excelling in class—proving an enduring truth: <em>just like flowers, children need sunlight and open air, for flowers wilt before blooming inside a closed room.</em></p>
+        <h3>Literary Reflection</h3>
+        <p>In this moving social story, Dr. Tilak Sarmah critiques hyper-competitive academic parenting with gentle empathy rather than harshness. Through the contrast between Manju's balanced nurturing and Mrs. Kanta's anxious rigidity, the narrative champions holistic childhood development—reminding readers that joy, curiosity, and social play are the very soil in which genuine learning flourishes.</p>
+        `,
         content: `
             <p>मेरी साथी मन्जुको तेजपुरमा सरुवा भएको थियो र त्यो ठाउँ अनि त्यहाँका मानिसहरू, उनका लागि नयाँ थिए, त्यहीँको विद्यालयमा उनको छोरो पाँचौं कक्षामा भर्खरै भर्ना भएको थियो, संयोगवश आँफु बसेकै क्षेत्रमा त्यहाँ एउटी केटी पाँचौं कक्षामा पढ्दी रहिछन्। छेउछाउमा अरु केटाकेटी त्यस स्कुलमा पढ्ने कोही पनि थिएनन् । छोरालाई एक्लोपन महसुस नहोस भनेर एक दिन चिनजानको उदेश्यले छोरालाई लिएर उनीहरू त्यो बालकको घरतिर लागे। नयाँ ठाउँ छोरालाई एक्लोपन र उदासीनता नजाओस् भनेर परिचय गर्न घरको करिब पुगे। घरको अघिल्तिर उभिएर यताउती हेर्न लागे अनि घरको घण्टी बजाएँ ।</p>
 
@@ -63,6 +76,19 @@ export const stories = [
         readTime: '8 min read',
         audioDuration: '05:45',
         englishSummary: "An emotional essay titled 'A Little Love for Anindita'. It tells the poignant story of a young woman battling severe illness and appeals to the reader's compassion, urging them to find joy in helping those who are suffering.",
+        englishContent: `
+            <h2>A Little Love for Anindita</h2>
+        <p><em>"Even if one cannot dedicate one's life to all humanity, bringing comfort to a single suffering soul is profoundly nourishing for one's own spirit." — Dag Hammarskjöld</em></p>
+        <p>This deeply compassionate essay—translated into Nepali by Dr. Tilak Sarmah from the Assamese classic by <strong>Homen Borgohain</strong>—opens with a heart-wrenching letter published in <em>Amar Asom</em> on July 17, 2010, titled <em>"Anindita Waiting for Golden Times."</em></p>
+        <h3>Anindita's Story of Endurance</h3>
+        <p>Born on June 17, 1982, Anindita grew up in a modest household with her parents, Joneshwar Kalita and his wife, and a younger brother five years her junior. Tragically, her brother suffered severe congenital jaundice and, even at twenty-three, remained completely unable to walk or speak, requiring round-the-clock care from their parents. Amid that struggle, twelve-year-old Anindita herself contracted jaundice. By college, doctors diagnosed an enlarged spleen and later liver cirrhosis—leading to years of internal bleeding, repeated hospitalizations, endoscopies, and lifelong dependence on costly medication, kept afloat through the kindness of compassionate physicians such as Dr. Sangit Dutta and Dr. Nilam Khaund.</p>
+        <p>Despite physical frailty so severe that even lifting a daily newspaper caused it to slip from her trembling hands, Anindita refused to surrender her spirit. Confined to bed on a strict salt-free diet, her closest companions became books, newspapers, health magazines, and quiet dreams of music, dance, and seeing the natural beauty of Guwahati one day. As she wrote with quiet courage: <em>"Perhaps my dreams cannot all come true in this brief life—yet dreaming and hoping cost no money."</em></p>
+        <h3>An Appeal Not for Pity, But for Shared Humanity</h3>
+        <p>The author clarifies that Anindita's proud parents never begged for charity. Rather, he invites readers to set aside just a hundred rupees—less than a fraction of what city-dwellers casually spend on a restaurant dinner or impulse shopping—so this 28-year-old reader might buy the books she longs for, own a modest music system to brighten sleepless nights, and perhaps hire a cab to breathe fresh air beneath open skies.</p>
+        <p>Recalling the 18th-century English writer <strong>Samuel Johnson</strong>—who once slipped his last gold coin into the open palm of a sleeping London beggar so the man might wake to unexpected joy—the essay concludes with the timeless wisdom of the <em>Skanda Purana</em>: <strong>helping others is the highest dharma.</strong></p>
+        <h3>Literary Reflection</h3>
+        <p>Through Dr. Tilak Sarmah's sensitive rendering, Homen Borgohain's prose retains every ounce of moral urgency and tenderness. Rather than reducing Anindita to an object of pity, the essay honors her dignity, intellectual hunger, and resilience while gently awakening the reader's conscience toward everyday acts of kindness.</p>
+        `,
         content: `
             <p>'समग्र मानव जातिको लागि आफुलाई उत्सर्गीत गर्न नसके पनि - एकजना व्यक्तिलाई कल्याण गर्नु पनि आत्माको स्वास्थ्यका लागि धेरै राम्रो ' - जाग् हेमारश्वल्ड।</p>
             
@@ -129,6 +155,20 @@ export const stories = [
         readTime: '12 min read',
         audioDuration: '09:00',
         englishSummary: "A reflective story titled 'Source of Joy'. It explores the life of an aging man finding solace and meaning through literature and profound self-reflection during sleepless nights, ultimately seeking a deeper connection with the universe.",
+        englishContent: `
+            <h2>The Source of Joy (Ananda Ko Srot)</h2>
+        <p><em>Translated into Nepali by Dr. Tilak Sarmah from the acclaimed Assamese short story by Sahitya Akademi awardee <strong>Homen Borgohain</strong>.</em></p>
+        <h3>Part I &amp; II: Sleepless Nights with Euripides and Family Intrusion</h3>
+        <p>At sixty-five, widower Pramod Chakraborty often lies awake at three in the morning. Rather than cursing his insomnia, he emulates his literary hero Goethe—brewing himself a quiet cup of coffee on a small electric kettle in his room and immersing himself in classic literature. Lately he has returned to Euripides' Greek tragedy <em>Medea</em>, feeling across two and a half millennia the lonely roar of the Aegean sea inside his own quiet bedroom. Reading and writing, he realizes, are humanity's sole armor against decay and oblivion.</p>
+        <p>His solitude is abruptly shattered when his married daughter Kalpana arrives with her four lively children, insisting that their grandfather accompany them to the zoo. Though Chakraborty pleads that he prefers his books, Kalpana—wounded by his withdrawal from the living world—threatens to leave the next morning unless he joins them. Moved by sudden tenderness, the old scholar relents and agrees to go.</p>
+        <h3>Part III &amp; IV: A Tree, a Sunset, and the Caged Hornbill</h3>
+        <p>Once inside the zoo, however, Chakraborty pays little attention to the animals. Instead, he stops transfixed before a particular tree, caressing its bark as though greeting a long-lost friend and gazing upward where winter sunlight filters through green leaves. Remembering Michelangelo's words—<em>"The better part of my heart is still there, for truly in the wood alone is peace"</em>—he asks his daughter to go ahead with the grandchildren while he sits beneath the tree's shade.</p>
+        <p>Twenty-five years earlier, on a solitary evening walk in this very zoo, Chakraborty had witnessed an unforgettable scene beneath this same tree: a young man and woman wholly absorbed in nature's beauty—she embracing the tree trunk with unguarded tenderness, then turning toward the crimson hills at sunset and glowing with a radiance far brighter than the fading sky. Later, during a humid monsoon afternoon, he encountered the same couple again—now standing before a caged Great Hornbill trapped on a dry wooden cross inside a bamboo enclosure. Watching the restless bird hop back and forth without a single living branch, the young woman (Sudha) wept for its lost forest home.</p>
+        <h3>Part V: Song in the Storm and the Mystery of Unfulfilled Longing</h3>
+        <p>Moments later, a sudden cloudburst drove the lovers into the zoo's only shelter—and Chakraborty, caught in the downpour with nowhere else to hide, reluctantly stepped into the same pavilion. Initially frustrated by the interruption to their private moment, the young man glared in silent anger. Yet Sudha calmly comforted him with her eyes, reminding him that an entire lifetime lay ahead.</p>
+        <p>As rain curtained the pavilion into a solitary island, Sudha stepped onto a wooden bench, let the wind billow her sari, and began singing one heartfelt melody after another into the storm—transforming raw, frustrated longing into luminous art until the clouds parted and golden sunlight returned.</p>
+        <p>Looking back twenty-five years later, Chakraborty realizes a profound paradox: had he not accidentally stood in that shelter as an unwitting witness, that afternoon might have dissolved into fleeting physical passion. Because restraint intervened, longing blossomed into song and poetry—revealing life's deepest mystery: <strong>that the true source of enduring joy often lies in the aching, creative beauty of unfulfilled desire.</strong></p>
+        `,
         content: `
             <p>कहिले काँही प्रमोद चक्रवर्ती सारा रात निदाउँदैनन्; आज उनको भाग्य राम्रो, प्राय 3 बजे सम्म सुते । अनिद्रामा भोग्ने अन्य धेरै बुढ़ा मान्छेहरू जस्तै (गएको जुन महिनामा उनी 65 वर्ष पुगे) ओछ्यानमा छटपटाउँदै अथवा आफ्नो जड़त्वलाई अभिशाप दिँदै आफ्नो समय व्यतीत गरेका छैनन् । गेटे उनका प्रिय लेखक र आदर्शका व्यक्ति थिए । निद्रा नलागेका रातहरूमा ओछ्यानमा न- छटपटाई गेटेका पुस्तक पढ़्थे अथवा पछिल्ला दिनमा गरिने कामहरूको योजना बनाउँथे । उनी पुस्तकबाट वा कसैका जीवनबाट पाएका शिक्षा सकेसम्म आफ्नो जीवनमा उतार्ने प्रयास गर्थे । 'गेटे'को आदर्श अनुसरण गरेर हिजो आज निद्रा नलागेको बेलामा उनी पुस्तक पढ़्छन्, अथवा केही लेख्ने कोसिस गर्छन् ।</p>
             
@@ -299,4 +339,4 @@ export const stories = [
             takeaway: "True beauty often lies in unfulfilled desires and the poetic moments they inspire."
         }
     }
-];;
+];

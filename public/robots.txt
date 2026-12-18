@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /analytics
+Disallow: /troll
+Disallow: /profile
+Disallow: /explore/
+
 Sitemap: https://sahityasanskriti.online/sitemap.xml

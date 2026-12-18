@@ -6,78 +6,75 @@ const NepaliLiteraryMovements = () => {
     return (
         <div className="content-paper" style={{ padding: '40px', maxWidth: '800px', margin: '0 auto' }}>
             <SEO
-                title="नेपाली साहित्यिक आन्दोलनहरू | Literary Movements in Nepal"
-                description="तेस्रो आयाम, झर्रोवादी आन्दोलन, र राल्फा आन्दोलन। नेपाली साहित्यलाई परिवर्तन गर्ने ऐतिहासिक अभियानहरूको जानकारी।"
-                keywords="नेपाली साहित्यिक आन्दोलन, Tesro Aayam, Ralfa Movement, Boot Polish Movement, Nepali Literature History"
+                title="Nepali Literary Movements (साहित्यिक आन्दोलनहरू) | Jharrobad, Tesro Aayam & Ralfa"
+                description="Discover the transformative literary movements of Nepali literature: Jharrobad, Tesro Aayam (Third Dimension), Ralfa Movement, Boot Polish Protest, and Sadak Kavita Kranti."
+                keywords="Nepali Literary Movements, Jharrobad, Tesro Aayam, Ralfa Movement, Boot Polish Movement, Sadak Kavita Kranti"
                 publishedTime="2026-02-17T00:00:00+05:30"
                 article={true}
             />
 
             <header style={{ marginBottom: '40px', borderBottom: '1px solid #eee', paddingBottom: '20px' }}>
                 <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '38px', color: 'var(--primary-maroon)', marginBottom: '16px' }}>
-                    नेपाली साहित्यका प्रमुख आन्दोलनहरू
+                    Major Nepali Literary Movements
+                    <span style={{ display: 'block', fontSize: '20px', color: 'var(--text-muted)', marginTop: '8px', fontWeight: 500 }}>
+                        नेपाली साहित्यका प्रमुख आन्दोलनहरू
+                    </span>
                 </h1>
-                <p className="nepali-content" style={{ fontSize: '18px', fontWeight: '500' }}>
-                    समय-समयमा आएका साहित्यिक आन्दोलनले नेपाली साहित्यको धार परिवर्तन गरेका छन्। यहाँ प्रमुख अभियानहरूको चर्चा गरिएको छ।
+                <p style={{ fontSize: '18px', lineHeight: '1.75', color: 'var(--text-charcoal)' }}>
+                    Throughout the twentieth century, organized literary movements repeatedly reshaped Nepali language, style, and civic engagement—from linguistic purification in Banaras to street poetry revolutions.
                 </p>
             </header>
 
-            <article className="nepali-content">
-                <section>
-                    <h2>१. झर्रोवादी आन्दोलन (Jharrobad)</h2>
+            <article style={{ fontSize: '17px', lineHeight: '1.8', color: 'var(--text-charcoal)' }}>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>1. Jharrobad Movement (झर्रोवादी आन्दोलन — 1955 / 2012 BS)</h2>
                     <p>
-                        <strong>वर्ष:</strong> २०१२ साल<br />
-                        <strong>केन्द्र:</strong> बनारस र काठमाडौँ<br />
-                        <strong>प्रमुख हस्ती:</strong> बालकृष्ण पोखरेल, तारानाथ शर्मा, बल्लभमणि दाहाल।<br />
-                        <strong>उद्देश्य:</strong> नेपाली भाषामा घुसेका अनावश्यक संस्कृत र हिन्दी शब्दहरू हटाएर ठेट (झर्रो) नेपाली शब्द प्रयोगमा जोड दिनु।
+                        <strong>Centers:</strong> Banaras &amp; Kathmandu • <strong>Pioneers:</strong> Balkrishna Pokharel, Taranath Sharma, Ballabhmani Dahal.<br />
+                        <strong>Vision:</strong> Concerned that excessive borrowed Sanskrit and Hindi words were eclipsing natural Nepali idiom, <em>Jharrobad</em> championed authentic, idiomatic native vocabulary (<em>theth</em> Nepali), giving prose crisp vigor and everyday authenticity.
                     </p>
                 </section>
 
-                <section>
-                    <h2>२. तेस्रो आयाम (Tesro Aayam)</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>2. Tesro Aayam / Third Dimension (तेस्रो आयाम — 1963 / 2020 BS)</h2>
                     <p>
-                        <strong>वर्ष:</strong> २०२० साल (दार्जिलिङ)<br />
-                        <strong>प्रवर्तक:</strong> इन्द्रबहादुर राई, बैरागी काइँला, ईश्वर बल्लभ (इ-बै-ई)।<br />
-                        <strong>उद्देश्य:</strong> साहित्यमा 'लम्बाइ' र 'चौडाइ' मात्र भयो, अब 'गहिराइ' (तेस्रो आयाम) पनि चाहिन्छ भन्ने मान्यता। यसले वस्तुपरक लेखन र बौद्धिकतामा जोड दियो।
+                        <strong>Origin:</strong> Darjeeling • <strong>Founders:</strong> Indra Bahadur Rai, Bairagi Kainla, Ishwar Ballav (<em>I-Bai-I</em>).<br />
+                        <strong>Vision:</strong> Arguing that existing writing possessed only "length and breadth" without philosophical depth, <em>Tesro Aayam</em> called for three-dimensional literature capturing whole human consciousness—marked by objective depth, mythic symbolism, and modernist rigor.
                     </p>
                 </section>
 
-                <section>
-                    <h2>३. राल्फा आन्दोलन (Ralfa Movement)</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>3. Ralfa Movement (राल्फा आन्दोलन — 1966–67 / 2023–24 BS)</h2>
                     <p>
-                        <strong>वर्ष:</strong> २०२३/२४ साल<br />
-                        <strong>प्रमुख हस्ती:</strong> पारिजात, रामेश, रायन, मञ्जुल।<br />
-                        <strong>उद्देश्य:</strong> स्थापित सामाजिक मूल्यमान्यता र परम्पराको विद्रोह। यो एउटा अराजक तर शशक्त सांस्कृतिक विद्रोह थियो। राल्फाले गीत र संगीतको माध्यमबाट चेतना फैलाउने काम गर्यो।
+                        <strong>Key Figures:</strong> Parijat, Ramesh, Rayan, Manjul.<br />
+                        <strong>Vision:</strong> An energetic cultural rebellion against rigid convention and social hierarchy, <em>Ralfa</em> blended existential questioning, folk music, and progressive activism—carrying songs of social awakening into villages and campuses.
                     </p>
                 </section>
 
-                <section>
-                    <h2>४. बूट पालिस आन्दोलन</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>4. Boot Polish Movement (बूट पालिस आन्दोलन — 1974 / 2031 BS)</h2>
                     <p>
-                        <strong>वर्ष:</strong> २०३१ साल<br />
-                        <strong>सन्दर्भ:</strong> काठमाडौँको न्युरोडमा कविहरूले बूट पालिस गरेर "साहित्यकारको आर्थिक अवस्था कमजोर छ तर स्वाभिमान उच्च छ" भन्ने सन्देश दिएका थिए। यो सांकेतिक विरोध थियो।
+                        <strong>Context:</strong> Poets and writers gathered publicly on Kathmandu's New Road to polish shoes—a poignant symbolic protest highlighting how intellectuals struggled economically while upholding uncompromising artistic dignity and self-respect.
                     </p>
                 </section>
 
-                <section>
-                    <h2>५. सडक कविता क्रान्ति</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>5. Sadak Kavita Kranti / Street Poetry Revolution (1979 / 2036 BS)</h2>
                     <p>
-                        <strong>वर्ष:</strong> २०३६ साल<br />
-                        <strong>उद्देश्य:</strong> बन्द कोठाबाट कवितालाई सडकमा ल्याउने अभियान। प्रजातन्त्रको माग गर्दै कविहरूले चोक-चोकमा कविता वाचन गरेका थिए।
+                        <strong>Vision:</strong> Bringing poetry out of closed salons onto public squares, writers recited bold verses calling for democratic freedom and civic voice directly before everyday crowds.
                     </p>
                 </section>
 
                 <section style={{ marginTop: '40px', padding: '24px', background: 'var(--bg-paper)', borderRadius: '12px', border: '1px solid rgba(0,0,0,0.1)' }}>
-                    <h3 style={{ fontSize: '24px', marginBottom: '16px' }}>सम्बन्धित लिङ्कहरू</h3>
+                    <h3 style={{ fontSize: '22px', marginBottom: '16px' }}>Explore Further</h3>
                     <ul style={{ listStyle: 'none', padding: 0 }}>
                         <li style={{ marginBottom: '12px' }}>
                             <Link to="/modern-nepali-kavita" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                आधुनिक नेपाली कविता &rarr;
+                                Modern Nepali Poetry &rarr;
                             </Link>
                         </li>
                         <li style={{ marginBottom: '12px' }}>
                             <Link to="/nepali-sahitya" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                नेपाली साहित्यको इतिहास &rarr;
+                                Complete History of Nepali Literature &rarr;
                             </Link>
                         </li>
                     </ul>

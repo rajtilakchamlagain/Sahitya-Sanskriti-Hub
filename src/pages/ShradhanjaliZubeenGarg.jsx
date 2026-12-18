@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
 import SocialShare from '../components/SocialShare';
@@ -7,6 +7,8 @@ import CommentSection from '../components/CommentSection';
 import AdSenseUnit from '../components/AdSenseUnit';
 
 const ShradhanjaliZubeenGarg = () => {
+    const [readingMode, setReadingMode] = useState('english');
+
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -183,9 +185,10 @@ const ShradhanjaliZubeenGarg = () => {
             `}</style>
 
             <SEO
-                title="वर्षदिन तिमी बि — जुबिन गर्गलाई श्रद्धाञ्जली | Sahitya Sanskriti"
-                description="असमका महान गायक, संगीतकार र मानवतावादी जुबिन गर्गको पहिलो पुण्यतिथिमा भावपूर्ण श्रद्धाञ्जली।"
+                title="One Year Without You — Zubeen Garg Tribute (1972–2025) | Sahitya Sanskriti"
+                description="A solemn first death anniversary tribute by Dr. Tilak Sarmah celebrating the life, 38,000+ songs, humanitarian compassion, and immortal cultural legacy of Zubeen Garg."
                 image="/zubeen_varshadin.jpg"
+                article={true}
             />
 
             <div className="memorial-header">
@@ -221,6 +224,76 @@ const ShradhanjaliZubeenGarg = () => {
             </div>
 
             <div className="memorial-body">
+                {/* Language Switcher */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '24px', padding: '6px', backgroundColor: 'rgba(140,120,83,0.08)', borderRadius: '12px', border: '1px solid rgba(140,120,83,0.2)', width: 'fit-content' }}>
+                    {[
+                        { id: 'english', label: 'English Edition' },
+                        { id: 'nepali', label: 'मूल नेपाली श्रद्धाञ्जली (Nepali)' },
+                        { id: 'both', label: 'Bilingual (Both)' }
+                    ].map(tab => (
+                        <button
+                            key={tab.id}
+                            type="button"
+                            onClick={() => setReadingMode(tab.id)}
+                            style={{
+                                padding: '8px 16px',
+                                borderRadius: '8px',
+                                border: 'none',
+                                cursor: 'pointer',
+                                fontSize: '13px',
+                                fontWeight: 600,
+                                backgroundColor: readingMode === tab.id ? '#5c3317' : 'transparent',
+                                color: readingMode === tab.id ? '#fff' : '#4a3728',
+                                transition: 'all 0.2s ease'
+                            }}
+                        >
+                            {tab.label}
+                        </button>
+                    ))}
+                </div>
+
+                {/* Primary English Tribute Section */}
+                {(readingMode === 'english' || readingMode === 'both') && (
+                <section aria-label="English Memorial Tribute" style={{ marginBottom: '40px', padding: '32px', background: '#fff', borderRadius: '16px', border: '1px solid rgba(140,120,83,0.18)', boxShadow: '0 8px 30px rgba(0,0,0,0.04)' }}>
+                    <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '12px' }}>
+                        English Memorial Essay • By Dr. Tilak Sarmah
+                    </div>
+                    <h2 className="section-heading" style={{ marginTop: 0 }}>One Year Without You: Remembering Zubeen Garg</h2>
+                    <p>
+                        Zubeen Garg will return in spirit through every note he left behind. Among the brightest stars of Indian music, Zubeen's radiance illuminated not merely one region, but the entire musical universe. Born into the soil of Assam's cultural heartland, he became an extraordinary phenomenon—someone whose quiet popularity turned out to be far deeper than anyone imagined during his lifetime. When his final journey took place, the vast sea of mourners gathered on the streets was remembered as one of the largest public farewells in Asia.
+                    </p>
+                    <p>
+                        Singer, composer, lyricist, actor, and cultural bridge-builder—Zubeen united all these identities in a single, fearless life. Truly a worshipper of nature and human compassion, he stood as a rare polymath of Indian music.
+                    </p>
+
+                    <h3 className="section-heading">Early Life &amp; Literary Roots</h3>
+                    <p>
+                        Zubeen Garg was born on November 18, 1972, in Tura, Meghalaya, to Mohini Mohan Borthakur—a magistrate and respected Assamese poet-writer known by the literary name Kapil Borthakur—and the late Ily Borthakur, an accomplished dancer, melodious singer, and actress. Raised alongside his sisters Jongki and Palme Borthakur in a household filled with books, melody, and artistic discipline, Zubeen developed a lifelong habit of reading and mastered instruments early. His father named him after the Persian word for the sword of divine strength—a symbol Zubeen carried throughout his artistic life.
+                    </p>
+
+                    <h3 className="section-heading">Musical Journey &amp; Multilingual Legacy</h3>
+                    <p>
+                        Remembering Dr. Bhupen Hazarika, Zubeen once remarked, <em>"A genius is always a genius—a genius never dies."</em> Training from childhood in Borgeet, Bhupendra Sangeet, Jyoti Sangeet, Rabha Sangeet, and devotional traditions, he burst onto Assam's music scene with his debut album <em>Anamika</em> in 1992. National and international recognition followed in 2006 with his unforgettable Bollywood song <em>"Ya Ali"</em> from <em>Gangster</em>, establishing him as a beloved cultural icon across generations.
+                    </p>
+                    <p>
+                        Truly embodying unity in diversity, Zubeen lent his voice to over <strong>38,000 songs across 40+ languages</strong>—spanning Assamese, Hindi, Bengali, Nepali, Bodo, Koch-Rajbongshi, Tamil, Telugu, Kannada, Marathi, and Malayalam. His life's philosophy was summed up in his own famous words: <em>"I do not wish to be rich in money—I want to be rich in heart."</em>
+                    </p>
+
+                    <h3 className="section-heading">Honors, Humanitarian Spirit &amp; Final Chapter</h3>
+                    <p>
+                        Over a storied career, Zubeen received the 55th National Film Award (Best Music Direction for <em>Echoes of Silence</em>), Filmfare, IIFA, Zee Cine, GIFA, and BFJA awards, multiple Prag Cine honors, Google's "Humming King" recognition, and world records for both global search interest and Asia's massive public farewell. Offstage, he opened his own residence as a COVID Care Center, stood beside Assam flood victims, championed tree-planting and animal welfare—becoming a vocal defender of rhinos, birds, and stray dogs—and declared that no worship or progress can justify cruelty to animals.
+                    </p>
+                    <p>
+                        On September 19, 2025, at just 52 years of age, Zubeen passed away tragically following a scuba diving accident in Singapore, receiving full state honors in Assam. As Prime Minister Narendra Modi observed on September 28, 2025, Assam's radiant jewel will remain immortal. One year on, his voice, compassion, and timeless songs continue to echo across hills and rivers alike.
+                    </p>
+                </section>
+                )}
+
+                {(readingMode === 'nepali' || readingMode === 'both') && (
+                <div>
+                <div style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#8C7853', marginBottom: '8px' }}>
+                    मूल नेपाली श्रद्धाञ्जली • Original Nepali Tribute
+                </div>
                 <p>
                     जुबिन गर्ग फेरि आउने छन्।
                 </p>
@@ -318,6 +391,8 @@ const ShradhanjaliZubeenGarg = () => {
                         "I will die like a king." — जुबिन गर्ग
                     </p>
                 </div>
+                </div>
+                )}
 
                 <div className="author-meta">
                     <p>लेखक: डा. तिलक शर्मा (Dr. Tilak Sarmah) | प्रकाशित: सेप्टेम्बर २०२५ | Sahitya Sanskriti</p>

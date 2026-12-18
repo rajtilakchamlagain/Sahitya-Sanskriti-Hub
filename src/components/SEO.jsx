@@ -10,7 +10,8 @@ const SEO = ({
     author = "Sahitya Sanskriti Hub",
     publishedTime,
     modifiedTime,
-    hreflangs = []
+    hreflangs = [],
+    noindex = false
 }) => {
     const location = useLocation();
     const currentUrl = `https://sahityasanskriti.online${location.pathname}`;
@@ -52,6 +53,7 @@ const SEO = ({
         <Helmet>
             {/* Standard Metadata */}
             <title>{fullTitle}</title>
+            {noindex && <meta name="robots" content="noindex, nofollow" />}
             <meta name="description" content={description} />
             <meta name="keywords" content={keywords} />
             <link rel="canonical" href={currentUrl} />

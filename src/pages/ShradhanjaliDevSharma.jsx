@@ -58,7 +58,11 @@ const ShradhanjaliDevSharma = () => {
                 .shanti-text { font-size: 32px; color: #D4AF37; letter-spacing: 6px; margin-top: 30px; }
             `}</style>
 
-            <SEO title="श्रद्धाञ्जली: कृति शिक्षक देव शर्मा चापागाईं | Sahitya Sanskriti" />
+            <SEO
+                title="Tribute to Dev Sharma Chapagai — Ideal Educator & Social Servant | Sahitya Sanskriti"
+                description="Memorial tribute honoring Kriti Shikshak Dev Sharma Chapagai (1941–2022) of Gamiripal, celebrating his 40 years of dedicated Hindi teaching and community leadership."
+                article={true}
+            />
             <BackButton />
             <div className="glow-overlay" />
             
@@ -76,62 +80,63 @@ const ShradhanjaliDevSharma = () => {
                 </aside>
                 
                 <section className="reveal content-flow" ref={el => sectionRefs.current[2] = el}>
-                    <h1>देव शर्मा चापागाईं</h1>
-                    <p className="bio-subtitle">कृति शिक्षक • समाज सेवक • आदर्श व्यक्तित्व</p>
+                    <h1>Dev Sharma Chapagai <span style={{ display: 'block', fontSize: 'clamp(22px, 3vw, 32px)', opacity: 0.85, marginTop: '8px' }}>देव शर्मा चापागाईं</span></h1>
+                    <p className="bio-subtitle">Ideal Educator • Community Servant • Guiding Light (1941–2022)</p>
                     
                     <div className="story-section">
-                        <h2><Heart size={22} /> जन्म र आरम्भ</h2>
+                        <h2><Heart size={22} /> Birth &amp; Early Roots (जन्म र आरम्भ)</h2>
                         <div className="story-text">
-                            <p>गत अंग्रेजी २७ जनवरी बृहस्पतिबारका दिन गमिरिपाल निवासी कृति शिक्षक, समाज सेवक देव शर्मा चापागाईंको ८२ वर्षको उमेरमा परलोक भएको समाचारले क्षेत्रमा शोक छाएको छ।</p>
-                            <p>बलभद्र शर्मा चापागाई र मधुमाया देवीका सन्तान, सात भाइ छोरा मध्ये ५ नम्बर छोरा देव चापागाईंको जन्म २८ फरवरी सन् १९४१ मा भएको हो।</p>
+                            <p>The Jamugurihat and Gamiripal community deeply mourned the passing of respected educator and social worker <strong>Dev Sharma Chapagai</strong> on Thursday, January 27, 2022, at the age of 82. Born on February 28, 1941, as the fifth among seven sons of Balabhadra Sharma Chapagai and Madhumaya Devi, he embodied humility, discipline, and selfless service throughout his life.</p>
+                            <p>गत अंग्रेजी २७ जनवरी बृहस्पतिबारका दिन गमिरिपाल निवासी कृति शिक्षक, समाज सेवक देव शर्मा चापागाईंको ८२ वर्षको उमेरमा परलोक भएको समाचारले क्षेत्रमा शोक छाएको छ। बलभद्र शर्मा चापागाई र मधुमाया देवीका सन्तान, सात भाइ छोरा मध्ये ५ नम्बर छोरा देव चापागाईंको जन्म २८ फरवरी सन् १९४१ मा भएको हो।</p>
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><GraduationCap size={22} /> शैक्षिक यात्रा</h2>
+                        <h2><GraduationCap size={22} /> Educational Journey (शैक्षिक यात्रा)</h2>
                         <div className="story-text">
-                            <p>उनले प्राथमिक शिक्षा गाउँकै स्कूलबाट पुरा गरेपछि जामुगुडी उच्चतर माध्यमिक विद्यालयबाट मेट्रिक परीक्षा उत्तीर्ण गरेका थिए।</p>
-                            <p>त्यसपछि त्यागवीर हेमबरुवा महाविद्यालयमा पि यु (PU) सम्म अध्ययन गर्दागर्दै उनले **कोविद** परीक्षा समेत सफलतापूर्वक पुरा गरे, जुन उनको बहुमुखी प्रतिभाको प्रमाण थियो।</p>
+                            <p>After completing his primary schooling in his home village, he passed the Matriculation examination from Jamuguri Higher Secondary School. While pursuing Pre-University (PU) studies at Tyagbir Hem Baruah College, he also successfully passed the <em>Kovid</em> Hindi examination—demonstrating early linguistic versatility and scholarly dedication.</p>
+                            <p>उनले प्राथमिक शिक्षा गाउँकै स्कूलबाट पुरा गरेपछि जामुगुडी उच्चतर माध्यमिक विद्यालयबाट मेट्रिक परीक्षा उत्तीर्ण गरेका थिए। त्यसपछि त्यागवीर हेमबरुवा महाविद्यालयमा पि यु (PU) सम्म अध्ययन गर्दागर्दै उनले कोविद परीक्षा समेत सफलतापूर्वक पुरा गरे, जुन उनको बहुमुखी प्रतिभाको प्रमाण थियो।</p>
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><Briefcase size={22} /> ४० वर्षको शिक्षण सेवा</h2>
+                        <h2><Briefcase size={22} /> Forty Years of Teaching Service (४० वर्षको शिक्षण सेवा)</h2>
                         <div className="story-text">
-                            <p>चापागाईंले कोविद परीक्षा पुरा गरेपछि सतियाको एकादेमी हाई स्कुलमा अवैतनिक रूपमा शिक्षकको सेवा सुरु गरे। उनको यो निश्वार्थ सेवाको सबैले प्रशंसा गर्थे।</p>
-                            <p>पछि आफ्नै स्थानीय क्षेत्र बडपोखरीपार एम भी स्कुलमा हिन्दी शिक्षकको रुपमा स्थायी नियुक्ति पाए। नोकरी कालको करिब ४० वर्ष लामो समय शिक्षाकै उज्यालो छर्नमा खर्चिएर उनले सन् २००२ मा अवकाश ग्रहण गरेका थिए।</p>
+                            <p>Upon completing his <em>Kovid</em> qualification, Dev Sharma began teaching without salary at Sootea Academy High School—earning universal admiration for his idealism. Later, he received a permanent appointment as a Hindi teacher at Badpokharipar M.V. School, where he illuminated young minds for nearly forty years before retiring in 2002.</p>
+                            <p>चापागाईंले कोविद परीक्षा पुरा गरेपछि सतियाको एकादेमी हाई स्कुलमा अवैतनिक रूपमा शिक्षकको सेवा सुरु गरे। पछि आफ्नै स्थानीय क्षेत्र बडपोखरीपार एम भी स्कुलमा हिन्दी शिक्षकको रुपमा स्थायी नियुक्ति पाए। नोकरी कालको करिब ४० वर्ष लामो समय शिक्षाकै उज्यालो छर्नमा खर्चिएर उनले सन् २००२ मा अवकाश ग्रहण गरेका थिए।</p>
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><Users size={22} /> सामाजिक योगदान</h2>
+                        <h2><Users size={22} /> Community Leadership &amp; Service (सामाजिक योगदान)</h2>
                         <div className="legacy-grid">
                             <div className="legacy-card">
-                                <h3>गाउँ उन्नयन समिति</h3>
-                                <p>उपसभापतिका रुपमा गमिरिपाल गाउँको विकासमा सक्रिय योगदान।</p>
+                                <h3>Village Development Committee</h3>
+                                <p>Served as Vice President of the Gamiripal Gaon Unnayan Samiti, guiding local infrastructure and welfare.</p>
                             </div>
                             <div className="legacy-card">
-                                <h3>पानी योगान समिति</h3>
-                                <p>तलकाबारी पानी योगान समितिको सभापति भएर सेवा पुर्याउनुभएको।</p>
+                                <h3>Water Supply Committee</h3>
+                                <p>Served as President of the Talkabari Water Supply Committee, working tirelessly for community access to clean water.</p>
                             </div>
                             <div className="legacy-card">
-                                <h3>विहुमेला समिति</h3>
-                                <p>बडपोखरी विहुमेला समितिको सक्रिय सदस्यका रुपमा सांस्कृतिक उर्जा।</p>
+                                <h3>Bihu Mela &amp; Cultural Unity</h3>
+                                <p>Active pillar of the Badpokhari Bihu Mela Committee, nurturing Assamese-Gorkha cultural camaraderie.</p>
                             </div>
                             <div className="legacy-card">
-                                <h3>कल्पतरु क्लब</h3>
-                                <p>उपदेष्ठाका रुपमा युवा पुस्तालाई मार्गदर्शन र प्रेरणा।</p>
+                                <h3>Kalpataru Youth Club</h3>
+                                <p>Mentored younger generations as Senior Advisor (Upadeshta), inspiring civic responsibility and education.</p>
                             </div>
                             <div className="legacy-card">
-                                <h3>विद्यालय परिचालना</h3>
-                                <p>गमिरिपाल एम भी स्कूल परिचालना समितिको सक्रिय सदस्यका रुपमा योगदान।</p>
+                                <h3>School Governance</h3>
+                                <p>Served on the Managing Committee of Gamiripal M.V. School to strengthen rural education standards.</p>
                             </div>
                         </div>
                     </div>
 
                     <div className="story-section">
-                        <h2><Anchor size={22} /> परिवार र विरासत</h2>
+                        <h2><Anchor size={22} /> Family &amp; Enduring Legacy (परिवार र विरासत)</h2>
                         <div className="story-text">
+                            <p>Gentle, approachable, and principled, Dev Sharma Chapagai leaves behind a loving family of three sons, two daughters, daughters-in-law, sons-in-law, and grandchildren—bequeathing to them and his hundreds of former students an enduring legacy of moral character and learning.</p>
                             <p>एक सहज, सरल र आदर्श स्वभावका चापागाईंले आफ्ना तीन छोरा-बुहारी (एक अविवाहित), दुई छोरी-जुवाईं र नाति-नातिनाहरूको एक सुखी परिवारलाई संस्कार र ज्ञानको सम्पत्ति छाडेर जानुभएको छ।</p>
                         </div>
                     </div>

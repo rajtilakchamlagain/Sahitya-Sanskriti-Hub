@@ -7,32 +7,32 @@ const ShradhanjaliHub = () => {
     const tributes = [
         {
             id: 'zubeen-garg',
-            name: 'वर्षदिन तिमी बि: जुबिन गर्ग',
-            role: 'भारतीय संगीत जगतका अमर तारा • पहिलो वार्षिक स्मृति',
+            name: 'Zubeen Garg — One Year Without You (वर्षदिन तिमी बि)',
+            role: 'Immortal Icon of Indian & Assamese Music • First Anniversary Tribute',
             image: '/zubeen_varshadin.jpg',
             icon: <Mic size={24} />,
             path: '/shradhanjali/zubeen-garg'
         },
         {
             id: 'geeta-upadhyay',
-            name: 'हामी सबैकी दिदी: गीता उपाध्याय',
-            role: 'शिक्षा, साहित्य र संस्कृतिकी सेतु',
+            name: 'Padma Shri Geeta Upadhyay (हामी सबैकी दिदी)',
+            role: 'Educator, Author & Cultural Bridge Between Assamese & Nepali',
             image: '/aaa.jpeg',
             icon: <BookOpen size={24} />,
             path: '/shradhanjali/geeta-upadhyay'
         },
         {
             id: 'yadumani-sharma',
-            name: 'कलाकार यदुमनि शर्मा',
-            role: 'विशिष्ट सङ्गीत साधक',
+            name: 'Yadumani Sharma (कलाकार यदुमनि शर्मा)',
+            role: 'Distinguished Folk Musician & All India Radio Artist',
             image: '/shradhanjali_tribute_portrait_1775849567109.png',
             icon: <Music size={24} />,
             path: '/shradhanjali/yadumani-sharma'
         },
         {
             id: 'dev-sharma-chapagai',
-            name: 'कृति शिक्षक देव शर्मा चापागाईं',
-            role: 'आदर्श शिक्षक तथा समाज सेवक',
+            name: 'Dev Sharma Chapagai (कृति शिक्षक देव शर्मा चापागाईं)',
+            role: 'Ideal Educator & Dedicated Community Leader',
             image: '/dev_sharma_tribute_portrait_1775849859980.png',
             icon: <GraduationCap size={24} />,
             path: '/shradhanjali/dev-sharma-chapagai'
@@ -41,7 +41,10 @@ const ShradhanjaliHub = () => {
 
     return (
         <div className="shradhanjali-hub">
-            <SEO title="श्रद्धाञ्जली: हाम्रो गौरवमय स्मृति | Sahitya Sanskriti" />
+            <SEO
+                title="Shradhanjali: Memorial Tributes & Biographies | Sahitya Sanskriti"
+                description="Bilingual memorial tributes by Dr. Tilak Sarmah honoring iconic figures in music, literature, education, and community service including Zubeen Garg, Padma Shri Geeta Upadhyay, Yadumani Sharma, and Dev Sharma Chapagai."
+            />
             <style>{`
                 .shradhanjali-hub {
                     background: #FDFAFC;
@@ -182,9 +185,9 @@ const ShradhanjaliHub = () => {
 
             <div className="hub-header">
                 <Sparkles size={40} color="#8C7853" style={{ marginBottom: '20px' }} />
-                <h1 className="hub-title">श्रद्धाञ्जली</h1>
+                <h1 className="hub-title">Shradhanjali • Memorial Tributes</h1>
                 <p className="hub-subtitle">
-                    हाम्रो समाज र संस्कृतिका ती धरोहरहरू, जसले आफ्नो जीवन कर्म र साधनाद्वारा हामीलाई मार्ग देखाउनुभयो।
+                    Honoring luminaries of music, literature, education, and social service whose lives continue to guide future generations.
                 </p>
             </div>
 
@@ -198,7 +201,7 @@ const ShradhanjaliHub = () => {
                             <div className="portal-role">{tribute.icon} {tribute.role}</div>
                             <h2 className="portal-name">{tribute.name}</h2>
                             <div className="enter-btn">
-                                श्रद्धाञ्जली हेर्नुहोस् <ChevronRight size={18} />
+                                Read Memorial Tribute <ChevronRight size={18} />
                             </div>
                         </div>
                     </Link>

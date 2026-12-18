@@ -7,131 +7,102 @@ const NepaliKavitaArth = () => {
     return (
         <div className="content-paper" style={{ padding: '40px', maxWidth: '800px', margin: '0 auto' }}>
             <SEO
-                title="नेपाली कविताको अर्थ र व्याख्या | Poem Analysis Guide"
-                description="कुनै पनि नेपाली कविताको अर्थ कसरी लेख्ने? सप्रसंग व्याख्या गर्ने सरल तरिका। शब्दशक्ति, रस, र अलङ्कारको प्रयोग गरेर कविता विश्लेषण गर्ने विधि।"
-                keywords="नेपाली कविताको अर्थ, Poem Meaning in Nepali, सप्रसंग व्याख्या, कविता विश्लेषण, शब्दशक्ति, रस र अलङ्कार, Poem Analysis Guide"
+                title="How to Analyze Nepali Poetry (सप्रसंग व्याख्या) | Meaning, Rasa & Alankar Guide"
+                description="A complete academic study guide to interpreting Nepali poetry: understanding Sabda Shakti (Abhidha, Lakshana, Vyanjana), Rasa, Alankar, and writing Saprasanga Vyakhya."
+                keywords="Poem Analysis Guide, Nepali Kavita Arth, Sabda Shakti, Rasa and Alankar, Saprasanga Vyakhya"
                 publishedTime="2026-02-17T00:00:00+05:30"
                 article={true}
             />
 
             <header style={{ marginBottom: '40px', borderBottom: '1px solid #eee', paddingBottom: '20px' }}>
-                <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '42px', color: 'var(--primary-maroon)', marginBottom: '16px' }}>
-                    नेपाली कविताको अर्थ र व्याख्या
+                <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '38px', color: 'var(--primary-maroon)', marginBottom: '16px' }}>
+                    Nepali Poetry Analysis: Meaning, Poetics &amp; Interpretation
+                    <span style={{ display: 'block', fontSize: '20px', color: 'var(--text-muted)', marginTop: '8px', fontWeight: 500 }}>
+                        नेपाली कविताको अर्थ र सप्रसंग व्याख्या विधि
+                    </span>
                 </h1>
 
                 <SummaryBox
-                    title="कविता विश्लेषणको विधि"
-                    definition="कविताको गहिराइ नाप्ने कला नै अर्थ र व्याख्या हो। यसमा शब्दशक्ति (अभिधा, लक्षणा, व्यञ्जना) र रस-अलङ्कारको प्रयोग बुझ्न आवश्यक छ।"
-                    takeaway="सहि व्याख्याले कविताको मर्मलाई उजागर गर्छ र पाठकलाई कविको भावनासँग जोड्छ।"
+                    title="Framework for Literary Analysis"
+                    definition="True poetic interpretation goes beyond literal dictionary definitions—unlocking layered meaning through Sabda Shakti (word power), Rasa (aesthetic emotion), and Alankar (figurative craft)."
+                    takeaway="Mastering structured contextual analysis (Saprasanga Vyakhya) connects students and readers directly to the poet's emotional core and social vision."
                 />
 
-                <p className="nepali-content" style={{ fontSize: '20px', fontWeight: '500' }}>
-                    कविताको गहिराइ बुझ्न शब्दको मात्र होइन, भावको पनि ज्ञान हुनुपर्छ। यहाँ हामी कविता विश्लेषणका शास्त्रीय र आधुनिक विधिहरू, सप्रसंग व्याख्या गर्ने ढाँचा, र समीक्षात्मक उत्तर लेखन सिक्नेछौं।
+                <p style={{ fontSize: '18px', lineHeight: '1.75', color: 'var(--text-charcoal)' }}>
+                    Understanding great poetry requires sensitivity to both sound and layered suggestion. This guide outlines classical Eastern poetic tools and practical essay steps for writing insightful literary criticism.
                 </p>
             </header>
 
-            <article className="nepali-content">
-                {/* 1. Sabda Shakti */}
-                <section>
-                    <h2>१. शब्दशक्ति: अभिधा, लक्षणा र व्यञ्जना</h2>
-                    <p>
-                        कविताको अर्थ बुझ्न <strong>शब्दशक्ति</strong> को ज्ञान अपरिहार्य छ।
-                    </p>
+            <article style={{ fontSize: '17px', lineHeight: '1.8', color: 'var(--text-charcoal)' }}>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>1. Sabda Shakti: The Three Powers of Words (शब्दशक्ति)</h2>
+                    <p>Classical Sanskrit and Nepali poetics classify verbal meaning into three distinct levels:</p>
                     <ul>
-                        <li><strong>अभिधा (Abidha):</strong> शब्दको सोझो वा कोशगत अर्थ (जस्तै: गाई = एक जनावर)।</li>
-                        <li><strong>लक्षणा (Lakshana):</strong> शब्दको मुख्य अर्थ छोडेर जोडिने अर्को अर्थ (जस्तै: उ गाई हो = उ सोझो छ)।</li>
-                        <li><strong>व्यञ्जना (Vyanjana):</strong> सन्दर्भ अनुसार लाग्ने विशेष अर्थ (जस्तै: घाम डुब्यो = घर जाने बेला भयो / पूजा गर्ने बेला भयो)।</li>
+                        <li><strong>Abhidha (अभिधा — Literal Meaning):</strong> The direct dictionary sense of a word (e.g., <em>"river"</em> meaning a flowing stream of water).</li>
+                        <li><strong>Lakshana (लक्षणा — Figurative/Implied Meaning):</strong> Meaning extended beyond literal sense when direct sense falls short (e.g., calling a gentle person "a lamb").</li>
+                        <li><strong>Vyanjana (व्यञ्जना — Suggestive/Poetic Resonance):</strong> Subtle emotional or situational meaning inferred from context (e.g., <em>"the sun has set"</em> suggesting aging, longing, or the close of an era).</li>
                     </ul>
                 </section>
 
-                {/* 2. Rasa and Alankar */}
-                <section>
-                    <h2>२. रस र अलङ्कारको प्रयोग</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>2. Rasa (रस) and Alankar (अलङ्कार)</h2>
                     <p>
-                        कवितालाई सुन्दर बनाउने तत्व <strong>अलङ्कार</strong> हो भने, पाठकलाई आनन्द दिने तत्व <strong>रस</strong> हो।
-                        अनुप्रास र उपमा अलङ्कारको प्रयोगले कवितामा संगीतात्मकता थप्छ। त्यस्तै, शृङ्गार, वीर, र करुण रसले पाठकको मन छुन्छ।
+                        If <strong>Alankar</strong> (figures of speech such as alliteration/<em>Anupras</em>, simile/<em>Upama</em>, metaphor/<em>Rupak</em>, and personification/<em>Manavikaran</em>) ornaments a poem's form, <strong>Rasa</strong> is the emotional essence savored by the reader—spanning <em>Shringara</em> (love/beauty), <em>Veera</em> (courage), <em>Karuna</em> (compassion), and <em>Shanta</em> (peace).
                     </p>
                 </section>
 
-                {/* 3. Saprastanga Vyakhya Steps */}
-                <section>
-                    <h2>३. सप्रसंग व्याख्या गर्ने तरिका</h2>
-                    <p>
-                        कुनै पनि पद्यांशको सप्रसंग व्याख्या गर्दा निम्न चरणहरू अपनाउनुपर्छ:
-                    </p>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>3. Four Steps to Write a 'Saprasanga Vyakhya' (सप्रसंग व्याख्या)</h2>
                     <ol>
-                        <li><strong>सन्दर्भ (Context):</strong> कुन कविता, कवि र पुस्तकबाट लिइएको हो?</li>
-                        <li><strong>प्रसंग (Contextual Meaning):</strong> कुन सन्दर्भमा यो भनाइ आएको हो?</li>
-                        <li><strong>व्याख्या (Explanation):</strong> विस्तृत अर्थ, विम्ब र प्रतीकको विश्लेषण।</li>
-                        <li><strong>विशेष प्राप्ति (Critical Note):</strong> भाषा शैली र मूल सन्देश।</li>
+                        <li><strong>Sandarbha (Context / Citation):</strong> Identify the poem's title, author, and collection or literary era.</li>
+                        <li><strong>Prasanga (Situation):</strong> Briefly explain the immediate situation or speaker's mood within the stanza.</li>
+                        <li><strong>Vyakhya (Detailed Explication):</strong> Unpack both surface meaning and deeper symbols, imagery, and philosophical message.</li>
+                        <li><strong>Vishesha Prapti (Critical Note):</strong> Highlight diction, meter or free-verse rhythm, figures of speech, and enduring relevance.</li>
                     </ol>
                 </section>
 
-                {/* 4. Critical Analysis */}
-                <section>
-                    <h2>४. समीक्षात्मक विश्लेषण (Critical Analysis)</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>4. Critical &amp; Comparative Reading</h2>
                     <p>
-                        समीक्षा गर्दा कविको उद्देश्य र सामाजिक परिवेशलाई जोडेर हेर्नुपर्छ।
-                        के कविले समाजको यथार्थ चित्रण गरेका छन्? वा उनी कल्पनाको संसारमा छन्? यसको तर्कपूर्ण उत्तर दिनु नै समीक्षा हो।
+                        Strong literary essays place a poem inside its historical and social moment. Comparing how two poets treat a shared theme—such as revolutionary motherhood in Gopal Prasad Rimal's <em>Aamako Sapana</em> versus cosmic restlessness in Laxmiprasad Devkota's <em>Pagal</em>—deepens insight and analytical rigor.
                     </p>
                 </section>
 
-                {/* 5. Comparative Study */}
-                <section>
-                    <h2>५. तुलनात्मक अध्ययन</h2>
-                    <p>
-                        एउटै विषयमा दुई फरक कविले कसरी लेखेका छन्? जस्तै: देवकोटाको 'पागल' र रिमालको 'आमाको सपना' बीचको क्रान्तिकारी चेतनाको तुलना।
-                        यसले तपाइँको उत्तरलाई वजनदार बनाउँछ।
-                    </p>
-                </section>
-
-                {/* FAQ Section */}
                 <section style={{ marginTop: '48px', paddingTop: '32px', borderTop: '2px solid var(--accent-gold)' }}>
-                    <h2 style={{ marginBottom: '24px' }}>व्याख्या सम्बन्धी प्रश्नोत्तर (FAQ)</h2>
+                    <h2 style={{ marginBottom: '24px' }}>Frequently Asked Questions (FAQ)</h2>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>१. भाव विस्तार र सप्रसंग व्याख्यामा के फरक छ?</h3>
-                        <p>भाव विस्तारमा केवल अर्थ र सन्देशमा जोड दिइन्छ, तर सप्रसंग व्याख्यामा 'कुन पाठबाट लिइएको हो' भन्ने सन्दर्भ खुलाउनु अनिवार्य हुन्छ।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>1. What is the difference between 'Bhava Vistar' and 'Saprasanga Vyakhya'?</h3>
+                        <p><em>Bhava Vistar</em> expands the general idea of a standalone proverb or line, whereas <em>Saprasanga Vyakhya</em> requires citing the exact poem, poet, and narrative context before interpreting its lines.</p>
                     </div>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>२. कविताको 'मूल भाव' कसरी पत्ता लगाउने?</h3>
-                        <p>कविता पूरै पढेपछि कविले दिन खोजेको मुख्य सन्देश वा केन्द्रीय विचार नै मूल भाव हो।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>2. How do you identify a poem's central theme (Mool Bhava)?</h3>
+                        <p>Read the entire poem from start to finish, note recurring symbols and emotional shifts, and ask what universal human truth or question remains after the final line.</p>
                     </div>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>३. परीक्षामा कति लामो व्याख्या लेख्ने?</h3>
-                        <p>सामान्यतया ५ अंकको प्रश्नका लागि १५०-२०० शब्दको व्याख्या उपयुक्त हुन्छ।</p>
-                    </div>
-
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>४. प्रतीक (Symbol) भनेको के हो?</h3>
-                        <p>कुनै अमूर्त कुरालाई बुझाउन प्रयोग गरिने मूर्त वस्तु नै प्रतीक हो। जस्तै: 'बाघ' क्रुरताको प्रतीक हुन सक्छ।</p>
-                    </div>
-
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>५. शब्द चयनको महत्व के छ?</h3>
-                        <p>सहि शब्द चयनले भावनालाई शशक्त बनाउँछ। 'मृत्यु' र 'देहावसान' उस्तै अर्थ लागे पनि प्रयोगको सन्दर्भ फरक हुन्छ।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>3. Why does word choice (Shabda Chayan) matter so much?</h3>
+                        <p>Synonyms carry distinct emotional weights. Choosing a word rooted in rural folk speech evokes warmth and earthiness, while Sanskritized diction creates solemnity and philosophical grandeur.</p>
                     </div>
                 </section>
 
-                {/* Internal Linking Box */}
                 <section style={{ marginTop: '40px', padding: '24px', background: 'var(--bg-paper)', borderRadius: '12px', border: '1px solid rgba(0,0,0,0.1)' }}>
-                    <h3 style={{ fontSize: '24px', marginBottom: '16px' }}>उपयोगी लिङ्कहरू</h3>
+                    <h3 style={{ fontSize: '22px', marginBottom: '16px' }}>Helpful Links</h3>
                     <ul style={{ listStyle: 'none', padding: 0 }}>
                         <li style={{ marginBottom: '12px' }}>
-                            <Link to="/nepali-kavita" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                नेपाली कविताका उदाहरणहरू &rarr;
+                            <Link to="/poems" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
+                                Read Poems with Full English Analyses &rarr;
                             </Link>
                         </li>
                         <li style={{ marginBottom: '12px' }}>
                             <Link to="/nepali-sahitya" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                साहित्य सिद्धान्त र इतिहास &rarr;
+                                Literary Theory &amp; History &rarr;
                             </Link>
                         </li>
                         <li>
                             <Link to="/author/dr-tilak-sarmah" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                डा. तिलक सरमाहका समालोचनाहरू &rarr;
+                                Scholarly Profile of Dr. Tilak Sarmah &rarr;
                             </Link>
                         </li>
                     </ul>

@@ -6,70 +6,70 @@ const ModernNepaliKavita = () => {
     return (
         <div className="content-paper" style={{ padding: '40px', maxWidth: '800px', margin: '0 auto' }}>
             <SEO
-                title="आधुनिक नेपाली कविता | Modern Nepali Poetry Trends"
-                description="आधुनिक नेपाली कविताका विशेषताहरू, प्रयोगवादी धारा, र समकालीन कविहरूको योगदान। भूपि शेरचन देखि विप्लव ढकाल सम्मको यात्रा।"
-                keywords="आधुनिक नेपाली कविता, Modern Nepali Poetry, भूपि शेरचन, प्रयोगवाद, समकालीन कविता, उत्तर-आधुनिकता"
+                title="Modern Nepali Poetry (आधुनिक नेपाली कविता) | Romanticism, Tesro Aayam & Satire"
+                description="Explore the transformation of modern Nepali poetry after 1934: Gopal Prasad Rimal's free verse, Devkota's romanticism, Tesro Aayam experimentalism, and Bhupi Sherchan's satire."
+                keywords="Modern Nepali Poetry, Adhunik Nepali Kavita, Bhupi Sherchan, Gopal Prasad Rimal, Tesro Aayam, Contemporary Nepali Poets"
                 publishedTime="2026-02-17T00:00:00+05:30"
                 article={true}
             />
 
             <header style={{ marginBottom: '40px', borderBottom: '1px solid #eee', paddingBottom: '20px' }}>
                 <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '38px', color: 'var(--primary-maroon)', marginBottom: '16px' }}>
-                    आधुनिक नेपाली कविता: प्रयोग र प्रवृत्ति
+                    Modern Nepali Poetry: Experiments &amp; Trends
+                    <span style={{ display: 'block', fontSize: '20px', color: 'var(--text-muted)', marginTop: '8px', fontWeight: 500 }}>
+                        आधुनिक नेपाली कविता: प्रयोग र प्रवृत्ति
+                    </span>
                 </h1>
-                <p className="nepali-content" style={{ fontSize: '18px', fontWeight: '500' }}>
-                    वि.सं. १९९१ पछि नेपाली कविताले नयाँ मोड लियो। गद्य शैली, विम्बहरूको प्रयोग र मनोविज्ञानको प्रवेशले कवितालाई क्लिष्ट तर अर्थपूर्ण बनायो।
+                <p style={{ fontSize: '18px', lineHeight: '1.75', color: 'var(--text-charcoal)' }}>
+                    After 1934 CE (1991 BS), Nepali poetry underwent a creative revolution. Casting off rigid classical constraints, poets embraced free verse, vivid symbolism, psychological realism, and bold social critique.
                 </p>
             </header>
 
-            <article className="nepali-content">
-                <section>
-                    <h2>१. आधुनिकताको सुरुवात</h2>
+            <article style={{ fontSize: '17px', lineHeight: '1.8', color: 'var(--text-charcoal)' }}>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>1. Dawn of Modernism: Sharada, Devkota &amp; Rimal</h2>
                     <p>
-                        'शारदा' पत्रिकाको प्रकाशनसँगै नेपाली कवितामा आधुनिकता भित्रियो।
-                        <strong>रिमाल</strong> को "आमाको सपना" र <strong>देवकोटा</strong> को "पागल" कविताले यस युगको शंखघोष गरे।
-                        यस समयका कविहरूले परम्परागत छन्दलाई तोडेर गद्यमा भावना पोख्न थाले।
+                        With the founding of the literary magazine <em>Sharada</em>, modern Nepali verse found its voice. <strong>Gopal Prasad Rimal</strong>'s revolutionary <em>Aamako Sapana</em> ("A Mother's Dream") pioneered free verse in Nepali, while <strong>Laxmiprasad Devkota</strong>'s fiery poem <em>Pagal</em> ("The Lunatic") challenged mechanical rationalism in defense of imagination, empathy, and human dignity.
                     </p>
                 </section>
 
-                <section>
-                    <h2>२. प्रयोगवादी धारा (Experimentalism)</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>2. Experimentalism &amp; Tesro Aayam (प्रयोगवादी धारा)</h2>
                     <p>
-                        मोहन कोइराला, बैरागी काइँला, र ईश्वर बल्लभले 'तेस्रो आयाम' (Tesro Aayam) सुरु गरे।
-                        उनीहरूले कवितालाई सपाट वर्णनबाट माथि उठाएर ठोस, वस्तुपरक र त्रिमितीय बनाउने प्रयास गरे।
-                        यो धारा अलि बौद्धिक र जटिल मानिन्छ।
+                        During the 1960s, poets <strong>Mohan Koirala</strong>, <strong>Bairagi Kainla</strong>, <strong>Ishwar Ballav</strong>, and critic <strong>Indra Bahadur Rai</strong> championed experimental and multidimensional writing through the <em>Tesro Aayam</em> (Third Dimension) movement. Rejecting flat linear description, they wove mythology, existential philosophy, and dense imagery into intellectually demanding verse.
                     </p>
                 </section>
 
-                <section>
-                    <h2>३. व्यंग्य र सरलता (भूपि शेरचनको युग)</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>3. Accessible Satire: The Era of Bhupi Sherchan</h2>
                     <p>
-                        प्रयोगवादको क्लिष्टताबाट वाक्क भएका पाठकहरूलाई <strong>भूपि शेरचन</strong> ले "घुम्ने मेचमाथि अन्धो मान्छे" दिएर राहत दिए।
-                        उनका कविताहरू सरल, व्यंग्यात्मक र मुटु छुने खालका छन्।
-                        "हल्लै हल्लाको देश" र "यो हल्लै हल्लाको देश हो" आज पनि उत्तिकै सान्दर्भिक छन्।
+                        Where experimental verse sometimes felt opaque to general readers, <strong>Bhupi Sherchan</strong> restored immediate emotional power through razor-sharp wit and lucid imagery in his iconic collection <em>Ghumne Mechmathi Andho Manchhe</em> ("A Blind Man on a Revolving Chair"). Classics like <em>Hallai Hallako Desh</em> remain bitingly relevant commentaries on rumor, apathy, and unfulfilled promise.
                     </p>
                 </section>
 
-                <section>
-                    <h2>४. समकालीन कविता (Contemporary Poetry)</h2>
+                <section style={{ marginBottom: '28px' }}>
+                    <h2>4. Contemporary Inclusive Voices</h2>
                     <p>
-                        २०४६ सालको जनआन्दोलनपछि कवितामा समावेशी स्वरहरू सुनिन थाले।
-                        महिला, दलित, जनजाति र मधेशी स्रष्टाहरूले पहिचानको मुद्दालाई कवितामा उतारेका छन्।
-                        श्रवण मुकारुङको "बिसे नगर्चीको बयान" यसको सशक्त उदाहरण हो।
+                        Since the 1990s, Nepali poetry has grown richly pluralistic—amplifying voices of women, marginalized communities, regional hills, and global diasporas. Poems such as Shrawan Mukarung's <em>Bise Nagarchiko Bayan</em> examine history through the eyes of ordinary citizens, continuing poetry's long dialogue with justice and belonging.
                     </p>
                 </section>
 
                 <section style={{ marginTop: '40px', padding: '24px', background: 'var(--bg-paper)', borderRadius: '12px', border: '1px solid rgba(0,0,0,0.1)' }}>
-                    <h3 style={{ fontSize: '24px', marginBottom: '16px' }}>सम्बन्धित लिङ्कहरू</h3>
+                    <h3 style={{ fontSize: '22px', marginBottom: '16px' }}>Related Reading</h3>
                     <ul style={{ listStyle: 'none', padding: 0 }}>
                         <li style={{ marginBottom: '12px' }}>
                             <Link to="/nepali-kavita" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                मूल पृष्ठ: नेपाली कविता &rarr;
+                                Nepali Poetry Hub &rarr;
                             </Link>
                         </li>
                         <li style={{ marginBottom: '12px' }}>
                             <Link to="/nepali-literary-movements" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
-                                नेपाली साहित्यिक आन्दोलनहरू &rarr;
+                                Landmark Nepali Literary Movements &rarr;
+                            </Link>
+                        </li>
+                        <li>
+                            <Link to="/poems" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
+                                Read Modern Poems by Dr. Tilak Sarmah &rarr;
                             </Link>
                         </li>
                     </ul>

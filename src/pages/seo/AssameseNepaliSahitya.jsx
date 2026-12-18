@@ -6,9 +6,9 @@ const AssameseNepaliSahitya = () => {
     return (
         <div className="content-paper" style={{ padding: '40px', maxWidth: '800px', margin: '0 auto' }}>
             <SEO
-                title="নেপালী সাহিত্য আৰু সংস্কৃতি | Dr. Tilak Sarmah"
-                description="নেপালী সাহিত্যৰ ইতিহাস আৰু আধুনিক কবিতাৰ বিশ্লেষণ। ড° তিলক শৰ্মাৰ ৰচনা আৰু নেপালী সংস্কৃতিৰ ওপৰত এক দৃষ্টিপাত।"
-                keywords="নেপালী সাহিত্য, নেপালী কবিতা, নেপালী কবিতাৰ অৰ্থ, সাহিত্য আৰু সংস্কৃতি, ড° তিলক শৰ্মা, Assamese Nepali Literature"
+                title="Assamese and Nepali Literary Heritage | Cultural Bridge | Dr. Tilak Sarmah"
+                description="An in-depth cultural and literary study exploring the centuries-old bond between Assamese and Nepali literature, from Sankardev and Bhanubhakta to modern writers of Assam."
+                keywords="Assamese Nepali Literature, Cultural Bridge Assam, Dr. Tilak Sarmah, Haribhakta Katuwal, Lil Bahadur Chhetri, Geeta Upadhyay"
                 publishedTime="2026-02-16T00:00:00+05:30"
                 article={true}
                 hreflangs={[
@@ -19,79 +19,78 @@ const AssameseNepaliSahitya = () => {
             />
             <header style={{ marginBottom: '40px', borderBottom: '1px solid #eee', paddingBottom: '20px' }}>
                 <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: '36px', color: 'var(--primary-maroon)', marginBottom: '16px' }}>
-                    নেপালী সাহিত্য আৰু সংস্কৃতি: এক চমু পৰিচয়
+                    Assamese &amp; Nepali Literature: A Shared Cultural Bridge
+                    <span style={{ display: 'block', fontSize: '20px', color: 'var(--text-muted)', marginTop: '8px', fontWeight: 500 }}>
+                        অসমীয়া আৰু নেপালী সাহিত্য আৰু সংস্কৃতি
+                    </span>
                 </h1>
-                <p className="nepali-content" style={{ fontSize: '20px', fontWeight: '500' }}>
-                    অসমীয়া আৰু নেপালী সংস্কৃতিৰ মাজত এক গভীৰ সম্পৰ্ক আছে। এই প্ৰবন্ধত আমি নেপালী সাহিত্যৰ ঐশ্বৰ্যৰ বিষয়ে আলোচনা কৰিম।
+                <p style={{ fontSize: '18px', lineHeight: '1.7', color: 'var(--text-charcoal)' }}>
+                    For centuries, Assamese and Nepali literary traditions have flourished side by side across the Brahmaputra valley and Eastern Himalayas. Rooted in shared Sanskritic heritage, devotional poetry, and deep social harmony, writers from Assam have enriched both languages through original works and landmark translations.
                 </p>
             </header>
 
-            <article className="nepali-content">
-                <section>
-                    <h2>১. নেপালী সাহিত্যৰ ইতিহাস</h2>
+            <article style={{ fontSize: '17px', lineHeight: '1.8', color: 'var(--text-charcoal)' }}>
+                <section style={{ marginBottom: '32px' }}>
+                    <h2>1. Historical Roots Along the Brahmaputra</h2>
                     <p>
-                        নেপালী ভাষাৰ সাহিত্য সুপ্ৰাচীন। ভানুভক্ত আচাৰ্যৰ দ্বাৰা ৰচিত ৰামায়ণ নেপালী সাহিত্যৰ এক মাইলৰ খুঁটি।
-                        অসমতো নেপালী সাহিত্যৰ চৰ্চা বহু দিন ধৰি চলি আহিছে।
+                        Nepali literary activity in Assam stretches back to the nineteenth century, growing steadily through community periodicals such as <em>Chetana</em> (1919), <em>Abahan</em>, and literary gatherings across Tezpur, Guwahati, Digboi, and Jamugurihat. Just as Srimanta Sankardev carried spiritual wisdom to ordinary people through Assamese <em>Borgeet</em> and <em>Bhaona</em>, Adikavi Bhanubhakta Acharya made timeless epics accessible in everyday Nepali verse.
                     </p>
                 </section>
 
-                <section>
-                    <h2>২. আধুনিক কবিতা আৰু ইয়াৰ ধাৰা</h2>
+                <section style={{ marginBottom: '32px' }}>
+                    <h2>2. Modern Voices and Shared Themes</h2>
                     <p>
-                        বৰ্তমান সময়ৰ <strong>নেপালী কবিতা</strong>ত মানৱ জীৱনৰ সংগ্ৰাম আৰু প্ৰকৃতিৰ সৌন্দৰ্য দুয়োটা দেখিবলৈ পোৱা যায়।
-                        কবিসকলে নিজৰ কাপেৰে সমাজৰ বাস্তৱ ছবি দাঙি ধৰিছে।
+                        Contemporary <strong>Nepali poetry and fiction from Assam</strong> reflect both Himalayan sensibilities and the riverine rhythms of the Brahmaputra valley. Pioneers like <strong>Haribhakta Katuwal</strong> (born in Digboi), Sahitya Akademi winner <strong>Lil Bahadur Chhetri</strong> (author of the classic novel <em>Basain</em> and <em>Brahmaputrako Chheuchhau</em>), and Padma Shri awardee <strong>Geeta Upadhyay</strong> transformed regional experience into enduring Indian literature.
                     </p>
                 </section>
 
-                <section>
-                    <h2>৩. ড° তিলক শৰ্মা আৰু তেখেতৰ অৱদান</h2>
+                <section style={{ marginBottom: '32px' }}>
+                    <h2>3. Dr. Tilak Sarmah's Literary Contribution</h2>
                     <p>
-                        তেজপুৰৰ বিশিষ্ট সাহিত্যিক <strong>ড° তিলক শৰ্মা</strong>ই অসমীয়া আৰু নেপালী দুয়োটা ভাষাতে সাহিত্য চৰ্চা কৰি আহিছে।
-                        তেখেতৰ কবিতাত এক দৰ্শন আৰু আধ্যাত্মিক চেতনা বিৰাজমান।
+                        Based in Jamugurihat and Tezpur (Sonitpur district, Assam), <strong>Dr. Tilak Sarmah</strong> works actively across Nepali, Assamese, and academic research. His poetry, biographical tributes, and translations of Assamese luminaries such as Homen Borgohain—alongside essays on Gorkha material heritage and rural Assam—embody the living dialogue between both communities.
                     </p>
                 </section>
 
-                {/* FAQ Section */}
                 <section style={{ marginTop: '48px', paddingTop: '32px', borderTop: '2px solid var(--accent-gold)' }}>
-                    <h2 style={{ marginBottom: '24px' }}>সঘনাই সোধা প্ৰশ্নসমূহ (FAQ)</h2>
+                    <h2 style={{ marginBottom: '24px' }}>Frequently Asked Questions (FAQ)</h2>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>১. অসমীয়া আৰু নেপালী সাহিত্যৰ মাজত কি সাদৃশ্য আছে?</h3>
-                        <p>দুয়োটা ভাষাৰেই মূল উৎস সংস্কৃত। শংকৰদেৱ আৰু ভানুভক্তৰ ভক্তি ধাৰাৰ কবিতাত যথেষ্ট মিল দেখা যায়। অসমৰ মাটিত ৰচিত নেপালী সাহিত্যত ব্ৰহ্মপুত্ৰ আৰু পাহাৰৰ কথা একেলগে পোৱা যায়।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>1. What connects Assamese and Nepali literature?</h3>
+                        <p>Both draw heavily from Sanskrit poetics, Bhakti devotion, and folk musical traditions. Literature written by Nepali-speaking authors in Assam weaves together Himalayan heritage with the landscape and cultural life of the Brahmaputra valley.</p>
                     </div>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>২. অসমৰ প্ৰখ্যাত নেপালী সাহিত্যিক কোনসকল?</h3>
-                        <p>হৰিভক্ত কটুৱাল, লীলা বাহাদুৰ ছেত্ৰী, আৰু ড° তিলক শৰ্মা অন্যতম। তেখেতসকলৰ ৰচনাই অসমীয়া সাহিত্যৰ ভঁৰালো চহকী কৰিছে।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>2. Who are the most prominent Nepali authors from Assam?</h3>
+                        <p>Notable figures include Haribhakta Katuwal, Lil Bahadur Chhetri, Pushpalal Upadhyaya, Padma Shri Geeta Upadhyay, Chhabilal Upadhyaya, and contemporary scholar-poet Dr. Tilak Sarmah.</p>
                     </div>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>৩. নেপালী সাহিত্য পঢ়িবলৈ কোনখন কিতাপ ভাল?</h3>
-                        <p>'মনামদন' আৰু 'বঁসাই' (উপন্যাস) পঢ়িবলৈ অতি সহজ আৰু জনপ্ৰিয়। এইবোৰৰ অসমীয়া অনুবাদো বজাৰত উপলব্ধ হৈছে।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>3. Which classic works introduce Assam's Nepali literary tradition?</h3>
+                        <p>Lil Bahadur Chhetri's <em>Basain</em> and <em>Brahmaputrako Chheuchhau</em>, Geeta Upadhyay's <em>Janmabhumi Mero Swadesh</em>, and Haribhakta Katuwal's song collections offer essential entry points—many available in Assamese and English translations.</p>
                     </div>
 
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>৪. ড° তিলক শৰ্মাৰ কবিতাত কি বিশেষত্ব আছে?</h3>
-                        <p>তেখেতৰ কবিতাত প্ৰকৃতি প্ৰেম, মানৱতা আৰু আধ্যাত্মিকতাৰ ত্ৰিবেনী সংগম ঘটিছে। তেখেতে শব্দৰ জৰিয়তে শান্তিৰ বাৰ্তা বিলাই দিয়ে।</p>
-                    </div>
-
-                    <div style={{ marginBottom: '24px' }}>
-                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>৫. নেপালী ভাষা অসমৰ শিক্ষা ব্যৱস্থাত আছেনে?</h3>
-                        <p>হয়, অসমৰ বহুতো বিদ্যালয় আৰু মহাবিদ্যালয়ত নেপালী ভাষাক এটা ঐচ্ছিক বিষয় বা মেজৰ বিষয় হিচাপে পঢ়ুৱা হয়। গুৱাহাটী বিশ্ববিদ্যালয়তো ইয়াৰ পাঠ্যক্ৰম আছে।</p>
+                    <div style={{ marginBottom: '20px' }}>
+                        <h3 style={{ fontSize: '20px', color: 'var(--text-main)', marginBottom: '8px' }}>4. Is Nepali taught in Assam's educational institutions?</h3>
+                        <p>Yes. Nepali is recognized and taught across numerous schools and colleges in Assam—including Gauhati University and institutions like Tyagbir Hem Baruah College—as an elective, MIL, and major academic discipline.</p>
                     </div>
                 </section>
 
                 <section style={{ marginTop: '40px', padding: '24px', background: 'var(--bg-paper)', borderRadius: '12px', border: '1px solid rgba(0,0,0,0.1)' }}>
-                    <h3>অধিক পঢ়ক</h3>
+                    <h3>Explore Further</h3>
                     <ul style={{ listStyle: 'none', padding: 0 }}>
                         <li style={{ marginBottom: '12px' }}>
+                            <Link to="/research/nepali-contribution-assam" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline', fontWeight: 600 }}>
+                                Read Full Research Paper: Nepali Community in Assamese Society &rarr;
+                            </Link>
+                        </li>
+                        <li style={{ marginBottom: '12px' }}>
                             <Link to="/nepali-sahitya" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline' }}>
-                                নেপালী ভাষাত মূল প্ৰবন্ধ পঢ়ক
+                                History of Nepali Literature &rarr;
                             </Link>
                         </li>
                         <li>
                             <Link to="/en/nepali-literature" style={{ color: 'var(--primary-maroon)', textDecoration: 'underline' }}>
-                                Read in English
+                                English Overview of Nepali Poetry &amp; Literature &rarr;
                             </Link>
                         </li>
                     </ul>

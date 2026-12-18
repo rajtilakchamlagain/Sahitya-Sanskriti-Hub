@@ -11,12 +11,13 @@ import PremiumArticleShareCard from '../components/PremiumArticleShareCard'; // 
 import BackButton from '../components/BackButton';
 import EnglishSummaryCard from '../components/EnglishSummaryCard'; // AdSense Summary Component
 import AdSenseUnit from '../components/AdSenseUnit';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const ArticleDetail = () => {
     const { id } = useParams();
     const navigate = useNavigate();
     const shareCardRef = useRef(null);
+    const [readingMode, setReadingMode] = useState('english');
     const article = articles.find(a => String(a.id) === String(id));
 
     useEffect(() => {
@@ -135,13 +136,90 @@ const ArticleDetail = () => {
                     />
                 </div>
 
-                <EnglishSummaryCard text={article.englishSummary} />
+                {article.englishContent ? (
+                    <>
+                        {/* Language Edition Switcher */}
+                        <div style={{
+                            display: 'flex',
+                            flexWrap: 'wrap',
+                            gap: '8px',
+                            marginBottom: '24px',
+                            padding: '6px',
+                            backgroundColor: 'rgba(139, 0, 0, 0.04)',
+                            borderRadius: '12px',
+                            border: '1px solid rgba(139, 0, 0, 0.1)',
+                            width: 'fit-content'
+                        }}>
+                            {[
+                                { id: 'english', label: 'English Edition' },
+                                { id: 'nepali', label: 'मूल नेपाली पाठ (Nepali)' },
+                                { id: 'both', label: 'Bilingual (Both)' }
+                            ].map(tab => (
+                                <button
+                                    key={tab.id}
+                                    type="button"
+                                    onClick={() => setReadingMode(tab.id)}
+                                    style={{
+                                        padding: '8px 16px',
+                                        borderRadius: '8px',
+                                        border: 'none',
+                                        cursor: 'pointer',
+                                        fontSize: '13px',
+                                        fontWeight: 600,
+                                        backgroundColor: readingMode === tab.id ? 'var(--primary-maroon)' : 'transparent',
+                                        color: readingMode === tab.id ? '#fff' : 'var(--text-charcoal)',
+                                        transition: 'all 0.2s ease'
+                                    }}
+                                >
+                                    {tab.label}
+                                </button>
+                            ))}
+                        </div>
 
-                {/* Content Body */}
-                <div
-                    className="article-content nepali-content"
-                    dangerouslySetInnerHTML={{ __html: article.content }}
-                />
+                        {(readingMode === 'english' || readingMode === 'both') && (
+                            <section aria-label="English Edition" style={{ marginBottom: '36px' }}>
+                                <div
+                                    className="article-content"
+                                    dangerouslySetInnerHTML={{ __html: article.englishContent }}
+                                />
+                            </section>
+                        )}
+
+                        {(readingMode === 'nepali' || readingMode === 'both') && (
+                            <section aria-label="Original Nepali Text" style={{
+                                marginTop: readingMode === 'both' ? '36px' : '0',
+                                padding: '28px',
+                                backgroundColor: 'rgba(180, 83, 9, 0.03)',
+                                border: '1px solid rgba(180, 83, 9, 0.16)',
+                                borderRadius: '16px'
+                            }}>
+                                <h2 style={{
+                                    fontFamily: 'var(--font-heading)',
+                                    fontSize: '22px',
+                                    color: 'var(--primary-maroon)',
+                                    marginTop: 0,
+                                    marginBottom: '20px',
+                                    paddingBottom: '12px',
+                                    borderBottom: '1px solid rgba(139, 0, 0, 0.12)'
+                                }}>
+                                    मूल नेपाली पाठ • Original Nepali Text
+                                </h2>
+                                <div
+                                    className="article-content nepali-content"
+                                    dangerouslySetInnerHTML={{ __html: article.content }}
+                                />
+                            </section>
+                        )}
+                    </>
+                ) : (
+                    <>
+                        <EnglishSummaryCard text={article.englishSummary} />
+                        <div
+                            className="article-content nepali-content"
+                            dangerouslySetInnerHTML={{ __html: article.content }}
+                        />
+                    </>
+                )}
 
                 {/* Hidden Premium Card for Capture - Rendered Off-screen */}
                 <div style={{ position: 'absolute', top: '-9999px', left: '-9999px', pointerEvents: 'none' }}>
